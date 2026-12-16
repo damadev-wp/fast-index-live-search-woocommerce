@@ -1,0 +1,901 @@
+# Translation (nl_NL) for Fast Index Live Search for WooCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: nl_NL\n"
+"X-Domain: fast-index-live-search-for-woocommerce\n"
+
+msgid "Cerca nel catalogo prodotti..."
+msgstr "Zoek in productcatalogus..."
+
+msgid "Nessun prodotto trovato."
+msgstr "Geen producten gevonden."
+
+msgid "Vedi tutti i risultati"
+msgstr "Bekijk alle resultaten"
+
+msgid "Richiedi"
+msgstr "Aanvragen"
+
+msgid "Cerca"
+msgstr "Zoeken"
+
+msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+msgstr "Fast Index Live Search for WooCommerce vereist dat WooCommerce is geïnstalleerd en geactiveerd."
+
+msgid "Fast Index Search"
+msgstr "Fast Index Search"
+
+msgid "Inizializzazione indicizzazione..."
+msgstr "Indexering initialiseren..."
+
+msgid "Indicizzazione in corso:"
+msgstr "Indexeren bezig:"
+
+msgid "Indicizzazione completata con successo!"
+msgstr "Indexeren succesvol voltooid!"
+
+msgid "Indicizzazione in pausa."
+msgstr "Indexeren gepauzeerd."
+
+msgid "Operazione annullata."
+msgstr "Bewerking geannuleerd."
+
+msgid "Errore temporaneo sul lotto, nuovo tentativo..."
+msgstr "Tijdelijke batchfout, opnieuw proberen..."
+
+msgid "Errore durante la chiamata di rete."
+msgstr "Fout tijdens het netwerkverzoek."
+
+msgid "Rimozione righe orfane in corso..."
+msgstr "Verweesde rijen verwijderen..."
+
+msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
+msgstr "Wil je de indextabel legen voordat je de hele catalogus opnieuw opbouwt?"
+
+msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
+msgstr "Wil je alle verzamelde zoekstatistieken resetten?"
+
+msgid "Seleziona icona o logo per il pulsante Cerca"
+msgstr "Selecteer pictogram of logo voor de knop Zoeken"
+
+msgid "Usa immagine"
+msgstr "Gebruik afbeelding"
+
+msgid "Rimuovi"
+msgstr "Verwijderen"
+
+msgid "es. mp3"
+msgstr "bijv. mp3"
+
+msgid "es. /categoria/elettronica/"
+msgstr "bijv. /product-categorie/elektronica/"
+
+msgid "Analisi campione prodotti in corso..."
+msgstr "Productsteekproef wordt geanalyseerd..."
+
+msgid "Nessun campo personalizzato pubblico rilevato nel campione."
+msgstr "Geen openbare aangepaste velden gevonden in de steekproef."
+
+msgid "Errore durante il rilevamento dei campi personalizzati."
+msgstr "Fout bij het detecteren van aangepaste velden."
+
+msgid "Permessi insufficienti."
+msgstr "Onvoldoende rechten."
+
+msgid "Non hai i permessi per accedere a questa pagina."
+msgstr "Je hebt geen toestemming om deze pagina te openen."
+
+msgid "Salvato"
+msgstr "Opgeslagen"
+
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
+msgstr "MySQL 8 / InnoDB FULLTEXT-zoekmachine met speciale indextabel voor omvangrijke WooCommerce-catalogi."
+
+msgid "Impostazioni salvate correttamente."
+msgstr "Instellingen succesvol opgeslagen."
+
+msgid "Statistiche di ricerca azzerate correttamente."
+msgstr "Zoekstatistieken succesvol gereset."
+
+msgid "1. Ricerca e Indice"
+msgstr "1. Zoeken & Index"
+
+msgid "2. Tendina e Pannello Dettagli"
+msgstr "2. Dropdown & Detailpaneel"
+
+msgid "3. Aspetto, Lingua e Layout"
+msgstr "3. Ontwerp, Taal & Lay-out"
+
+msgid "4. Reindirizzamenti e Indicizzazione"
+msgstr "4. Doorverwijzingen & Indexering"
+
+msgid "5. Statistiche di Ricerca"
+msgstr "5. Zoekstatistieken"
+
+msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
+msgstr "Velden opgenomen in zoekopdracht (FULLTEXT-index)"
+
+msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
+msgstr "Kies welke productgegevens door de zoekmachine worden geanalyseerd en doorzocht."
+
+msgid "Titolo prodotto"
+msgstr "Producttitel"
+
+msgid "Descrizione completa"
+msgstr "Volledige beschrijving"
+
+msgid "Descrizione breve"
+msgstr "Korte beschrijving"
+
+msgid "Codice SKU"
+msgstr "SKU"
+
+msgid "Categorie prodotto"
+msgstr "Productcategorieën"
+
+msgid "Tag prodotto"
+msgstr "Producttags"
+
+msgid "Attributi WooCommerce (pa_*)"
+msgstr "WooCommerce-attributen (pa_*)"
+
+msgid "Campi personalizzati (ACF / meta)"
+msgstr "Aangepaste velden (ACF / meta)"
+
+msgid "Tolleranza refusi e Sinonimi"
+msgstr "Typefouttolerantie & Synoniemen"
+
+msgid "Ricerca approssimata (tolleranza errori)"
+msgstr "Vage zoekopdracht (typefouttolerantie)"
+
+msgid "Disabilitata (solo corrispondenza esatta)"
+msgstr "Uitgeschakeld (alleen exacte overeenkomst)"
+
+msgid "Normale (tollera 1-2 errori di battitura)"
+msgstr "Normaal (tolereert 1–2 typefouten)"
+
+msgid "Forte (tollera più varianti ortografiche)"
+msgstr "Hoog (tolereert bredere spellingvariaties)"
+
+msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
+msgstr "Wordt automatisch geactiveerd wanneer exact zoeken geen resultaten oplevert."
+
+msgid "Sinonimi personalizzati (1 gruppo per riga)"
+msgstr "Aangepaste synoniemen (1 groep per regel)"
+
+msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
+msgstr "Voer door komma's gescheiden gelijkwaardige termen in, één groep per regel."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
+msgstr "Aangepaste velden (ACF / meta) & Tagvoorvoegsels"
+
+msgid "Rileva campi personalizzati (su richiesta)"
+msgstr "Aangepaste velden detecteren (op aanvraag)"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
+msgstr "Voor catalogi met meer dan 100.000 producten worden metavelden niet bij laden gescand. Klik hierboven om de laatste 500 producten te samplen of voer sleutels handmatig in."
+
+msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
+msgstr "Nog geen velden geselecteerd of gedetecteerd. Gebruik “Aangepaste velden detecteren” of voer hieronder sleutels in."
+
+msgid "Chiavi meta manuali ricercabili (separate da virgola)"
+msgstr "Handmatige doorzoekbare metasleutels (kommagescheiden)"
+
+msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
+msgstr "Tagvoorvoegsels voor zoeken & prioriteitsvolgorde (kommagescheiden)"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Indexeert zowel de volledige tag als de opgeschoonde waarde na de dubbele punt. De voorvoegselvolgorde bepaalt ook de weergaveprioriteit (alfabetisch per groep, daarna overige tags)."
+
+msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
+msgstr "Uitgesloten van index (niet geïndexeerd of doorzoekbaar)"
+
+msgid "Escludi prodotti esauriti dai risultati"
+msgstr "Niet-op-voorraad producten uitsluiten van resultaten"
+
+msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
+msgstr "Categorieën uitgesloten van index (kommagescheiden ID's of slugs)"
+
+msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
+msgstr "Deze categorieën worden niet in de zoekindex opgeslagen of getoond (geen zware queries bij paginaladen)."
+
+msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
+msgstr "Tags uitgesloten van index (kommagescheiden ID's of slugs)"
+
+msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
+msgstr "Deze tags worden niet geïndexeerd of doorzocht (geoptimaliseerd voor catalogi met 10.460+ tags)."
+
+msgid "Comportamento e Testi della Tendina"
+msgstr "Dropdown-gedrag & Teksten"
+
+msgid "Numero massimo di risultati (1–50)"
+msgstr "Maximaal aantal resultaten (1–50)"
+
+msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
+msgstr "Standaard: 20. Toegepast op zowel het SQL-limiet als de dropdown."
+
+msgid "Caratteri minimi per avviare la ricerca (1–5)"
+msgstr "Minimaal aantal tekens om te zoeken (1–5)"
+
+msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
+msgstr "Minimaal aantal getypte tekens voordat een verzoek naar de server wordt gestuurd."
+
+msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
+msgstr "Typvertraging in ms (wachttijd vóór zoeken)"
+
+msgid "Testo suggerito nella barra di ricerca"
+msgstr "Plaatshoudertekst in zoekbalk"
+
+msgid "Messaggio \"Nessun risultato\""
+msgstr "Melding \"Geen resultaten\""
+
+msgid "Testo \"Vedi tutti i risultati\""
+msgstr "Tekst \"Bekijk alle resultaten\""
+
+msgid "Cronologia ricerche utente"
+msgstr "Zoekgeschiedenis van gebruiker"
+
+msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
+msgstr "Recente browserzoekopdrachten tonen wanneer de zoekbalk wordt geselecteerd"
+
+msgid "Composizione a Segnaposto Universali (Token)"
+msgstr "Universele Plaatshoudercompositie (Tokens)"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
+msgstr "Pas aan hoe teksten in elke rij en het Detailpaneel worden samengesteld voor elke winkel. Klik op een token om in te voegen; lege scheidingstekens worden automatisch opgeschoond."
+
+msgid "Segnaposto disponibili"
+msgstr "Beschikbare tokens"
+
+msgid "Formato titolo risultato"
+msgstr "Sjabloon resultaattitel"
+
+msgid "Formato riga metadati risultato"
+msgstr "Sjabloon metagegevensregel resultaat"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
+msgstr "Voorbeelden: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:merk}\"."
+
+msgid "Formato descrizione breve risultato"
+msgstr "Sjabloon korte beschrijving resultaat"
+
+msgid "Formato metadati Pannello Dettagli"
+msgstr "Sjabloon metagegevens Detailpaneel"
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "Als je nieuwe {meta:veldnaam}-tokens gebruikt, werk dan de index bij in Tabblad 4."
+
+msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
+msgstr "Alleen-visuele filters (blijven geïndexeerd en doorzoekbaar)"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "In tegenstelling tot Tabblad 1 verbergen deze opties voorvoegsels, categorieën of tags alleen visueel, terwijl ze doorzoekbaar blijven."
+
+msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Tagvoorvoegsels alleen in weergave verbergen (bijv. “Vasco Rossi” i.p.v. “Artista: Vasco Rossi”)"
+
+msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Categorieën alleen verborgen in weergave (kommagescheiden ID's of slugs)"
+
+msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
+msgstr "Producten in deze categorieën blijven doorzoekbaar, maar de labels worden niet in resultaten of bovenaan getoond."
+
+msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Tags alleen verborgen in weergave (kommagescheiden ID's of slugs)"
+
+msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
+msgstr "Producten met deze tags blijven doorzoekbaar, maar de tag wordt verborgen in dropdown en Detailpaneel."
+
+msgid "Elementi visibili e Gruppi nella lista risultati"
+msgstr "Zichtbare elementen & resultaatgroepen"
+
+msgid "Immagine miniatura"
+msgstr "Miniatuurafbeelding"
+
+msgid "Categorie per prodotto"
+msgstr "Categorieën per product"
+
+msgid "Tag per prodotto"
+msgstr "Tags per product"
+
+msgid "Sezione Categorie in alto"
+msgstr "Sectie Categorieën bovenaan"
+
+msgid "Sezione Tag in alto"
+msgstr "Sectie Tags bovenaan"
+
+msgid "Prezzo"
+msgstr "Prijs"
+
+msgid "Pulsante azione"
+msgstr "Actieknop"
+
+msgid "Limite caratteri descrizione breve"
+msgstr "Tekenlimiet korte beschrijving"
+
+msgid "Pannello Dettagli laterale e Pulsante Azione"
+msgstr "Zijpaneel Details & Actieknop"
+
+msgid "Pannello Dettagli al passaggio del mouse"
+msgstr "Detailpaneel bij muisaanwijzing"
+
+msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
+msgstr "Zijpaneel Details tonen bij aanwijzen van een resultaat"
+
+msgid "Selettore quantità (- / +)"
+msgstr "Hoeveelheidskiezer (- / +)"
+
+msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
+msgstr "Hoeveelheidskiezer naast de knop in het Detailpaneel tonen"
+
+msgid "Testo pulsante azione"
+msgstr "Tekst actieknop"
+
+msgid "Comportamento pulsante azione"
+msgstr "Gedrag van actieknop"
+
+msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
+msgstr "Direct toevoegen aan winkelwagen (?add-to-cart=ID)"
+
+msgid "Collegamento diretto alla scheda prodotto"
+msgstr "Directe link naar productpagina"
+
+msgid "Lingue Bacheca e Barra Pubblica"
+msgstr "Beheer- & Winkel-talen"
+
+msgid "Lingua Bacheca del Plugin"
+msgstr "Beheertaal van de Plugin"
+
+msgid "Lingua Barra di Ricerca sul Sito"
+msgstr "Taal van de Zoekbalk op de Site"
+
+msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
+msgstr "Kies de taal voor systeemlabels van de dropdown en resultaten onafhankelijk van het dashboard."
+
+msgid "Aspetto, Dispositivi Mobili e Caricamento"
+msgstr "Uiterlijk, Mobiele Apparaten & Laden"
+
+msgid "Mostra pulsante Cerca"
+msgstr "Toon zoekknop"
+
+msgid "Visualizza il pulsante di invio all’interno della barra"
+msgstr "Toon de verzendknop binnen de zoekbalk"
+
+msgid "Larghezza massima barra (px)"
+msgstr "Maximale zoekbalkbreedte (px)"
+
+msgid "0 = larghezza piena al 100% del contenitore."
+msgstr "0 = volledige 100% containerbreedte."
+
+msgid "Arrotondamento bordi (px)"
+msgstr "Hoekradius (px)"
+
+msgid "Indicatore di caricamento"
+msgstr "Laadindicator"
+
+msgid "Mostra rotellina animata durante il caricamento dei risultati"
+msgstr "Geanimeerde spinner tonen tijdens het laden van resultaten"
+
+msgid "Schermo intero mobile e Sfondo oscurato"
+msgstr "Mobiel volledig scherm & Verduisterde achtergrond"
+
+msgid "Apri ricerca a schermo intero sui dispositivi mobili"
+msgstr "Zoeken op volledig scherm openen op mobiel"
+
+msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
+msgstr "Achtergrond van pagina verduisteren wanneer dropdown open is"
+
+msgid "Soglia schermo mobile (px)"
+msgstr "Mobiel breekpunt (px)"
+
+msgid "Contenuto pulsante Cerca"
+msgstr "Inhoud knop Zoeken"
+
+msgid "Icona lente predefinita"
+msgstr "Standaard vergrootglaspictogram"
+
+msgid "Immagine o logo personalizzato (Libreria Media)"
+msgstr "Aangepaste afbeelding of logo (Mediabibliotheek)"
+
+msgid "Solo testo"
+msgstr "Alleen tekst"
+
+msgid "Icona + Testo"
+msgstr "Icoon + Tekst"
+
+msgid "Testo pulsante Cerca"
+msgstr "Tekst zoekknop"
+
+msgid "Logo / Icona personalizzata"
+msgstr "Aangepast logo / icoon"
+
+msgid "Carica / Scegli logo pulsante"
+msgstr "Upload / Kies knoplogo"
+
+msgid "Animazione visiva"
+msgstr "Visuele animatie"
+
+msgid "Nessuna animazione"
+msgstr "Geen animatie"
+
+msgid "Ingrandimento leggero al passaggio del cursore"
+msgstr "Lichte zoom bij aanwijzen"
+
+msgid "Riflesso luminoso al passaggio del cursore"
+msgstr "Lichtglans bij aanwijzen"
+
+msgid "Espansione morbida della barra alla selezione"
+msgstr "Soepele uitbreiding van de zoekbalk bij focus"
+
+msgid "Tavolozza Colori"
+msgstr "Kleurenpalet"
+
+msgid "Chiaro"
+msgstr "Licht"
+
+msgid "Scuro"
+msgstr "Donker"
+
+msgid "Sfondo barra ricerca"
+msgstr "Achtergrond zoekbalk"
+
+msgid "Testo digitato nella barra"
+msgstr "Getypte tekst in balk"
+
+msgid "Sfondo pulsante Cerca"
+msgstr "Achtergrond knop Zoeken"
+
+msgid "Sfondo pulsante Cerca al passaggio"
+msgstr "Achtergrond knop Zoeken bij hover"
+
+msgid "Sfondo tendina risultati"
+msgstr "Achtergrond resultatendropdown"
+
+msgid "Sfondo riga al passaggio"
+msgstr "Rijachtergrond bij aanwijzen"
+
+msgid "Testo tendina risultati"
+msgstr "Tekst resultatendropdown"
+
+msgid "Evidenziazione parola cercata"
+msgstr "Markering van gezocht woord"
+
+msgid "Colore bordi e divisori"
+msgstr "Kleur randen en scheidingslijnen"
+
+msgid "Sfondo Pannello Dettagli"
+msgstr "Achtergrond Detailpaneel"
+
+msgid "Testo Pannello Dettagli"
+msgstr "Tekst Detailpaneel"
+
+msgid "Sfondo pulsante azione"
+msgstr "Actieknop achtergrond"
+
+msgid "Sfondo pulsante azione al passaggio"
+msgstr "Achtergrond actieknop bij hover"
+
+msgid "Anteprima Live in Bacheca"
+msgstr "Live Beheerder-voorbeeld"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
+msgstr "Wordt realtime bijgewerkt bij wijzigingen in kleuren, randen, zoekknop, animaties en Detailpaneel."
+
+msgid "CATEGORIE:"
+msgstr "CATEGORIEËN:"
+
+msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
+msgstr "Studiokoptelefoon met actieve ruisonderdrukking en reisetui."
+
+msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
+msgstr "Snelle 302-doorverwijzingen (directe uitvoering)"
+
+msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
+msgstr "Koppel exacte zoekwoorden aan een doel-URL. Verzenden activeert direct een 302-omleiding; een snelle link verschijnt in de dropdown."
+
+msgid "Parola chiave esatta"
+msgstr "Exact zoekwoord"
+
+msgid "Indirizzo di destinazione"
+msgstr "Doel-URL"
+
+msgid "Azione"
+msgstr "Actie"
+
+msgid "+ Aggiungi regola"
+msgstr "+ Regel toevoegen"
+
+msgid "Shortcode e Sostituzione Barra WooCommerce"
+msgstr "Shortcode & WooCommerce-balk Vervanging"
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
+msgstr "Optionele attributen: placeholder=\"...\" class=\"...\""
+
+msgid "Sostituisci barra WooCommerce"
+msgstr "WooCommerce-zoekbalk vervangen"
+
+msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
+msgstr "Standaard WooCommerce-zoekbalk automatisch vervangen"
+
+msgid "Prodotti per blocco di indicizzazione (25–500)"
+msgstr "Producten per indexeringsbatch (25–500)"
+
+msgid "Applica valore consigliato (%d)"
+msgstr "Aanbevolen waarde toepassen (%d)"
+
+msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
+msgstr "Automatisch berekend op basis van PHP-geheugen, maximale uitvoertijd en aantal producten, maar handmatig aanpasbaar."
+
+msgid "Risorse Server e Calibrazione Lotti"
+msgstr "Serverbronnen & Batchkalibratie"
+
+msgid "Limite memoria PHP"
+msgstr "PHP-geheugenlimiet"
+
+msgid "Tempo massimo esecuzione"
+msgstr "Maximale uitvoertijd"
+
+msgid "Versione PHP"
+msgstr "PHP-versie"
+
+msgid "Blocco sicuro consigliato"
+msgstr "Aanbevolen veilige batch"
+
+msgid "prodotti"
+msgstr "producten"
+
+msgid "Stato Tabella Indice e Indicizzazione a Lotti"
+msgstr "Indextabelstatus & Batch-indexering"
+
+msgid "Prodotti Pubblicati"
+msgstr "Gepubliceerde Producten"
+
+msgid "Prodotti Indicizzati"
+msgstr "Geïndexeerde Producten"
+
+msgid "Dimensione Tabella"
+msgstr "Tabelgrootte"
+
+msgid "Ultimo aggiornamento"
+msgstr "Laatst bijgewerkt"
+
+msgid "Mai"
+msgstr "Nooit"
+
+msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
+msgstr "Volledige index legen vóór starten (aanbevolen na wijzigen van velden of uitsluitingen)"
+
+msgid "Indicizza / Aggiorna catalogo"
+msgstr "Catalogus indexeren / bijwerken"
+
+msgid "Pausa"
+msgstr "Pauzeren"
+
+msgid "Annulla"
+msgstr "Annuleren"
+
+msgid "Rimuovi righe orfane"
+msgstr "Verweesde rijen opschonen"
+
+msgid "Pronto per l’indicizzazione."
+msgstr "Klaar om te indexeren."
+
+msgid "Statistiche di Ricerca e Parole Critiche"
+msgstr "Zoekstatistieken & Kritieke Zoekwoorden"
+
+msgid "Esporta CSV"
+msgstr "CSV exporteren"
+
+msgid "Azzera statistiche"
+msgstr "Statistieken resetten"
+
+msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
+msgstr "Verzamelen van zoekstatistieken in tabel wp_filswc_analytics inschakelen"
+
+msgid "Ricerche nella tendina"
+msgstr "Dropdown-zoekopdrachten"
+
+msgid "Ricerche da pagina risultati"
+msgstr "Verzonden zoekopdrachten"
+
+msgid "% Ricerche con risultati"
+msgstr "% Zoekopdrachten met resultaat"
+
+msgid "Ricerche critiche senza risultati"
+msgstr "Kritieke zoekopdrachten zonder resultaat"
+
+msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
+msgstr "Zoekopdrachten die nul producten opleverden. Handig voor het toevoegen van synoniemen in Tabblad 1."
+
+msgid "Nessuna ricerca critica registrata finora."
+msgstr "Nog geen kritieke zoekopdrachten geregistreerd."
+
+msgid "Parola cercata"
+msgstr "Gezochte term"
+
+msgid "Ripetizioni (0 risultati)"
+msgstr "Herhalingen (0 resultaten)"
+
+msgid "Ultima ricerca"
+msgstr "Laatst gezocht"
+
+msgid "Ricerche più frequenti (Tendina)"
+msgstr "Meest gezochte termen (Dropdown)"
+
+msgid "Nessun dato disponibile."
+msgstr "Geen gegevens beschikbaar."
+
+msgid "Ricerche"
+msgstr "Zoekopdrachten"
+
+msgid "Risultati"
+msgstr "Resultaten"
+
+msgid "Ricerche più frequenti (Invio Modulo)"
+msgstr "Meest gezochte termen (Verzenden)"
+
+msgid "Salva tutte le impostazioni"
+msgstr "Alle instellingen opslaan"
+
+msgid "Ripristina predefiniti"
+msgstr "Standaardwaarden herstellen"
+
+msgid "Automatico (lingua del sito WordPress)"
+msgstr "Automatisch (WordPress-sitetaal)"
+
+msgid "Illimitata (-1)"
+msgstr "Onbeperkt (-1)"
+
+msgid "Illimitato (0 s)"
+msgstr "Onbeperkt (0 s)"
+
+msgid "Ricerca in corso..."
+msgstr "Zoeken..."
+
+msgid "Errore temporaneo nella ricerca. Riprova."
+msgstr "Tijdelijke zoekfout. Probeer opnieuw."
+
+msgid "Vai alla categoria dedicata"
+msgstr "Ga naar speciale categorie"
+
+msgid "Apri collegamento"
+msgstr "Link openen"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "Categorie:"
+msgstr "Categorieën:"
+
+msgid "Tag:"
+msgstr "Tags:"
+
+msgid "CATEGORIE"
+msgstr "CATEGORIEËN"
+
+msgid "TAG"
+msgstr "TAGS"
+
+msgid "PRODOTTI"
+msgstr "PRODUCTEN"
+
+msgid "Ricerche recenti"
+msgstr "Recente zoekopdrachten"
+
+msgid "Cancella"
+msgstr "Wissen"
+
+msgid "Chiudi"
+msgstr "Sluiten"
+
+msgid "Cerca prodotti"
+msgstr "Producten zoeken"
+
+msgid "Pulisci ricerca"
+msgstr "Zoekopdracht wissen"
+
+msgid "Risultati ricerca"
+msgstr "Zoekresultaten"
+
+msgid "Altezza massima tendina e Pannello Dettagli (px)"
+msgstr "Maximale hoogte van dropdown en detailpaneel (px)"
+
+msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
+msgstr "Standaard: 450 px (bereik 220–900 px). Bepaalt de maximale hoogte vóór intern scrollen."
+
+msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
+msgstr "Afbeeldingsaanpassing (miniatuur en detailpaneel)"
+
+msgid "Ritaglia e riempi il riquadro (cover)"
+msgstr "Bijsnijden en vullen (cover)"
+
+msgid "Immagine intera senza tagli per formati rettangolari (contain)"
+msgstr "Volledige afbeelding zonder bijsnijden voor rechthoekige formaten (contain)"
+
+msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
+msgstr "Kies “contain” als je hoezen of rechthoekige afbeeldingen gebruikt die niet bijgesneden mogen worden."
+
+msgid "Modalità anteprima"
+msgstr "Voorbeeldmodus"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Mobile"
+msgstr "Mobiel"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
+msgstr "Wordt live bijgewerkt bij wijzigingen aan kleuren, randen, dropdownhoogte, afbeeldingsformaat, zoekknop en detailpaneel."
+
+msgid "Campi rilevati dal campione:"
+msgstr "Velden gedetecteerd uit voorbeeld:"
+
+msgid "Cerca o seleziona..."
+msgstr "Zoeken of selecteren..."
+
+msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
+msgstr "Typ om termen in alle taxonomieën te zoeken (max. 30 resultaten)..."
+
+msgid "Nessuna opzione corrispondente."
+msgstr "Geen overeenkomende opties."
+
+msgid "Aggiungi"
+msgstr "Toevoegen"
+
+msgid "Nuovo prefisso (es. Artista:) e premi Invio"
+msgstr "Nieuw voorvoegsel (bijv. Artiest:) en druk op Enter"
+
+msgid "Sposta prima"
+msgstr "Eerder verplaatsen"
+
+msgid "Sposta dopo"
+msgstr "Later verplaatsen"
+
+msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
+msgstr "Zoek placeholders ({title}, {tax:...}, {meta:...}) om in het actieve veld in te voegen..."
+
+msgid "Inserimento nel campo:"
+msgstr "Invoegen in veld:"
+
+msgid "Aggiungi chiave meta:"
+msgstr "Meta-sleutel toevoegen:"
+
+msgid "Elementi Risultato"
+msgstr "Resultaatelementen"
+
+msgid "Sezioni in Alto (Gruppi)"
+msgstr "Bovenste Secties (Groepen)"
+
+msgid "Tassonomie e Attributi nei Metadati"
+msgstr "Taxonomieën & Attributen in Metadata"
+
+msgid "Sezione %s in alto"
+msgstr "Sectie %s bovenaan"
+
+msgid "Campi Base"
+msgstr "Basisvelden"
+
+msgid "Tassonomie Prodotto"
+msgstr "Producttaxonomieën"
+
+msgid "Attributi Prodotto"
+msgstr "Productattributen"
+
+msgid "Campi Meta / ACF"
+msgstr "Meta / ACF-velden"
+
+msgid "Campo Meta / ACF personalizzato"
+msgstr "Aangepast Meta / ACF-veld"
+
+msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
+msgstr "Kies basisvelden, producttaxonomieën, pa_*-attributen en aangepaste velden voor FULLTEXT-zoeken. Klik in het vak en typ om te filteren en toe te voegen."
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
+msgstr "Bij catalogi met meer dan 100.000 producten worden metavelden niet bij het laden gescand. Klik hierboven om de laatste 500 producten te samplen of typ een sleutel."
+
+msgid "Prefissi tag per ricerca e ordine di priorità"
+msgstr "Tag-voorvoegsels voor zoeken en prioriteitsvolgorde"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Indexeert zowel de volledige tag als de opgeschoonde waarde na de dubbele punt. Gebruik de pijlen op de chips voor de weergaveprioriteit (alfabetisch per groep)."
+
+msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
+msgstr "Zoek en sluit categorieën, tags, merken, taxonomieën, velden of attributen uit van indexering (max. 30 termen per aanvraag voor 10.460+ tags)."
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
+msgstr "Pas precies aan hoe teksten in elke rij en het Detailpaneel worden opgebouwd. Selecteer eerst een van de 4 velden hieronder en kies een placeholder uit de doorzoekbare lijst."
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
+msgstr "Voorbeelden: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:merk}\"."
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "Als u nieuwe {meta:veldnaam}-, {tax:...}- of {attr:...}-placeholders gebruikt, werk dan de index bij in Tab 4."
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "In tegenstelling tot Tab 1 verbergen deze opties voorvoegsels, taxonomieën, categorieën, tags of velden alleen visueel, terwijl ze volledig doorzoekbaar blijven."
+
+msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
+msgstr "Kies welke elementen per product en welke gegroepeerde secties (Categorieën, Tags, Merken of andere taxonomieën) bovenaan de dropdown verschijnen."
+
+msgid "Tutti gli attributi (pa_*)"
+msgstr "Alle attributen (pa_*)"
+
+msgid "Tutti i campi personalizzati selezionati"
+msgstr "Alle geselecteerde aangepaste velden"
+
+msgid "Riprendi"
+msgstr "Hervatten"
+
+msgid "Righe orfane rimosse:"
+msgstr "Verweesde rijen verwijderd:"
+
+msgid "Opzioni"
+msgstr "Opties"
+
+msgid "Personalizzato"
+msgstr "Aangepast"
+
+msgid "Segnaposto"
+msgstr "Tijdelijke aanduiding"
+
+msgid "Post Meta"
+msgstr "Berichtmetadata"
+
+msgid "es:"
+msgstr "bijv.:"
+
+msgid "Testi predefiniti della lingua applicati ai campi."
+msgstr "Standaardteksten van de taal toegepast op de velden."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+msgstr "Aangepaste velden (ACF / meta) & Universele voorvoegsels"
+
+msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+msgstr "Universele voorvoegsels voor zoeken en prioriteitsvolgorde (alle taxonomieën, eigenschappen en meta)"
+
+msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
+msgstr "Toegepast op categorieën, tags, aangepaste taxonomieën, pa_*-eigenschappen en meta-/ACF-velden: indexeert zowel de volledige waarde als het opgeschoonde deel na de dubbele punt en bepaalt de weergaveprioriteit (alfabetisch per groep)."
+
+msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Voorvoegsels alleen in de weergave verbergen voor tags, categorieën, taxonomieën, eigenschappen en meta (bijv. “Vasco Rossi” i.p.v. “Artiest: Vasco Rossi”)"
+
+msgid "Applica testi predefiniti della lingua"
+msgstr "Standaardteksten van taal toepassen"
+
+msgid "Studio Pro"
+msgstr "Studio Pro"
+
+msgid "Elettronica, Audio"
+msgstr "Elektronica, Audio"
+
+msgid "Cuffie Wireless"
+msgstr "Draadloze Koptelefoon"
+
+msgid "Audio · Bluetooth, Hi-Fi"
+msgstr "Audio · Bluetooth, Hi-Fi"
+
+msgid "Microfono Condenser USB"
+msgstr "USB-Condensatormicrofoon"
+
+msgid "Elettronica · Podcast"
+msgstr "Elektronica · Podcast"
+
+msgid "Interfaccia Audio 2x2"
+msgstr "2x2 Audio-Interface"
+
+msgid "Audio · Studio"
+msgstr "Audio · Studio"
+
+msgid "Cuffie Wireless Studio Pro"
+msgstr "Draadloze Koptelefoon Studio Pro"

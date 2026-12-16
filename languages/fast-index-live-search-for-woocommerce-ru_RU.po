@@ -1,0 +1,902 @@
+# Translation (ru_RU) for Fast Index Live Search for WooCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Domain: fast-index-live-search-for-woocommerce\n"
+
+msgid "Cerca nel catalogo prodotti..."
+msgstr "Поиск по каталогу товаров..."
+
+msgid "Nessun prodotto trovato."
+msgstr "Товары не найдены."
+
+msgid "Vedi tutti i risultati"
+msgstr "Показать все результаты"
+
+msgid "Richiedi"
+msgstr "В корзину"
+
+msgid "Cerca"
+msgstr "Поиск"
+
+msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+msgstr "Для работы Fast Index Live Search for WooCommerce требуется установленный и активный WooCommerce."
+
+msgid "Fast Index Search"
+msgstr "Быстрый поиск по индексу"
+
+msgid "Inizializzazione indicizzazione..."
+msgstr "Инициализация индексации..."
+
+msgid "Indicizzazione in corso:"
+msgstr "Индексация:"
+
+msgid "Indicizzazione completata con successo!"
+msgstr "Индексация успешно завершена!"
+
+msgid "Indicizzazione in pausa."
+msgstr "Индексация приостановлена."
+
+msgid "Operazione annullata."
+msgstr "Операция отменена."
+
+msgid "Errore temporaneo sul lotto, nuovo tentativo..."
+msgstr "Временная ошибка пакета, повторная попытка..."
+
+msgid "Errore durante la chiamata di rete."
+msgstr "Ошибка сетевого запроса."
+
+msgid "Rimozione righe orfane in corso..."
+msgstr "Удаление устаревших записей..."
+
+msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
+msgstr "Очистить таблицу индекса перед перестроением всего каталога?"
+
+msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
+msgstr "Сбросить всю собранную статистику поиска?"
+
+msgid "Seleziona icona o logo per il pulsante Cerca"
+msgstr "Выберите иконку или логотип для кнопки поиска"
+
+msgid "Usa immagine"
+msgstr "Использовать изображение"
+
+msgid "Rimuovi"
+msgstr "Удалить"
+
+msgid "es. mp3"
+msgstr "напр. mp3"
+
+msgid "es. /categoria/elettronica/"
+msgstr "напр. /category/electronics/"
+
+msgid "Analisi campione prodotti in corso..."
+msgstr "Анализ выборки товаров..."
+
+msgid "Nessun campo personalizzato pubblico rilevato nel campione."
+msgstr "Публичные произвольные поля в выборке не обнаружены."
+
+msgid "Errore durante il rilevamento dei campi personalizzati."
+msgstr "Ошибка при определении произвольных полей."
+
+msgid "Permessi insufficienti."
+msgstr "Недостаточно прав."
+
+msgid "Non hai i permessi per accedere a questa pagina."
+msgstr "У вас нет прав для доступа к этой странице."
+
+msgid "Salvato"
+msgstr "Сохранено"
+
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
+msgstr "Поисковый движок MySQL 8 / InnoDB FULLTEXT с выделенной таблицей индекса для крупных каталогов WooCommerce."
+
+msgid "Impostazioni salvate correttamente."
+msgstr "Настройки успешно сохранены."
+
+msgid "Statistiche di ricerca azzerate correttamente."
+msgstr "Статистика поиска успешно сброшена."
+
+msgid "1. Ricerca e Indice"
+msgstr "1. Поиск и индекс"
+
+msgid "2. Tendina e Pannello Dettagli"
+msgstr "2. Выпадающий список и панель деталей"
+
+msgid "3. Aspetto, Lingua e Layout"
+msgstr "3. Дизайн, язык и макет"
+
+msgid "4. Reindirizzamenti e Indicizzazione"
+msgstr "4. Редиректы и индексация"
+
+msgid "5. Statistiche di Ricerca"
+msgstr "5. Статистика поиска"
+
+msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
+msgstr "Поля, включенные в поиск (индекс FULLTEXT)"
+
+msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
+msgstr "Выберите, какие данные товара анализируются и ищутся поисковым движком."
+
+msgid "Titolo prodotto"
+msgstr "Название товара"
+
+msgid "Descrizione completa"
+msgstr "Полное описание"
+
+msgid "Descrizione breve"
+msgstr "Краткое описание"
+
+msgid "Codice SKU"
+msgstr "Артикул (SKU)"
+
+msgid "Categorie prodotto"
+msgstr "Категории товара"
+
+msgid "Tag prodotto"
+msgstr "Метки товара"
+
+msgid "Attributi WooCommerce (pa_*)"
+msgstr "Атрибуты WooCommerce (pa_*)"
+
+msgid "Campi personalizzati (ACF / meta)"
+msgstr "Произвольные поля (ACF / meta)"
+
+msgid "Tolleranza refusi e Sinonimi"
+msgstr "Устойчивость к опечаткам и синонимы"
+
+msgid "Ricerca approssimata (tolleranza errori)"
+msgstr "Нечеткий поиск (терпимость к опечаткам)"
+
+msgid "Disabilitata (solo corrispondenza esatta)"
+msgstr "Отключено (только точное совпадение)"
+
+msgid "Normale (tollera 1-2 errori di battitura)"
+msgstr "Умеренная (допускает 1–2 опечатки)"
+
+msgid "Forte (tollera più varianti ortografiche)"
+msgstr "Высокая (допускает больше вариантов написания)"
+
+msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
+msgstr "Срабатывает автоматически, если точный поиск не дал результатов."
+
+msgid "Sinonimi personalizzati (1 gruppo per riga)"
+msgstr "Пользовательские синонимы (1 группа на строку)"
+
+msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
+msgstr "Введите эквивалентные термины через запятую, по одной группе на строку."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
+msgstr "Произвольные поля (ACF / meta) и префиксы меток"
+
+msgid "Rileva campi personalizzati (su richiesta)"
+msgstr "Определить произвольные поля (по запросу)"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
+msgstr "Для каталогов более 100 000 товаров метаполя не сканируются при загрузке страницы. Нажмите кнопку выше для выборки последних 500 товаров или введите ключи вручную."
+
+msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
+msgstr "Поля еще не выбраны и не обнаружены. Используйте «Определить произвольные поля» или введите ключи ниже."
+
+msgid "Chiavi meta manuali ricercabili (separate da virgola)"
+msgstr "Доступные для поиска метаключи вручную (через запятую)"
+
+msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
+msgstr "Префиксы меток для поиска и приоритета (через запятую)"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Индексирует как полную метку, так и значение после двоеточия. Порядок префиксов задает приоритет сортировки на экране."
+
+msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
+msgstr "Исключено из индекса (не индексируется и не ищется)"
+
+msgid "Escludi prodotti esauriti dai risultati"
+msgstr "Исключать товары, которых нет в наличии"
+
+msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
+msgstr "Категории, исключенные из индекса (ID или ярлыки через запятую)"
+
+msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
+msgstr "Эти категории не сохраняются в индексе поиска и не отображаются в результатах."
+
+msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
+msgstr "Метки, исключенные из индекса (ID или ярлыки через запятую)"
+
+msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
+msgstr "Эти метки не будут индексироваться или использоваться в поиске (оптимизировано для 10 460+ меток)."
+
+msgid "Comportamento e Testi della Tendina"
+msgstr "Поведение и тексты выпадающего списка"
+
+msgid "Numero massimo di risultati (1–50)"
+msgstr "Максимум результатов (1–50)"
+
+msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
+msgstr "По умолчанию: 20. Применяется к лимиту SQL-запроса и к выпадающему списку."
+
+msgid "Caratteri minimi per avviare la ricerca (1–5)"
+msgstr "Минимум символов для запуска поиска (1–5)"
+
+msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
+msgstr "Минимальное количество введенных символов перед отправкой запроса на сервер."
+
+msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
+msgstr "Задержка ввода в мс (ожидание перед поиском)"
+
+msgid "Testo suggerito nella barra di ricerca"
+msgstr "Текст-подсказка в строке поиска"
+
+msgid "Messaggio \"Nessun risultato\""
+msgstr "Сообщение «Ничего не найдено»"
+
+msgid "Testo \"Vedi tutti i risultati\""
+msgstr "Текст «Показать все результаты»"
+
+msgid "Cronologia ricerche utente"
+msgstr "История поиска пользователя"
+
+msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
+msgstr "Показывать недавние запросы из браузера при фокусе на строке поиска"
+
+msgid "Composizione a Segnaposto Universali (Token)"
+msgstr "Композиция с универсальными заполнителями (Токены)"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
+msgstr "Настройте формат текста в каждой строке и панели деталей для любого магазина. Нажмите на токен для вставки; лишние разделители удаляются автоматически."
+
+msgid "Segnaposto disponibili"
+msgstr "Доступные заполнители"
+
+msgid "Formato titolo risultato"
+msgstr "Шаблон заголовка результата"
+
+msgid "Formato riga metadati risultato"
+msgstr "Шаблон строки метаданных результата"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
+msgstr "Примеры: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:brand}\"."
+
+msgid "Formato descrizione breve risultato"
+msgstr "Шаблон краткого описания результата"
+
+msgid "Formato metadati Pannello Dettagli"
+msgstr "Шаблон метаданных панели деталей"
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "При использовании новых токенов {meta:field_name} обновите индекс во вкладке 4."
+
+msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
+msgstr "Только визуальные фильтры (остаются в индексе и поиске)"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "В отличие от вкладки 1, эти параметры скрывают префиксы, категории или метки только на экране, оставляя их доступными для поиска."
+
+msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Скрывать префиксы меток только при отображении (напр., показывать «Vasco Rossi» вместо «Artista: Vasco Rossi»)"
+
+msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Категории, скрытые только от отображения (ID или ярлыки через запятую)"
+
+msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
+msgstr "Товары этих категорий остаются в поиске, но их ярлыки скрыты в результатах."
+
+msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Метки, скрытые только от отображения (ID или ярлыки через запятую)"
+
+msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
+msgstr "Товары с этими метками остаются в поиске, но сами метки скрыты в списке и панели деталей."
+
+msgid "Elementi visibili e Gruppi nella lista risultati"
+msgstr "Видимые элементы и группы в списке результатов"
+
+msgid "Immagine miniatura"
+msgstr "Миниатюра изображения"
+
+msgid "Categorie per prodotto"
+msgstr "Категории для каждого товара"
+
+msgid "Tag per prodotto"
+msgstr "Метки для каждого товара"
+
+msgid "Sezione Categorie in alto"
+msgstr "Верхний блок «Категории»"
+
+msgid "Sezione Tag in alto"
+msgstr "Верхний блок «Метки»"
+
+msgid "Prezzo"
+msgstr "Цена"
+
+msgid "Pulsante azione"
+msgstr "Кнопка действия"
+
+msgid "Limite caratteri descrizione breve"
+msgstr "Лимит символов краткого описания"
+
+msgid "Pannello Dettagli laterale e Pulsante Azione"
+msgstr "Боковая панель деталей и кнопка действия"
+
+msgid "Pannello Dettagli al passaggio del mouse"
+msgstr "Панель деталей при наведении"
+
+msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
+msgstr "Показывать боковую панель деталей при наведении на результат"
+
+msgid "Selettore quantità (- / +)"
+msgstr "Переключатель количества (- / +)"
+
+msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
+msgstr "Показывать выбор количества рядом с кнопкой в панели деталей"
+
+msgid "Testo pulsante azione"
+msgstr "Текст кнопки действия"
+
+msgid "Comportamento pulsante azione"
+msgstr "Действие кнопки"
+
+msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
+msgstr "Прямое добавление в корзину (?add-to-cart=ID)"
+
+msgid "Collegamento diretto alla scheda prodotto"
+msgstr "Прямая ссылка на страницу товара"
+
+msgid "Lingue Bacheca e Barra Pubblica"
+msgstr "Языки админ-панели и витрины"
+
+msgid "Lingua Bacheca del Plugin"
+msgstr "Язык админ-панели плагина"
+
+msgid "Lingua Barra di Ricerca sul Sito"
+msgstr "Язык строки поиска на сайте"
+
+msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
+msgstr "Выберите язык системных надписей в выпадающем списке и результатах на сайте независимо от панели администратора."
+
+msgid "Aspetto, Dispositivi Mobili e Caricamento"
+msgstr "Внешний вид, мобильные устройства и загрузка"
+
+msgid "Mostra pulsante Cerca"
+msgstr "Показывать кнопку «Поиск»"
+
+msgid "Visualizza il pulsante di invio all’interno della barra"
+msgstr "Отображать кнопку отправки внутри строки поиска"
+
+msgid "Larghezza massima barra (px)"
+msgstr "Максимальная ширина строки (px)"
+
+msgid "0 = larghezza piena al 100% del contenitore."
+msgstr "0 = полная ширина 100% контейнера."
+
+msgid "Arrotondamento bordi (px)"
+msgstr "Скругление углов (px)"
+
+msgid "Indicatore di caricamento"
+msgstr "Индикатор загрузки"
+
+msgid "Mostra rotellina animata durante il caricamento dei risultati"
+msgstr "Показывать анимированный индикатор во время загрузки результатов"
+
+msgid "Schermo intero mobile e Sfondo oscurato"
+msgstr "Полноэкранный режим на мобильных и затемнение фона"
+
+msgid "Apri ricerca a schermo intero sui dispositivi mobili"
+msgstr "Открывать поиск на весь экран на мобильных устройствах"
+
+msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
+msgstr "Затемнять фон страницы, пока открыт список результатов"
+
+msgid "Soglia schermo mobile (px)"
+msgstr "Порог мобильного экрана (px)"
+
+msgid "Contenuto pulsante Cerca"
+msgstr "Содержимое кнопки «Поиск»"
+
+msgid "Icona lente predefinita"
+msgstr "Стандартная иконка лупы"
+
+msgid "Immagine o logo personalizzato (Libreria Media)"
+msgstr "Свое изображение или логотип (Библиотека медиафайлов)"
+
+msgid "Solo testo"
+msgstr "Только текст"
+
+msgid "Icona + Testo"
+msgstr "Иконка + Текст"
+
+msgid "Testo pulsante Cerca"
+msgstr "Текст кнопки поиска"
+
+msgid "Logo / Icona personalizzata"
+msgstr "Свой логотип / иконка"
+
+msgid "Carica / Scegli logo pulsante"
+msgstr "Загрузить / выбрать логотип кнопки"
+
+msgid "Animazione visiva"
+msgstr "Визуальная анимация"
+
+msgid "Nessuna animazione"
+msgstr "Без анимации"
+
+msgid "Ingrandimento leggero al passaggio del cursore"
+msgstr "Легкое увеличение при наведении"
+
+msgid "Riflesso luminoso al passaggio del cursore"
+msgstr "Световой блик при наведении"
+
+msgid "Espansione morbida della barra alla selezione"
+msgstr "Плавное расширение строки при фокусе"
+
+msgid "Tavolozza Colori"
+msgstr "Цветовая палитра"
+
+msgid "Chiaro"
+msgstr "Светлая"
+
+msgid "Scuro"
+msgstr "Темная"
+
+msgid "Sfondo barra ricerca"
+msgstr "Фон строки поиска"
+
+msgid "Testo digitato nella barra"
+msgstr "Введенный текст в строке"
+
+msgid "Sfondo pulsante Cerca"
+msgstr "Фон кнопки поиска"
+
+msgid "Sfondo pulsante Cerca al passaggio"
+msgstr "Фон кнопки поиска при наведении"
+
+msgid "Sfondo tendina risultati"
+msgstr "Фон выпадающего списка"
+
+msgid "Sfondo riga al passaggio"
+msgstr "Фон строки при наведении"
+
+msgid "Testo tendina risultati"
+msgstr "Текст выпадающего списка"
+
+msgid "Evidenziazione parola cercata"
+msgstr "Подсветка найденного слова"
+
+msgid "Colore bordi e divisori"
+msgstr "Цвет границ и разделителей"
+
+msgid "Sfondo Pannello Dettagli"
+msgstr "Фон панели деталей"
+
+msgid "Testo Pannello Dettagli"
+msgstr "Текст панели деталей"
+
+msgid "Sfondo pulsante azione"
+msgstr "Фон кнопки действия"
+
+msgid "Sfondo pulsante azione al passaggio"
+msgstr "Фон кнопки действия при наведении"
+
+msgid "Anteprima Live in Bacheca"
+msgstr "Предпросмотр в реальном времени"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
+msgstr "Обновляется в реальном времени при изменении цветов, границ, кнопки поиска, анимации и панели деталей."
+
+msgid "CATEGORIE:"
+msgstr "КАТЕГОРИИ:"
+
+msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
+msgstr "Студийные наушники с активным шумоподавлением и дорожным футляром."
+
+msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
+msgstr "Быстрые редиректы 302 (мгновенное срабатывание)"
+
+msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
+msgstr "Сопоставьте точные ключевые слова с целевым URL. При отправке выполняется мгновенный редирект 302, а в списке сразу появляется быстрая ссылка."
+
+msgid "Parola chiave esatta"
+msgstr "Точное ключевое слово"
+
+msgid "Indirizzo di destinazione"
+msgstr "Целевой URL"
+
+msgid "Azione"
+msgstr "Действие"
+
+msgid "+ Aggiungi regola"
+msgstr "+ Добавить правило"
+
+msgid "Shortcode e Sostituzione Barra WooCommerce"
+msgstr "Шорткод и замена строки WooCommerce"
+
+msgid "Shortcode"
+msgstr "Шорткод"
+
+msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
+msgstr "Доп. атрибуты: placeholder=\"...\" class=\"...\""
+
+msgid "Sostituisci barra WooCommerce"
+msgstr "Заменить строку поиска WooCommerce"
+
+msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
+msgstr "Автоматически заменить стандартную строку поиска WooCommerce"
+
+msgid "Prodotti per blocco di indicizzazione (25–500)"
+msgstr "Товаров в одном пакете индексации (25–500)"
+
+msgid "Applica valore consigliato (%d)"
+msgstr "Применить рекомендуемое значение (%d)"
+
+msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
+msgstr "Рассчитывается автоматически по лимиту памяти PHP, времени выполнения и количеству товаров, но доступно для ручной правки."
+
+msgid "Risorse Server e Calibrazione Lotti"
+msgstr "Ресурсы сервера и калибровка пакетов"
+
+msgid "Limite memoria PHP"
+msgstr "Лимит памяти PHP"
+
+msgid "Tempo massimo esecuzione"
+msgstr "Макс. время выполнения"
+
+msgid "Versione PHP"
+msgstr "Версия PHP"
+
+msgid "Blocco sicuro consigliato"
+msgstr "Рекомендуемый безопасный пакет"
+
+msgid "prodotti"
+msgstr "товаров"
+
+msgid "Stato Tabella Indice e Indicizzazione a Lotti"
+msgstr "Состояние таблицы индекса и пакетная индексация"
+
+msgid "Prodotti Pubblicati"
+msgstr "Опубликовано товаров"
+
+msgid "Prodotti Indicizzati"
+msgstr "Проиндексировано товаров"
+
+msgid "Dimensione Tabella"
+msgstr "Размер таблицы"
+
+msgid "Ultimo aggiornamento"
+msgstr "Последнее обновление"
+
+msgid "Mai"
+msgstr "Никогда"
+
+msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
+msgstr "Полностью очистить индекс перед запуском (рекомендуется после изменения полей или исключений)"
+
+msgid "Indicizza / Aggiorna catalogo"
+msgstr "Индексировать / Обновить каталог"
+
+msgid "Pausa"
+msgstr "Пауза"
+
+msgid "Annulla"
+msgstr "Отмена"
+
+msgid "Rimuovi righe orfane"
+msgstr "Удалить устаревшие строки"
+
+msgid "Pronto per l’indicizzazione."
+msgstr "Готово к индексации."
+
+msgid "Statistiche di Ricerca e Parole Critiche"
+msgstr "Статистика поиска и критические запросы"
+
+msgid "Esporta CSV"
+msgstr "Экспорт CSV"
+
+msgid "Azzera statistiche"
+msgstr "Сбросить статистику"
+
+msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
+msgstr "Включить сбор статистики поиска в отдельную таблицу wp_filswc_analytics"
+
+msgid "Ricerche nella tendina"
+msgstr "Запросы в выпадающем списке"
+
+msgid "Ricerche da pagina risultati"
+msgstr "Отправленные поиски"
+
+msgid "% Ricerche con risultati"
+msgstr "% Поисков с результатами"
+
+msgid "Ricerche critiche senza risultati"
+msgstr "Критические запросы без результатов"
+
+msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
+msgstr "Запросы пользователей, вернувшие ноль товаров. Полезно для добавления синонимов во вкладке 1."
+
+msgid "Nessuna ricerca critica registrata finora."
+msgstr "Критических запросов пока не зафиксировано."
+
+msgid "Parola cercata"
+msgstr "Поисковый запрос"
+
+msgid "Ripetizioni (0 risultati)"
+msgstr "Повторения (0 результатов)"
+
+msgid "Ultima ricerca"
+msgstr "Последний запрос"
+
+msgid "Ricerche più frequenti (Tendina)"
+msgstr "Частые запросы (Выпадающий список)"
+
+msgid "Nessun dato disponibile."
+msgstr "Нет доступных данных."
+
+msgid "Ricerche"
+msgstr "Запросы"
+
+msgid "Risultati"
+msgstr "Результаты"
+
+msgid "Ricerche più frequenti (Invio Modulo)"
+msgstr "Частые запросы (Отправка формы)"
+
+msgid "Salva tutte le impostazioni"
+msgstr "Сохранить все настройки"
+
+msgid "Ripristina predefiniti"
+msgstr "Сбросить по умолчанию"
+
+msgid "Automatico (lingua del sito WordPress)"
+msgstr "Автоматически (язык сайта WordPress)"
+
+msgid "Illimitata (-1)"
+msgstr "Без ограничений (-1)"
+
+msgid "Illimitato (0 s)"
+msgstr "Без ограничений (0 с)"
+
+msgid "Ricerca in corso..."
+msgstr "Идет поиск..."
+
+msgid "Errore temporaneo nella ricerca. Riprova."
+msgstr "Временная ошибка поиска. Попробуйте снова."
+
+msgid "Vai alla categoria dedicata"
+msgstr "Перейти в раздел"
+
+msgid "Apri collegamento"
+msgstr "Открыть ссылку"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "Categorie:"
+msgstr "Категории:"
+
+msgid "Tag:"
+msgstr "Метки:"
+
+msgid "CATEGORIE"
+msgstr "КАТЕГОРИИ"
+
+msgid "TAG"
+msgstr "МЕТКИ"
+
+msgid "PRODOTTI"
+msgstr "ТОВАРЫ"
+
+msgid "Ricerche recenti"
+msgstr "Недавние запросы"
+
+msgid "Cancella"
+msgstr "Очистить"
+
+msgid "Chiudi"
+msgstr "Закрыть"
+
+msgid "Cerca prodotti"
+msgstr "Поиск товаров"
+
+msgid "Pulisci ricerca"
+msgstr "Очистить поиск"
+
+msgid "Risultati ricerca"
+msgstr "Результаты поиска"
+
+msgid "Altezza massima tendina e Pannello Dettagli (px)"
+msgstr "Макс. высота выпадающего списка и панели деталей (px)"
+
+msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
+msgstr "По умолчанию: 450 px (диапазон 220–900 px). Управляет максимальной высотой до появления прокрутки."
+
+msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
+msgstr "Подгонка изображений (миниатюра и панель деталей)"
+
+msgid "Ritaglia e riempi il riquadro (cover)"
+msgstr "Обрезать и заполнить блок (cover)"
+
+msgid "Immagine intera senza tagli per formati rettangolari (contain)"
+msgstr "Целое изображение без обрезки для прямоугольных фото (contain)"
+
+msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
+msgstr "Выберите «contain» для обложек или прямоугольных фото без обрезки."
+
+msgid "Modalità anteprima"
+msgstr "Режим предпросмотра"
+
+msgid "Desktop"
+msgstr "Компьютер"
+
+msgid "Mobile"
+msgstr "Мобильный"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
+msgstr "Обновляется в реальном времени при изменении цветов, углов, высоты списка, формата фото, кнопки поиска и панели деталей."
+
+msgid "Campi rilevati dal campione:"
+msgstr "Поля, найденные в выборке:"
+
+msgid "Cerca o seleziona..."
+msgstr "Поиск или выбор..."
+
+msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
+msgstr "Введите для поиска терминов по всем таксономиям (макс. 30 результатов)..."
+
+msgid "Nessuna opzione corrispondente."
+msgstr "Нет подходящих вариантов."
+
+msgid "Aggiungi"
+msgstr "Добавить"
+
+msgid "Nuovo prefisso (es. Artista:) e premi Invio"
+msgstr "Новый префикс (напр. Artist:) и Enter"
+
+msgid "Sposta prima"
+msgstr "Переместить раньше"
+
+msgid "Sposta dopo"
+msgstr "Переместить позже"
+
+msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
+msgstr "Найдите заполнитель ({title}, {tax:...}, {meta:...}) для вставки в активное поле..."
+
+msgid "Inserimento nel campo:"
+msgstr "Вставка в поле:"
+
+msgid "Aggiungi chiave meta:"
+msgstr "Добавить метаключ:"
+
+msgid "Elementi Risultato"
+msgstr "Элементы результата"
+
+msgid "Sezioni in Alto (Gruppi)"
+msgstr "Верхние разделы (Группы)"
+
+msgid "Tassonomie e Attributi nei Metadati"
+msgstr "Таксономии и атрибуты в метаданных"
+
+msgid "Sezione %s in alto"
+msgstr "Верхний раздел: %s"
+
+msgid "Campi Base"
+msgstr "Основные поля"
+
+msgid "Tassonomie Prodotto"
+msgstr "Таксономии товара"
+
+msgid "Attributi Prodotto"
+msgstr "Атрибуты товара"
+
+msgid "Campi Meta / ACF"
+msgstr "Поля Meta / ACF"
+
+msgid "Campo Meta / ACF personalizzato"
+msgstr "Произвольное поле Meta / ACF"
+
+msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
+msgstr "Выберите базовые поля, таксономии товаров, атрибуты pa_* и произвольные поля для поиска FULLTEXT. Кликните и введите текст для фильтрации."
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
+msgstr "Для каталогов более 100 000 товаров метаключи не сканируются при открытии страницы. Нажмите кнопку выше для выборки последних 500 товаров или введите ключ вручную."
+
+msgid "Prefissi tag per ricerca e ordine di priorità"
+msgstr "Префиксы меток для поиска и приоритета"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Индексирует как полную метку, так и очищенное значение после двоеточия. Используйте стрелки на чипах для задания приоритета."
+
+msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
+msgstr "Найдите и исключите категории, метки, бренды, таксономии, поля или атрибуты из индексации (макс. 30 терминов за запрос)."
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
+msgstr "Настройте формат текста для каждой строки и панели деталей. Сначала выберите одно из 4 полей ниже, затем выберите токен для вставки."
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
+msgstr "Примеры: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "При добавлении новых токенов {meta:field}, {tax:...} или {attr:...} обновите индекс во вкладке 4."
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "В отличие от вкладки 1, эти параметры скрывают префиксы, таксономии, категории, метки или поля только на экране, оставляя их доступными для поиска."
+
+msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
+msgstr "Выберите элементы для каждого товара и сгруппированные разделы (Категории, Метки, Бренды и др.) в верхней части списка."
+
+msgid "Tutti gli attributi (pa_*)"
+msgstr "Все атрибуты (pa_*)"
+
+msgid "Tutti i campi personalizzati selezionati"
+msgstr "Все выбранные произвольные поля"
+
+msgid "Riprendi"
+msgstr "Продолжить"
+
+msgid "Righe orfane rimosse:"
+msgstr "Удалено устаревших строк:"
+
+msgid "Opzioni"
+msgstr "Параметры"
+
+msgid "Personalizzato"
+msgstr "Пользовательский"
+
+msgid "Segnaposto"
+msgstr "Заполнитель"
+
+msgid "Post Meta"
+msgstr "Метаданные записи"
+
+msgid "es:"
+msgstr "напр.:"
+
+msgid "Testi predefiniti della lingua applicati ai campi."
+msgstr "Стандартные тексты языка применены к полям."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+msgstr "Произвольные поля (ACF / meta) и Универсальные префиксы"
+
+msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+msgstr "Универсальные префиксы для поиска и приоритета сортировки (все таксономии, атрибуты и метаполя)"
+
+msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
+msgstr "Применяется к категориям, меткам, пользовательским таксономиям, атрибутам pa_* и полям meta/ACF: индексирует как полное значение, так и часть после двоеточия, задавая приоритет отображения (по алфавиту внутри групп)."
+
+msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Скрывать префиксы только при отображении для меток, категорий, таксономий, атрибутов и метаполей (напр., «Vasco Rossi» вместо «Artista: Vasco Rossi»)"
+
+msgid "Applica testi predefiniti della lingua"
+msgstr "Применить стандартные тексты языка"
+
+msgid "Studio Pro"
+msgstr "Studio Pro"
+
+msgid "Elettronica, Audio"
+msgstr "Электроника, Аудио"
+
+msgid "Cuffie Wireless"
+msgstr "Беспроводные наушники"
+
+msgid "Audio · Bluetooth, Hi-Fi"
+msgstr "Аудио · Bluetooth, Hi-Fi"
+
+msgid "Microfono Condenser USB"
+msgstr "USB конденсаторный микрофон"
+
+msgid "Elettronica · Podcast"
+msgstr "Электроника · Подкасты"
+
+msgid "Interfaccia Audio 2x2"
+msgstr "Аудиоинтерфейс 2x2"
+
+msgid "Audio · Studio"
+msgstr "Аудио · Студия"
+
+msgid "Cuffie Wireless Studio Pro"
+msgstr "Беспроводные наушники Studio Pro"

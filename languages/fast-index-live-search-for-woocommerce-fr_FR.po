@@ -1,0 +1,901 @@
+# Translation (fr_FR) for Fast Index Live Search for WooCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr_FR\n"
+"X-Domain: fast-index-live-search-for-woocommerce\n"
+
+msgid "Cerca nel catalogo prodotti..."
+msgstr "Rechercher dans le catalogue produits..."
+
+msgid "Nessun prodotto trovato."
+msgstr "Aucun produit trouvé."
+
+msgid "Vedi tutti i risultati"
+msgstr "Voir tous les résultats"
+
+msgid "Richiedi"
+msgstr "Demander"
+
+msgid "Cerca"
+msgstr "Rechercher"
+
+msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+msgstr "Fast Index Live Search for WooCommerce nécessite que WooCommerce soit installé et actif."
+
+msgid "Fast Index Search"
+msgstr "Fast Index Search"
+
+msgid "Inizializzazione indicizzazione..."
+msgstr "Initialisation de l’indexation..."
+
+msgid "Indicizzazione in corso:"
+msgstr "Indexation en cours :"
+
+msgid "Indicizzazione completata con successo!"
+msgstr "Indexation terminée avec succès !"
+
+msgid "Indicizzazione in pausa."
+msgstr "Indexation en pause."
+
+msgid "Operazione annullata."
+msgstr "Opération annulée."
+
+msgid "Errore temporaneo sul lotto, nuovo tentativo..."
+msgstr "Erreur temporaire sur le lot, nouvelle tentative..."
+
+msgid "Errore durante la chiamata di rete."
+msgstr "Erreur lors de la requête réseau."
+
+msgid "Rimozione righe orfane in corso..."
+msgstr "Suppression des lignes orphelines..."
+
+msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
+msgstr "Voulez-vous vider la table d’index avant de reconstruire tout le catalogue ?"
+
+msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
+msgstr "Voulez-vous réinitialiser toutes les statistiques de recherche collectées ?"
+
+msgid "Seleziona icona o logo per il pulsante Cerca"
+msgstr "Sélectionner une icône ou un logo pour le bouton Rechercher"
+
+msgid "Usa immagine"
+msgstr "Utiliser l’image"
+
+msgid "Rimuovi"
+msgstr "Supprimer"
+
+msgid "es. mp3"
+msgstr "ex. mp3"
+
+msgid "es. /categoria/elettronica/"
+msgstr "ex. /categorie-produit/electronique/"
+
+msgid "Analisi campione prodotti in corso..."
+msgstr "Analyse de l'échantillon de produits en cours..."
+
+msgid "Nessun campo personalizzato pubblico rilevato nel campione."
+msgstr "Aucun champ personnalisé public détecté dans l'échantillon."
+
+msgid "Errore durante il rilevamento dei campi personalizzati."
+msgstr "Erreur lors de la détection des champs personnalisés."
+
+msgid "Permessi insufficienti."
+msgstr "Permissions insuffisantes."
+
+msgid "Non hai i permessi per accedere a questa pagina."
+msgstr "Vous n’avez pas l’autorisation d’accéder à cette page."
+
+msgid "Salvato"
+msgstr "Enregistré"
+
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
+msgstr "Moteur de recherche MySQL 8 / InnoDB FULLTEXT avec table d’index dédiée pour les catalogues WooCommerce volumineux."
+
+msgid "Impostazioni salvate correttamente."
+msgstr "Paramètres enregistrés avec succès."
+
+msgid "Statistiche di ricerca azzerate correttamente."
+msgstr "Statistiques de recherche réinitialisées."
+
+msgid "1. Ricerca e Indice"
+msgstr "1. Recherche et Index"
+
+msgid "2. Tendina e Pannello Dettagli"
+msgstr "2. Liste et Panneau Détails"
+
+msgid "3. Aspetto, Lingua e Layout"
+msgstr "3. Design, Langue et Disposition"
+
+msgid "4. Reindirizzamenti e Indicizzazione"
+msgstr "4. Redirections et Indexation"
+
+msgid "5. Statistiche di Ricerca"
+msgstr "5. Statistiques de Recherche"
+
+msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
+msgstr "Champs inclus dans la recherche (index FULLTEXT)"
+
+msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
+msgstr "Choisissez quelles données produit sont analysées et recherchées par le moteur."
+
+msgid "Titolo prodotto"
+msgstr "Titre du produit"
+
+msgid "Descrizione completa"
+msgstr "Description complète"
+
+msgid "Descrizione breve"
+msgstr "Description courte"
+
+msgid "Codice SKU"
+msgstr "SKU"
+
+msgid "Categorie prodotto"
+msgstr "Catégories de produits"
+
+msgid "Tag prodotto"
+msgstr "Étiquettes produit"
+
+msgid "Attributi WooCommerce (pa_*)"
+msgstr "Attributs WooCommerce (pa_*)"
+
+msgid "Campi personalizzati (ACF / meta)"
+msgstr "Champs personnalisés (ACF / meta)"
+
+msgid "Tolleranza refusi e Sinonimi"
+msgstr "Tolérance aux fautes et Synonymes"
+
+msgid "Ricerca approssimata (tolleranza errori)"
+msgstr "Recherche approximative (tolérance aux fautes)"
+
+msgid "Disabilitata (solo corrispondenza esatta)"
+msgstr "Désactivée (correspondance exacte uniquement)"
+
+msgid "Normale (tollera 1-2 errori di battitura)"
+msgstr "Modérée (tolère 1 à 2 fautes de frappe)"
+
+msgid "Forte (tollera più varianti ortografiche)"
+msgstr "Forte (tolère davantage de variantes orthographiques)"
+
+msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
+msgstr "S'active automatiquement lorsque la recherche exacte ne donne aucun résultat."
+
+msgid "Sinonimi personalizzati (1 gruppo per riga)"
+msgstr "Synonymes personnalisés (1 groupe par ligne)"
+
+msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
+msgstr "Saisissez des termes équivalents séparés par des virgules, un groupe par ligne."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
+msgstr "Champs personnalisés (ACF / meta) et Préfixes d'étiquettes"
+
+msgid "Rileva campi personalizzati (su richiesta)"
+msgstr "Détecter les champs personnalisés (à la demande)"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
+msgstr "Pour les catalogues de plus de 100 000 produits, les champs méta ne sont pas analysés au chargement. Cliquez ci-dessus pour échantillonner les 500 derniers produits ou saisissez les clés manuellement."
+
+msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
+msgstr "Aucun champ sélectionné ou détecté pour l'instant. Utilisez « Détecter les champs personnalisés » ou saisissez les clés ci-dessous."
+
+msgid "Chiavi meta manuali ricercabili (separate da virgola)"
+msgstr "Clés méta manuelles recherchables (séparées par des virgules)"
+
+msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
+msgstr "Préfixes d'étiquettes pour recherche et ordre de priorité (séparés par des virgules)"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Indexe l'étiquette complète et la valeur nettoyée après les deux-points. L'ordre des préfixes définit aussi l'ordre d'affichage (alphabétique par groupe, puis les autres étiquettes)."
+
+msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
+msgstr "Exclus de l'index (ni indexés ni recherchables)"
+
+msgid "Escludi prodotti esauriti dai risultati"
+msgstr "Exclure les produits en rupture de stock des résultats"
+
+msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
+msgstr "Catégories exclues de l'index (ID ou slugs séparés par des virgules)"
+
+msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
+msgstr "Ces catégories ne seront ni enregistrées dans l'index ni affichées dans les résultats (aucune requête lourde au chargement)."
+
+msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
+msgstr "Étiquettes exclues de l'index (ID ou slugs séparés par des virgules)"
+
+msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
+msgstr "Ces étiquettes ne seront ni indexées ni utilisées dans la recherche (optimisé pour 10 460+ étiquettes)."
+
+msgid "Comportamento e Testi della Tendina"
+msgstr "Comportement et Textes de la Liste"
+
+msgid "Numero massimo di risultati (1–50)"
+msgstr "Nombre maximal de résultats (1–50)"
+
+msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
+msgstr "Par défaut : 20. Appliqué à la limite SQL et à la liste déroulante."
+
+msgid "Caratteri minimi per avviare la ricerca (1–5)"
+msgstr "Caractères minimum pour lancer la recherche (1–5)"
+
+msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
+msgstr "Nombre minimum de caractères saisis avant d'envoyer la requête au serveur."
+
+msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
+msgstr "Délai de frappe en ms (attente avant la recherche)"
+
+msgid "Testo suggerito nella barra di ricerca"
+msgstr "Texte indicatif de la barre de recherche"
+
+msgid "Messaggio \"Nessun risultato\""
+msgstr "Message « Aucun résultat »"
+
+msgid "Testo \"Vedi tutti i risultati\""
+msgstr "Texte « Voir tous les résultats »"
+
+msgid "Cronologia ricerche utente"
+msgstr "Historique de recherche utilisateur"
+
+msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
+msgstr "Afficher les recherches récentes du navigateur lorsque la barre est sélectionnée"
+
+msgid "Composizione a Segnaposto Universali (Token)"
+msgstr "Composition par Jetons Universels (Tokens)"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
+msgstr "Personnalisez la composition des textes dans chaque ligne et le Panneau Détails pour toute boutique. Cliquez sur un jeton pour l'insérer ; les séparateurs vides sont nettoyés automatiquement."
+
+msgid "Segnaposto disponibili"
+msgstr "Jetons disponibles"
+
+msgid "Formato titolo risultato"
+msgstr "Format du titre du résultat"
+
+msgid "Formato riga metadati risultato"
+msgstr "Format de ligne de métadonnées du résultat"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
+msgstr "Exemples : « {categories} · {tags} », « {sku} · {categories} · {meta:marque} »."
+
+msgid "Formato descrizione breve risultato"
+msgstr "Format de description courte du résultat"
+
+msgid "Formato metadati Pannello Dettagli"
+msgstr "Format des métadonnées du Panneau Détails"
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "Si vous utilisez de nouveaux jetons {meta:nom_champ}, réindexez dans l'Onglet 4 pour les enregistrer."
+
+msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
+msgstr "Filtres uniquement visuels (restent indexés et recherchables)"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "Contrairement à l'Onglet 1, ces options masquent uniquement l'affichage des préfixes, catégories ou étiquettes tout en les gardant actifs pour la recherche."
+
+msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Masquer les préfixes d'étiquettes à l'affichage uniquement (ex. afficher « Vasco Rossi » au lieu de « Artiste : Vasco Rossi »)"
+
+msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Catégories masquées à l'affichage uniquement (ID ou slugs séparés par des virgules)"
+
+msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
+msgstr "Les produits de ces catégories restent recherchables, mais leurs libellés sont masqués dans les résultats et les groupes en haut."
+
+msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Étiquettes masquées à l'affichage uniquement (ID ou slugs séparés par des virgules)"
+
+msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
+msgstr "Les produits ayant ces étiquettes restent recherchables, mais l'étiquette est masquée dans la liste et le Panneau Détails."
+
+msgid "Elementi visibili e Gruppi nella lista risultati"
+msgstr "Éléments visibles & groupes de résultats"
+
+msgid "Immagine miniatura"
+msgstr "Image miniature"
+
+msgid "Categorie per prodotto"
+msgstr "Catégories par produit"
+
+msgid "Tag per prodotto"
+msgstr "Étiquettes par produit"
+
+msgid "Sezione Categorie in alto"
+msgstr "Section Catégories en haut"
+
+msgid "Sezione Tag in alto"
+msgstr "Section Étiquettes en haut"
+
+msgid "Prezzo"
+msgstr "Prix"
+
+msgid "Pulsante azione"
+msgstr "Bouton d’action"
+
+msgid "Limite caratteri descrizione breve"
+msgstr "Limite de caractères description courte"
+
+msgid "Pannello Dettagli laterale e Pulsante Azione"
+msgstr "Panneau Détails latéral et Bouton d'Action"
+
+msgid "Pannello Dettagli al passaggio del mouse"
+msgstr "Panneau Détails au survol"
+
+msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
+msgstr "Afficher le Panneau Détails latéral lors du survol d'un résultat"
+
+msgid "Selettore quantità (- / +)"
+msgstr "Sélecteur de quantité (- / +)"
+
+msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
+msgstr "Afficher le sélecteur de quantité près du bouton dans le Panneau Détails"
+
+msgid "Testo pulsante azione"
+msgstr "Libellé du bouton d’action"
+
+msgid "Comportamento pulsante azione"
+msgstr "Comportement du bouton d’action"
+
+msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
+msgstr "Ajout direct au panier (?add-to-cart=ID)"
+
+msgid "Collegamento diretto alla scheda prodotto"
+msgstr "Lien direct vers la fiche produit"
+
+msgid "Lingue Bacheca e Barra Pubblica"
+msgstr "Langues Administration et Boutique"
+
+msgid "Lingua Bacheca del Plugin"
+msgstr "Langue de l'Administration du Plugin"
+
+msgid "Lingua Barra di Ricerca sul Sito"
+msgstr "Langue de la Barre de Recherche sur le Site"
+
+msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
+msgstr "Choisissez la langue des libellés système de la liste et des résultats sur le site indépendamment du tableau de bord."
+
+msgid "Aspetto, Dispositivi Mobili e Caricamento"
+msgstr "Apparence, Mobiles et Chargement"
+
+msgid "Mostra pulsante Cerca"
+msgstr "Afficher le bouton Rechercher"
+
+msgid "Visualizza il pulsante di invio all’interno della barra"
+msgstr "Affiche le bouton d’envoi dans la barre de recherche"
+
+msgid "Larghezza massima barra (px)"
+msgstr "Largeur maximale de la barre (px)"
+
+msgid "0 = larghezza piena al 100% del contenitore."
+msgstr "0 = pleine largeur à 100 % du conteneur."
+
+msgid "Arrotondamento bordi (px)"
+msgstr "Arrondi des bords (px)"
+
+msgid "Indicatore di caricamento"
+msgstr "Indicateur de chargement"
+
+msgid "Mostra rotellina animata durante il caricamento dei risultati"
+msgstr "Afficher une icône animée pendant le chargement des résultats"
+
+msgid "Schermo intero mobile e Sfondo oscurato"
+msgstr "Plein écran mobile et Arrière-plan assombri"
+
+msgid "Apri ricerca a schermo intero sui dispositivi mobili"
+msgstr "Ouvrir la recherche en plein écran sur mobile"
+
+msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
+msgstr "Assombrir l’arrière-plan de la page lorsque le menu est ouvert"
+
+msgid "Soglia schermo mobile (px)"
+msgstr "Seuil d'écran mobile (px)"
+
+msgid "Contenuto pulsante Cerca"
+msgstr "Contenu du bouton Rechercher"
+
+msgid "Icona lente predefinita"
+msgstr "Icône loupe par défaut"
+
+msgid "Immagine o logo personalizzato (Libreria Media)"
+msgstr "Image ou logo personnalisé (Médiathèque)"
+
+msgid "Solo testo"
+msgstr "Texte uniquement"
+
+msgid "Icona + Testo"
+msgstr "Icône + Texte"
+
+msgid "Testo pulsante Cerca"
+msgstr "Texte du bouton Rechercher"
+
+msgid "Logo / Icona personalizzata"
+msgstr "Logo / Icône personnalisée"
+
+msgid "Carica / Scegli logo pulsante"
+msgstr "Téléverser / Choisir le logo du bouton"
+
+msgid "Animazione visiva"
+msgstr "Animation visuelle"
+
+msgid "Nessuna animazione"
+msgstr "Aucune animation"
+
+msgid "Ingrandimento leggero al passaggio del cursore"
+msgstr "Léger zoom au survol"
+
+msgid "Riflesso luminoso al passaggio del cursore"
+msgstr "Reflet lumineux au survol"
+
+msgid "Espansione morbida della barra alla selezione"
+msgstr "Extension fluide de la barre à la sélection"
+
+msgid "Tavolozza Colori"
+msgstr "Palette de Couleurs"
+
+msgid "Chiaro"
+msgstr "Clair"
+
+msgid "Scuro"
+msgstr "Sombre"
+
+msgid "Sfondo barra ricerca"
+msgstr "Fond de la barre de recherche"
+
+msgid "Testo digitato nella barra"
+msgstr "Texte saisi dans la barre"
+
+msgid "Sfondo pulsante Cerca"
+msgstr "Fond du bouton Rechercher"
+
+msgid "Sfondo pulsante Cerca al passaggio"
+msgstr "Fond du bouton Rechercher au survol"
+
+msgid "Sfondo tendina risultati"
+msgstr "Fond de la liste des résultats"
+
+msgid "Sfondo riga al passaggio"
+msgstr "Fond de ligne au survol"
+
+msgid "Testo tendina risultati"
+msgstr "Texte de la liste des résultats"
+
+msgid "Evidenziazione parola cercata"
+msgstr "Surlignage du mot recherché"
+
+msgid "Colore bordi e divisori"
+msgstr "Couleur des bordures et séparateurs"
+
+msgid "Sfondo Pannello Dettagli"
+msgstr "Fond du Panneau Détails"
+
+msgid "Testo Pannello Dettagli"
+msgstr "Texte du Panneau Détails"
+
+msgid "Sfondo pulsante azione"
+msgstr "Fond du bouton d’action"
+
+msgid "Sfondo pulsante azione al passaggio"
+msgstr "Fond du bouton d'action au survol"
+
+msgid "Anteprima Live in Bacheca"
+msgstr "Aperçu en Direct"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
+msgstr "Se met à jour en temps réel selon les couleurs, bordures, bouton Rechercher, animations et Panneau Détails."
+
+msgid "CATEGORIE:"
+msgstr "CATÉGORIES :"
+
+msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
+msgstr "Casque de studio avec réduction active du bruit et étui de transport."
+
+msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
+msgstr "Redirections Rapides 302 (exécution immédiate)"
+
+msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
+msgstr "Associez des mots-clés exacts à une URL cible. La validation déclenche une redirection 302 immédiate et un lien rapide apparaît dans la liste."
+
+msgid "Parola chiave esatta"
+msgstr "Mot-clé exact"
+
+msgid "Indirizzo di destinazione"
+msgstr "URL de destination"
+
+msgid "Azione"
+msgstr "Action"
+
+msgid "+ Aggiungi regola"
+msgstr "+ Ajouter une règle"
+
+msgid "Shortcode e Sostituzione Barra WooCommerce"
+msgstr "Shortcode & Remplacement Barre WooCommerce"
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
+msgstr "Attributs optionnels : placeholder=\"...\" class=\"...\""
+
+msgid "Sostituisci barra WooCommerce"
+msgstr "Remplacer la barre WooCommerce"
+
+msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
+msgstr "Remplacer automatiquement la barre de recherche WooCommerce par défaut"
+
+msgid "Prodotti per blocco di indicizzazione (25–500)"
+msgstr "Produits par lot d'indexation (25–500)"
+
+msgid "Applica valore consigliato (%d)"
+msgstr "Appliquer la valeur recommandée (%d)"
+
+msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
+msgstr "Calculé automatiquement selon la mémoire PHP, le temps d'exécution maximal et le nombre de produits, tout en restant modifiable."
+
+msgid "Risorse Server e Calibrazione Lotti"
+msgstr "Ressources Serveur et Calibration des Lots"
+
+msgid "Limite memoria PHP"
+msgstr "Limite mémoire PHP"
+
+msgid "Tempo massimo esecuzione"
+msgstr "Temps maximal d'exécution"
+
+msgid "Versione PHP"
+msgstr "Version PHP"
+
+msgid "Blocco sicuro consigliato"
+msgstr "Lot sûr recommandé"
+
+msgid "prodotti"
+msgstr "produits"
+
+msgid "Stato Tabella Indice e Indicizzazione a Lotti"
+msgstr "État de l'Index et Indexation par Lots"
+
+msgid "Prodotti Pubblicati"
+msgstr "Produits Publiés"
+
+msgid "Prodotti Indicizzati"
+msgstr "Produits Indexés"
+
+msgid "Dimensione Tabella"
+msgstr "Taille de la Table"
+
+msgid "Ultimo aggiornamento"
+msgstr "Dernière mise à jour"
+
+msgid "Mai"
+msgstr "Jamais"
+
+msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
+msgstr "Vider complètement l'index avant de démarrer (recommandé après modification des champs ou exclusions)"
+
+msgid "Indicizza / Aggiorna catalogo"
+msgstr "Indexer / Mettre à jour le catalogue"
+
+msgid "Pausa"
+msgstr "Pause"
+
+msgid "Annulla"
+msgstr "Annuler"
+
+msgid "Rimuovi righe orfane"
+msgstr "Nettoyer les lignes orphelines"
+
+msgid "Pronto per l’indicizzazione."
+msgstr "Prêt pour l’indexation."
+
+msgid "Statistiche di Ricerca e Parole Critiche"
+msgstr "Statistiques de Recherche et Mots Critiques"
+
+msgid "Esporta CSV"
+msgstr "Exporter CSV"
+
+msgid "Azzera statistiche"
+msgstr "Réinitialiser les statistiques"
+
+msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
+msgstr "Activer la collecte des statistiques de recherche dans la table dédiée wp_filswc_analytics"
+
+msgid "Ricerche nella tendina"
+msgstr "Recherches dans la liste"
+
+msgid "Ricerche da pagina risultati"
+msgstr "Recherches soumises"
+
+msgid "% Ricerche con risultati"
+msgstr "% Recherches avec résultats"
+
+msgid "Ricerche critiche senza risultati"
+msgstr "Recherches critiques sans résultats"
+
+msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
+msgstr "Requêtes utilisateur ayant retourné zéro produit. Utiles pour ajouter des synonymes dans l'Onglet 1."
+
+msgid "Nessuna ricerca critica registrata finora."
+msgstr "Aucune recherche critique enregistrée pour le moment."
+
+msgid "Parola cercata"
+msgstr "Terme recherché"
+
+msgid "Ripetizioni (0 risultati)"
+msgstr "Répétitions (0 résultat)"
+
+msgid "Ultima ricerca"
+msgstr "Dernière recherche"
+
+msgid "Ricerche più frequenti (Tendina)"
+msgstr "Recherches les plus fréquentes (Liste)"
+
+msgid "Nessun dato disponibile."
+msgstr "Aucune donnée disponible."
+
+msgid "Ricerche"
+msgstr "Recherches"
+
+msgid "Risultati"
+msgstr "Résultats"
+
+msgid "Ricerche più frequenti (Invio Modulo)"
+msgstr "Recherches les plus fréquentes (Validation)"
+
+msgid "Salva tutte le impostazioni"
+msgstr "Enregistrer tous les paramètres"
+
+msgid "Ripristina predefiniti"
+msgstr "Rétablir les valeurs par défaut"
+
+msgid "Automatico (lingua del sito WordPress)"
+msgstr "Automatique (langue du site WordPress)"
+
+msgid "Illimitata (-1)"
+msgstr "Illimitée (-1)"
+
+msgid "Illimitato (0 s)"
+msgstr "Illimité (0 s)"
+
+msgid "Ricerca in corso..."
+msgstr "Recherche en cours..."
+
+msgid "Errore temporaneo nella ricerca. Riprova."
+msgstr "Erreur temporaire de recherche. Veuillez réessayer."
+
+msgid "Vai alla categoria dedicata"
+msgstr "Aller à la catégorie dédiée"
+
+msgid "Apri collegamento"
+msgstr "Ouvrir le lien"
+
+msgid "SKU:"
+msgstr "UGS :"
+
+msgid "Categorie:"
+msgstr "Catégories :"
+
+msgid "Tag:"
+msgstr "Étiquettes :"
+
+msgid "CATEGORIE"
+msgstr "CATÉGORIES"
+
+msgid "TAG"
+msgstr "ÉTIQUETTES"
+
+msgid "PRODOTTI"
+msgstr "PRODUITS"
+
+msgid "Ricerche recenti"
+msgstr "Recherches récentes"
+
+msgid "Cancella"
+msgstr "Effacer"
+
+msgid "Chiudi"
+msgstr "Fermer"
+
+msgid "Cerca prodotti"
+msgstr "Rechercher des produits"
+
+msgid "Pulisci ricerca"
+msgstr "Effacer la recherche"
+
+msgid "Risultati ricerca"
+msgstr "Résultats de recherche"
+
+msgid "Altezza massima tendina e Pannello Dettagli (px)"
+msgstr "Hauteur maximale de la liste et du Panneau Détails (px)"
+
+msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
+msgstr "Par défaut : 450 px (plage 220–900 px). Règle la hauteur maximale avant le défilement interne."
+
+msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
+msgstr "Ajustement des images (miniature et Panneau Détails)"
+
+msgid "Ritaglia e riempi il riquadro (cover)"
+msgstr "Rogner et remplir le cadre (cover)"
+
+msgid "Immagine intera senza tagli per formati rettangolari (contain)"
+msgstr "Image entière sans rognage pour formats rectangulaires (contain)"
+
+msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
+msgstr "Choisissez « contain » si vous utilisez des pochettes ou des images rectangulaires qui ne doivent pas être rognées."
+
+msgid "Modalità anteprima"
+msgstr "Mode d’aperçu"
+
+msgid "Desktop"
+msgstr "Bureau"
+
+msgid "Mobile"
+msgstr "Mobile"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
+msgstr "Se met à jour en temps réel selon les couleurs, bordures, hauteur de liste, format d’image, bouton Rechercher et Panneau Détails."
+
+msgid "Campi rilevati dal campione:"
+msgstr "Champs détectés dans l’échantillon :"
+
+msgid "Cerca o seleziona..."
+msgstr "Rechercher ou sélectionner..."
+
+msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
+msgstr "Saisissez pour rechercher des termes dans toutes les taxonomies (30 résultats max)..."
+
+msgid "Nessuna opzione corrispondente."
+msgstr "Aucune option correspondante."
+
+msgid "Aggiungi"
+msgstr "Ajouter"
+
+msgid "Nuovo prefisso (es. Artista:) e premi Invio"
+msgstr "Nouveau préfixe (ex. Artiste :) et appuyez sur Entrée"
+
+msgid "Sposta prima"
+msgstr "Déplacer avant"
+
+msgid "Sposta dopo"
+msgstr "Déplacer après"
+
+msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
+msgstr "Rechercher un jeton ({title}, {tax:...}, {meta:...}) à insérer dans le champ actif..."
+
+msgid "Inserimento nel campo:"
+msgstr "Insertion dans le champ :"
+
+msgid "Aggiungi chiave meta:"
+msgstr "Ajouter la clé méta :"
+
+msgid "Elementi Risultato"
+msgstr "Éléments du Résultat"
+
+msgid "Sezioni in Alto (Gruppi)"
+msgstr "Sections Supérieures (Groupes)"
+
+msgid "Tassonomie e Attributi nei Metadati"
+msgstr "Taxonomies et Attributs dans les Métadonnées"
+
+msgid "Sezione %s in alto"
+msgstr "Section %s en haut"
+
+msgid "Campi Base"
+msgstr "Champs de Base"
+
+msgid "Tassonomie Prodotto"
+msgstr "Taxonomies Produit"
+
+msgid "Attributi Prodotto"
+msgstr "Attributs Produit"
+
+msgid "Campi Meta / ACF"
+msgstr "Champs Méta / ACF"
+
+msgid "Campo Meta / ACF personalizzato"
+msgstr "Champ Méta / ACF personnalisé"
+
+msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
+msgstr "Choisissez les champs de base, taxonomies produit, attributs pa_* et champs personnalisés inclus dans la recherche FULLTEXT. Cliquez dans le champ et tapez pour filtrer et ajouter."
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
+msgstr "Pour les catalogues de plus de 100 000 produits, les champs méta ne sont pas analysés au chargement. Cliquez ci-dessus pour échantillonner les 500 derniers produits ou saisissez une clé personnalisée."
+
+msgid "Prefissi tag per ricerca e ordine di priorità"
+msgstr "Préfixes d’étiquettes pour recherche et ordre de priorité"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Indexe l’étiquette complète et la valeur nettoyée après les deux-points. Utilisez les flèches sur les puces pour définir l’ordre de priorité (alphabétique par groupe, puis autres étiquettes)."
+
+msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
+msgstr "Recherchez et excluez catégories, étiquettes, marques, taxonomies, champs ou attributs de l’indexation. Maximum 30 termes par requête pour rester instantané avec plus de 10 460 étiquettes."
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
+msgstr "Personnalisez précisément la composition des textes dans chaque ligne et le panneau détails. Sélectionnez d’abord un des 4 champs ci-dessous, puis choisissez un jeton dans la liste filtrable pour l’insérer au curseur."
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
+msgstr "Exemples : \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marque}\"."
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "Si vous utilisez de nouveaux jetons {meta:nom_champ}, {tax:...} ou {attr:...}, mettez à jour l’index dans l’onglet 4."
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "Contrairement à l’onglet 1, ces options masquent uniquement l’affichage des préfixes, taxonomies, catégories, étiquettes ou champs tout en les conservant actifs pour la recherche."
+
+msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
+msgstr "Choisissez les éléments affichés par produit et les sections groupées (Catégories, Étiquettes, Marques ou autres taxonomies) en haut de la liste."
+
+msgid "Tutti gli attributi (pa_*)"
+msgstr "Tous les attributs (pa_*)"
+
+msgid "Tutti i campi personalizzati selezionati"
+msgstr "Tous les champs personnalisés sélectionnés"
+
+msgid "Riprendi"
+msgstr "Reprendre"
+
+msgid "Righe orfane rimosse:"
+msgstr "Lignes orphelines supprimées :"
+
+msgid "Opzioni"
+msgstr "Options"
+
+msgid "Personalizzato"
+msgstr "Personnalisé"
+
+msgid "Segnaposto"
+msgstr "Jeton"
+
+msgid "Post Meta"
+msgstr "Métadonnées"
+
+msgid "es:"
+msgstr "ex. :"
+
+msgid "Testi predefiniti della lingua applicati ai campi."
+msgstr "Textes par défaut de la langue appliqués aux champs."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+msgstr "Champs personnalisés (ACF / meta) et Préfixes universels"
+
+msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+msgstr "Préfixes universels pour la recherche et l’ordre de priorité (toutes taxonomies, attributs et méta)"
+
+msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
+msgstr "Appliqué aux catégories, étiquettes, taxonomies personnalisées, attributs pa_* et champs méta/ACF : indexe la valeur complète et la partie nettoyée après les deux-points, et définit l’ordre d’affichage (alphabétique par groupe)."
+
+msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Masquer les préfixes à l’affichage uniquement pour les étiquettes, catégories, taxonomies, attributs et méta (ex. afficher « Vasco Rossi » au lieu de « Artiste : Vasco Rossi »)"
+
+msgid "Applica testi predefiniti della lingua"
+msgstr "Appliquer les textes par défaut de la langue"
+
+msgid "Studio Pro"
+msgstr "Studio Pro"
+
+msgid "Elettronica, Audio"
+msgstr "Électronique, Audio"
+
+msgid "Cuffie Wireless"
+msgstr "Casque Sans Fil"
+
+msgid "Audio · Bluetooth, Hi-Fi"
+msgstr "Audio · Bluetooth, Hi-Fi"
+
+msgid "Microfono Condenser USB"
+msgstr "Microphone à Condensateur USB"
+
+msgid "Elettronica · Podcast"
+msgstr "Électronique · Podcast"
+
+msgid "Interfaccia Audio 2x2"
+msgstr "Interface Audio 2x2"
+
+msgid "Audio · Studio"
+msgstr "Audio · Studio"
+
+msgid "Cuffie Wireless Studio Pro"
+msgstr "Casque Sans Fil Studio Pro"

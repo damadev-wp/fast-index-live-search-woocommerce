@@ -1,0 +1,901 @@
+# Translation (en_US) for Fast Index Live Search for WooCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_US\n"
+"X-Domain: fast-index-live-search-for-woocommerce\n"
+
+msgid "Cerca nel catalogo prodotti..."
+msgstr "Search product catalog..."
+
+msgid "Nessun prodotto trovato."
+msgstr "No products found."
+
+msgid "Vedi tutti i risultati"
+msgstr "View all results"
+
+msgid "Richiedi"
+msgstr "Request"
+
+msgid "Cerca"
+msgstr "Search"
+
+msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+msgstr "Fast Index Live Search for WooCommerce requires WooCommerce to be installed and active."
+
+msgid "Fast Index Search"
+msgstr "Fast Index Search"
+
+msgid "Inizializzazione indicizzazione..."
+msgstr "Initializing indexing..."
+
+msgid "Indicizzazione in corso:"
+msgstr "Indexing in progress:"
+
+msgid "Indicizzazione completata con successo!"
+msgstr "Indexing completed successfully!"
+
+msgid "Indicizzazione in pausa."
+msgstr "Indexing paused."
+
+msgid "Operazione annullata."
+msgstr "Operation cancelled."
+
+msgid "Errore temporaneo sul lotto, nuovo tentativo..."
+msgstr "Temporary batch error, retrying..."
+
+msgid "Errore durante la chiamata di rete."
+msgstr "Network request error."
+
+msgid "Rimozione righe orfane in corso..."
+msgstr "Removing orphan rows..."
+
+msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
+msgstr "Do you want to truncate the index table before rebuilding the entire catalog?"
+
+msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
+msgstr "Do you want to reset all collected search analytics?"
+
+msgid "Seleziona icona o logo per il pulsante Cerca"
+msgstr "Select icon or logo for the Search button"
+
+msgid "Usa immagine"
+msgstr "Use image"
+
+msgid "Rimuovi"
+msgstr "Remove"
+
+msgid "es. mp3"
+msgstr "e.g. mp3"
+
+msgid "es. /categoria/elettronica/"
+msgstr "e.g. /product-category/electronics/"
+
+msgid "Analisi campione prodotti in corso..."
+msgstr "Sampling products in progress..."
+
+msgid "Nessun campo personalizzato pubblico rilevato nel campione."
+msgstr "No public custom fields detected in the sample."
+
+msgid "Errore durante il rilevamento dei campi personalizzati."
+msgstr "Error while detecting custom fields."
+
+msgid "Permessi insufficienti."
+msgstr "Insufficient permissions."
+
+msgid "Non hai i permessi per accedere a questa pagina."
+msgstr "You do not have permission to access this page."
+
+msgid "Salvato"
+msgstr "Saved"
+
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
+msgstr "MySQL 8 / InnoDB FULLTEXT search engine with a dedicated index table for high-volume WooCommerce catalogs."
+
+msgid "Impostazioni salvate correttamente."
+msgstr "Settings saved successfully."
+
+msgid "Statistiche di ricerca azzerate correttamente."
+msgstr "Search analytics reset successfully."
+
+msgid "1. Ricerca e Indice"
+msgstr "1. Search & Index"
+
+msgid "2. Tendina e Pannello Dettagli"
+msgstr "2. Dropdown & Details Panel"
+
+msgid "3. Aspetto, Lingua e Layout"
+msgstr "3. Design, Language & Layout"
+
+msgid "4. Reindirizzamenti e Indicizzazione"
+msgstr "4. Redirects & Indexing"
+
+msgid "5. Statistiche di Ricerca"
+msgstr "5. Search Analytics"
+
+msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
+msgstr "Fields included in search (FULLTEXT index)"
+
+msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
+msgstr "Choose which product data is analyzed and searched by the search engine."
+
+msgid "Titolo prodotto"
+msgstr "Product title"
+
+msgid "Descrizione completa"
+msgstr "Full description"
+
+msgid "Descrizione breve"
+msgstr "Short description"
+
+msgid "Codice SKU"
+msgstr "SKU"
+
+msgid "Categorie prodotto"
+msgstr "Product categories"
+
+msgid "Tag prodotto"
+msgstr "Product tags"
+
+msgid "Attributi WooCommerce (pa_*)"
+msgstr "WooCommerce attributes (pa_*)"
+
+msgid "Campi personalizzati (ACF / meta)"
+msgstr "Custom fields (ACF / meta)"
+
+msgid "Tolleranza refusi e Sinonimi"
+msgstr "Typo tolerance & Synonyms"
+
+msgid "Ricerca approssimata (tolleranza errori)"
+msgstr "Fuzzy matching (typo tolerance)"
+
+msgid "Disabilitata (solo corrispondenza esatta)"
+msgstr "Disabled (exact match only)"
+
+msgid "Normale (tollera 1-2 errori di battitura)"
+msgstr "Moderate (tolerates 1–2 typos)"
+
+msgid "Forte (tollera più varianti ortografiche)"
+msgstr "High (tolerates broader spelling variations)"
+
+msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
+msgstr "Automatically triggers when exact search returns zero results."
+
+msgid "Sinonimi personalizzati (1 gruppo per riga)"
+msgstr "Custom synonyms (1 group per line)"
+
+msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
+msgstr "Enter comma-separated equivalent terms, one group per line."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
+msgstr "Custom fields (ACF / meta) & Tag prefixes"
+
+msgid "Rileva campi personalizzati (su richiesta)"
+msgstr "Detect custom fields (on demand)"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
+msgstr "For catalogs with 100,000+ products, meta fields are not scanned on page load. Click the button above to sample the latest 500 products or enter keys manually."
+
+msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
+msgstr "No fields selected or detected yet. Use “Detect custom fields” or enter keys below."
+
+msgid "Chiavi meta manuali ricercabili (separate da virgola)"
+msgstr "Manual searchable meta keys (comma-separated)"
+
+msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
+msgstr "Tag prefixes for search & priority order (comma-separated)"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Indexes both the full tag and cleaned value after the colon. Prefix order also sets the display sort priority (alphabetical within each group, followed by other tags)."
+
+msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
+msgstr "Excluded from index (not indexed or searchable)"
+
+msgid "Escludi prodotti esauriti dai risultati"
+msgstr "Exclude out-of-stock products from results"
+
+msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
+msgstr "Categories excluded from index (comma-separated IDs or slugs)"
+
+msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
+msgstr "These categories will not be stored in the search index or shown in results (zero heavy queries on page load)."
+
+msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
+msgstr "Tags excluded from index (comma-separated IDs or slugs)"
+
+msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
+msgstr "These tags will not be indexed or used in search (optimized for catalogs with 10,460+ tags)."
+
+msgid "Comportamento e Testi della Tendina"
+msgstr "Dropdown Behavior & Texts"
+
+msgid "Numero massimo di risultati (1–50)"
+msgstr "Maximum results (1–50)"
+
+msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
+msgstr "Default: 20. Applied to both the SQL query limit and the visible dropdown."
+
+msgid "Caratteri minimi per avviare la ricerca (1–5)"
+msgstr "Minimum characters to start search (1–5)"
+
+msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
+msgstr "Minimum typed characters before sending a request to the server."
+
+msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
+msgstr "Typing debounce delay in ms (wait before searching)"
+
+msgid "Testo suggerito nella barra di ricerca"
+msgstr "Search bar placeholder text"
+
+msgid "Messaggio \"Nessun risultato\""
+msgstr "\"No results\" message"
+
+msgid "Testo \"Vedi tutti i risultati\""
+msgstr "\"View all results\" text"
+
+msgid "Cronologia ricerche utente"
+msgstr "User search history"
+
+msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
+msgstr "Show recent browser searches when the search bar is focused"
+
+msgid "Composizione a Segnaposto Universali (Token)"
+msgstr "Universal Placeholder Composition (Tokens)"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
+msgstr "Customize how text is composed in each result row and in the Details Panel for any store type. Click a token to insert it into the active field; separators around empty values are cleaned automatically."
+
+msgid "Segnaposto disponibili"
+msgstr "Available tokens"
+
+msgid "Formato titolo risultato"
+msgstr "Result title template"
+
+msgid "Formato riga metadati risultato"
+msgstr "Result metadata line template"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
+msgstr "Examples: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:brand}\"."
+
+msgid "Formato descrizione breve risultato"
+msgstr "Result short description template"
+
+msgid "Formato metadati Pannello Dettagli"
+msgstr "Details Panel metadata template"
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "If you use new {meta:field_name} tokens, re-index in Tab 4 so they are saved in the index table."
+
+msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
+msgstr "Visual-only filters (remain indexed & searchable)"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "Unlike Tab 1, these options hide prefixes, categories, or tags from view in the dropdown and Details Panel while keeping them fully searchable."
+
+msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Hide tag prefixes in display only (e.g. show “Vasco Rossi” instead of “Artist: Vasco Rossi”)"
+
+msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Categories hidden from display only (comma-separated IDs or slugs)"
+
+msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
+msgstr "Products in these categories remain searchable, but the labels are hidden from result rows and top group chips."
+
+msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Tags hidden from display only (comma-separated IDs or slugs)"
+
+msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
+msgstr "Products with these tags remain searchable, while the tag itself is hidden in the dropdown and Details Panel."
+
+msgid "Elementi visibili e Gruppi nella lista risultati"
+msgstr "Visible elements & result groups"
+
+msgid "Immagine miniatura"
+msgstr "Thumbnail image"
+
+msgid "Categorie per prodotto"
+msgstr "Categories per product"
+
+msgid "Tag per prodotto"
+msgstr "Tags per product"
+
+msgid "Sezione Categorie in alto"
+msgstr "Top Categories section"
+
+msgid "Sezione Tag in alto"
+msgstr "Top Tags section"
+
+msgid "Prezzo"
+msgstr "Price"
+
+msgid "Pulsante azione"
+msgstr "Action button"
+
+msgid "Limite caratteri descrizione breve"
+msgstr "Short description character limit"
+
+msgid "Pannello Dettagli laterale e Pulsante Azione"
+msgstr "Side Details Panel & Action Button"
+
+msgid "Pannello Dettagli al passaggio del mouse"
+msgstr "Hover Details Panel"
+
+msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
+msgstr "Show side Details Panel when hovering over a result"
+
+msgid "Selettore quantità (- / +)"
+msgstr "Quantity stepper (- / +)"
+
+msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
+msgstr "Show quantity stepper next to the button in the Details Panel"
+
+msgid "Testo pulsante azione"
+msgstr "Action button label"
+
+msgid "Comportamento pulsante azione"
+msgstr "Action button behavior"
+
+msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
+msgstr "Direct Add to Cart (?add-to-cart=ID)"
+
+msgid "Collegamento diretto alla scheda prodotto"
+msgstr "Direct link to product page"
+
+msgid "Lingue Bacheca e Barra Pubblica"
+msgstr "Admin & Frontend Languages"
+
+msgid "Lingua Bacheca del Plugin"
+msgstr "Plugin Admin Language"
+
+msgid "Lingua Barra di Ricerca sul Sito"
+msgstr "Storefront Search Bar Language"
+
+msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
+msgstr "Choose the language for dropdown and storefront result labels independently from the admin dashboard."
+
+msgid "Aspetto, Dispositivi Mobili e Caricamento"
+msgstr "Design, Mobile Devices & Loading"
+
+msgid "Mostra pulsante Cerca"
+msgstr "Show submit button"
+
+msgid "Visualizza il pulsante di invio all’interno della barra"
+msgstr "Display the submit button inside the search bar"
+
+msgid "Larghezza massima barra (px)"
+msgstr "Max search bar width (px)"
+
+msgid "0 = larghezza piena al 100% del contenitore."
+msgstr "0 = full 100% container width."
+
+msgid "Arrotondamento bordi (px)"
+msgstr "Border radius (px)"
+
+msgid "Indicatore di caricamento"
+msgstr "Loading indicator"
+
+msgid "Mostra rotellina animata durante il caricamento dei risultati"
+msgstr "Show animated spinner while loading results"
+
+msgid "Schermo intero mobile e Sfondo oscurato"
+msgstr "Mobile Fullscreen & Darkened Backdrop"
+
+msgid "Apri ricerca a schermo intero sui dispositivi mobili"
+msgstr "Open fullscreen search on mobile devices"
+
+msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
+msgstr "Darken page background while search dropdown is open"
+
+msgid "Soglia schermo mobile (px)"
+msgstr "Mobile screen breakpoint (px)"
+
+msgid "Contenuto pulsante Cerca"
+msgstr "Search button content"
+
+msgid "Icona lente predefinita"
+msgstr "Default magnifying glass icon"
+
+msgid "Immagine o logo personalizzato (Libreria Media)"
+msgstr "Custom image or logo (Media Library)"
+
+msgid "Solo testo"
+msgstr "Text only"
+
+msgid "Icona + Testo"
+msgstr "Icon + Text"
+
+msgid "Testo pulsante Cerca"
+msgstr "Search button text"
+
+msgid "Logo / Icona personalizzata"
+msgstr "Custom Logo / Icon"
+
+msgid "Carica / Scegli logo pulsante"
+msgstr "Upload / Choose button logo"
+
+msgid "Animazione visiva"
+msgstr "Visual animation"
+
+msgid "Nessuna animazione"
+msgstr "No animation"
+
+msgid "Ingrandimento leggero al passaggio del cursore"
+msgstr "Subtle zoom on hover"
+
+msgid "Riflesso luminoso al passaggio del cursore"
+msgstr "Light shine sweep on hover"
+
+msgid "Espansione morbida della barra alla selezione"
+msgstr "Smooth search bar expansion on focus"
+
+msgid "Tavolozza Colori"
+msgstr "Color Palette"
+
+msgid "Chiaro"
+msgstr "Light"
+
+msgid "Scuro"
+msgstr "Dark"
+
+msgid "Sfondo barra ricerca"
+msgstr "Search bar background"
+
+msgid "Testo digitato nella barra"
+msgstr "Typed text inside bar"
+
+msgid "Sfondo pulsante Cerca"
+msgstr "Search button background"
+
+msgid "Sfondo pulsante Cerca al passaggio"
+msgstr "Search button background on hover"
+
+msgid "Sfondo tendina risultati"
+msgstr "Results dropdown background"
+
+msgid "Sfondo riga al passaggio"
+msgstr "Row background on hover"
+
+msgid "Testo tendina risultati"
+msgstr "Results dropdown text"
+
+msgid "Evidenziazione parola cercata"
+msgstr "Matched keyword highlight"
+
+msgid "Colore bordi e divisori"
+msgstr "Borders & dividers color"
+
+msgid "Sfondo Pannello Dettagli"
+msgstr "Details Panel background"
+
+msgid "Testo Pannello Dettagli"
+msgstr "Details Panel text"
+
+msgid "Sfondo pulsante azione"
+msgstr "Action button background"
+
+msgid "Sfondo pulsante azione al passaggio"
+msgstr "Action button background on hover"
+
+msgid "Anteprima Live in Bacheca"
+msgstr "Live Admin Preview"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
+msgstr "Updates in real time as colors, borders, search button, animations, and Details Panel change."
+
+msgid "CATEGORIE:"
+msgstr "CATEGORIES:"
+
+msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
+msgstr "Studio headphones with active noise cancellation and travel case."
+
+msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
+msgstr "Quick 302 Redirects (immediate execution)"
+
+msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
+msgstr "Map exact keywords to a destination URL. Submitting triggers an immediate 302 redirect; a quick link also appears directly in the dropdown."
+
+msgid "Parola chiave esatta"
+msgstr "Exact keyword"
+
+msgid "Indirizzo di destinazione"
+msgstr "Destination URL"
+
+msgid "Azione"
+msgstr "Action"
+
+msgid "+ Aggiungi regola"
+msgstr "+ Add rule"
+
+msgid "Shortcode e Sostituzione Barra WooCommerce"
+msgstr "Shortcode & WooCommerce Bar Replacement"
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
+msgstr "Optional attributes: placeholder=\"...\" class=\"...\""
+
+msgid "Sostituisci barra WooCommerce"
+msgstr "Replace WooCommerce search bar"
+
+msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
+msgstr "Automatically replace the default WooCommerce search bar"
+
+msgid "Prodotti per blocco di indicizzazione (25–500)"
+msgstr "Products per indexing batch (25–500)"
+
+msgid "Applica valore consigliato (%d)"
+msgstr "Apply recommended value (%d)"
+
+msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
+msgstr "Automatically calculated from PHP memory limit, max execution time, and product count, yet editable manually."
+
+msgid "Risorse Server e Calibrazione Lotti"
+msgstr "Server Resources & Batch Calibration"
+
+msgid "Limite memoria PHP"
+msgstr "PHP memory limit"
+
+msgid "Tempo massimo esecuzione"
+msgstr "Max execution time"
+
+msgid "Versione PHP"
+msgstr "PHP version"
+
+msgid "Blocco sicuro consigliato"
+msgstr "Recommended safe batch"
+
+msgid "prodotti"
+msgstr "products"
+
+msgid "Stato Tabella Indice e Indicizzazione a Lotti"
+msgstr "Index Table Status & Batch Indexing"
+
+msgid "Prodotti Pubblicati"
+msgstr "Published Products"
+
+msgid "Prodotti Indicizzati"
+msgstr "Indexed Products"
+
+msgid "Dimensione Tabella"
+msgstr "Table Size"
+
+msgid "Ultimo aggiornamento"
+msgstr "Last Updated"
+
+msgid "Mai"
+msgstr "Never"
+
+msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
+msgstr "Truncate the entire index before starting (recommended after changing fields or exclusions)"
+
+msgid "Indicizza / Aggiorna catalogo"
+msgstr "Index / Update Catalog"
+
+msgid "Pausa"
+msgstr "Pause"
+
+msgid "Annulla"
+msgstr "Cancel"
+
+msgid "Rimuovi righe orfane"
+msgstr "Clean orphan rows"
+
+msgid "Pronto per l’indicizzazione."
+msgstr "Ready to index."
+
+msgid "Statistiche di Ricerca e Parole Critiche"
+msgstr "Search Statistics & Critical Keywords"
+
+msgid "Esporta CSV"
+msgstr "Export CSV"
+
+msgid "Azzera statistiche"
+msgstr "Reset analytics"
+
+msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
+msgstr "Enable search analytics logging in dedicated table wp_filswc_analytics"
+
+msgid "Ricerche nella tendina"
+msgstr "Dropdown searches"
+
+msgid "Ricerche da pagina risultati"
+msgstr "Results page submits"
+
+msgid "% Ricerche con risultati"
+msgstr "% Searches with results"
+
+msgid "Ricerche critiche senza risultati"
+msgstr "Critical searches without results"
+
+msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
+msgstr "User queries that returned zero products. Useful for adding synonyms in Tab 1."
+
+msgid "Nessuna ricerca critica registrata finora."
+msgstr "No critical searches recorded yet."
+
+msgid "Parola cercata"
+msgstr "Searched keyword"
+
+msgid "Ripetizioni (0 risultati)"
+msgstr "Repetitions (0 results)"
+
+msgid "Ultima ricerca"
+msgstr "Last searched"
+
+msgid "Ricerche più frequenti (Tendina)"
+msgstr "Top Searches (Dropdown)"
+
+msgid "Nessun dato disponibile."
+msgstr "No data available yet."
+
+msgid "Ricerche"
+msgstr "Searches"
+
+msgid "Risultati"
+msgstr "Results"
+
+msgid "Ricerche più frequenti (Invio Modulo)"
+msgstr "Top Searches (Form Submit)"
+
+msgid "Salva tutte le impostazioni"
+msgstr "Save all settings"
+
+msgid "Ripristina predefiniti"
+msgstr "Reset to defaults"
+
+msgid "Automatico (lingua del sito WordPress)"
+msgstr "Automatic (WordPress site language)"
+
+msgid "Illimitata (-1)"
+msgstr "Unlimited (-1)"
+
+msgid "Illimitato (0 s)"
+msgstr "Unlimited (0 s)"
+
+msgid "Ricerca in corso..."
+msgstr "Searching..."
+
+msgid "Errore temporaneo nella ricerca. Riprova."
+msgstr "Temporary search error. Please try again."
+
+msgid "Vai alla categoria dedicata"
+msgstr "Go to dedicated category"
+
+msgid "Apri collegamento"
+msgstr "Open link"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "Categorie:"
+msgstr "Categories:"
+
+msgid "Tag:"
+msgstr "Tags:"
+
+msgid "CATEGORIE"
+msgstr "CATEGORIES"
+
+msgid "TAG"
+msgstr "TAGS"
+
+msgid "PRODOTTI"
+msgstr "PRODUCTS"
+
+msgid "Ricerche recenti"
+msgstr "Recent searches"
+
+msgid "Cancella"
+msgstr "Clear"
+
+msgid "Chiudi"
+msgstr "Close"
+
+msgid "Cerca prodotti"
+msgstr "Search products"
+
+msgid "Pulisci ricerca"
+msgstr "Clear search"
+
+msgid "Risultati ricerca"
+msgstr "Search results"
+
+msgid "Altezza massima tendina e Pannello Dettagli (px)"
+msgstr "Maximum dropdown & Details Panel height (px)"
+
+msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
+msgstr "Default: 450 px (range 220–900 px). Controls the maximum height before inner scrolling activates."
+
+msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
+msgstr "Image fit mode (thumbnail & Details Panel)"
+
+msgid "Ritaglia e riempi il riquadro (cover)"
+msgstr "Crop and fill container (cover)"
+
+msgid "Immagine intera senza tagli per formati rettangolari (contain)"
+msgstr "Full uncropped image for rectangular formats (contain)"
+
+msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
+msgstr "Choose “contain” if you use album covers or rectangular images that should not be cropped."
+
+msgid "Modalità anteprima"
+msgstr "Preview mode"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Mobile"
+msgstr "Mobile"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
+msgstr "Updates in real time as colors, border radius, dropdown height, image fit, Search button, and Details Panel change."
+
+msgid "Campi rilevati dal campione:"
+msgstr "Fields detected from sample:"
+
+msgid "Cerca o seleziona..."
+msgstr "Search or select..."
+
+msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
+msgstr "Type to search terms across all taxonomies (max 30 results)..."
+
+msgid "Nessuna opzione corrispondente."
+msgstr "No matching options."
+
+msgid "Aggiungi"
+msgstr "Add"
+
+msgid "Nuovo prefisso (es. Artista:) e premi Invio"
+msgstr "New prefix (e.g. Artist:) and press Enter"
+
+msgid "Sposta prima"
+msgstr "Move earlier"
+
+msgid "Sposta dopo"
+msgstr "Move later"
+
+msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
+msgstr "Search placeholders ({title}, {tax:...}, {meta:...}) to insert into active field..."
+
+msgid "Inserimento nel campo:"
+msgstr "Inserting into field:"
+
+msgid "Aggiungi chiave meta:"
+msgstr "Add meta key:"
+
+msgid "Elementi Risultato"
+msgstr "Result Elements"
+
+msgid "Sezioni in Alto (Gruppi)"
+msgstr "Top Sections (Groups)"
+
+msgid "Tassonomie e Attributi nei Metadati"
+msgstr "Taxonomies & Attributes in Metadata"
+
+msgid "Sezione %s in alto"
+msgstr "Top %s section"
+
+msgid "Campi Base"
+msgstr "Core Fields"
+
+msgid "Tassonomie Prodotto"
+msgstr "Product Taxonomies"
+
+msgid "Attributi Prodotto"
+msgstr "Product Attributes"
+
+msgid "Campi Meta / ACF"
+msgstr "Meta / ACF Fields"
+
+msgid "Campo Meta / ACF personalizzato"
+msgstr "Custom Meta / ACF field"
+
+msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
+msgstr "Choose core fields, product taxonomies, pa_* attributes, and custom fields included in FULLTEXT search. Click inside the box and type to filter and add."
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
+msgstr "For catalogs with 100,000+ products, meta keys are not scanned on page load. Click the button above to sample the latest 500 products (with sample values) or type a custom key."
+
+msgid "Prefissi tag per ricerca e ordine di priorità"
+msgstr "Tag prefixes for search & priority order"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Indexes both the full tag and the cleaned value after the colon. Use the chip arrows to set display priority order (alphabetical inside each group, followed by remaining tags)."
+
+msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
+msgstr "Search and exclude categories, tags, brands, taxonomies, fields, or attributes from indexing. Queries return at most 30 terms per request to stay instant on 10,460+ tags."
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
+msgstr "Customize exactly how texts are formatted in every row and the Details Panel for any store type. Select one of the 4 fields below first, then pick a placeholder from the searchable dropdown to insert at the cursor."
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
+msgstr "Examples: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "If you add new {meta:field_name}, {tax:...}, or {attr:...} placeholders, update the index in Tab 4 to store them."
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "Unlike Tab 1, these options hide prefixes, taxonomies, categories, tags, or fields from display only in the dropdown and Details Panel while keeping them fully searchable."
+
+msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
+msgstr "Choose which elements to display per product and which grouped sections (Categories, Tags, Brands, or other taxonomies) appear at the top of the dropdown."
+
+msgid "Tutti gli attributi (pa_*)"
+msgstr "All attributes (pa_*)"
+
+msgid "Tutti i campi personalizzati selezionati"
+msgstr "All selected custom fields"
+
+msgid "Riprendi"
+msgstr "Resume"
+
+msgid "Righe orfane rimosse:"
+msgstr "Orphan rows removed:"
+
+msgid "Opzioni"
+msgstr "Options"
+
+msgid "Personalizzato"
+msgstr "Custom"
+
+msgid "Segnaposto"
+msgstr "Placeholder"
+
+msgid "Post Meta"
+msgstr "Post Meta"
+
+msgid "es:"
+msgstr "e.g.:"
+
+msgid "Testi predefiniti della lingua applicati ai campi."
+msgstr "Language default texts applied to fields."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+msgstr "Custom fields (ACF / meta) & Universal prefixes"
+
+msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+msgstr "Universal prefixes for search & priority order (all taxonomies, attributes & meta)"
+
+msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
+msgstr "Applied to categories, tags, custom taxonomies, pa_* attributes, and meta/ACF fields: indexes both the full value and the cleaned part after the colon, and sets display sort priority (alphabetical within each group)."
+
+msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Hide prefixes in display only across tags, categories, taxonomies, attributes & meta (e.g. show “Vasco Rossi” instead of “Artist: Vasco Rossi”)"
+
+msgid "Applica testi predefiniti della lingua"
+msgstr "Apply language default texts"
+
+msgid "Studio Pro"
+msgstr "Studio Pro"
+
+msgid "Elettronica, Audio"
+msgstr "Electronics, Audio"
+
+msgid "Cuffie Wireless"
+msgstr "Wireless Headphones"
+
+msgid "Audio · Bluetooth, Hi-Fi"
+msgstr "Audio · Bluetooth, Hi-Fi"
+
+msgid "Microfono Condenser USB"
+msgstr "USB Condenser Microphone"
+
+msgid "Elettronica · Podcast"
+msgstr "Electronics · Podcast"
+
+msgid "Interfaccia Audio 2x2"
+msgstr "2x2 Audio Interface"
+
+msgid "Audio · Studio"
+msgstr "Audio · Studio"
+
+msgid "Cuffie Wireless Studio Pro"
+msgstr "Wireless Headphones Studio Pro"

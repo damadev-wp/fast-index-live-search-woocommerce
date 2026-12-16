@@ -1,0 +1,901 @@
+# Translation (ja) for Fast Index Live Search for WooCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja\n"
+"X-Domain: fast-index-live-search-for-woocommerce\n"
+
+msgid "Cerca nel catalogo prodotti..."
+msgstr "商品カタログを検索..."
+
+msgid "Nessun prodotto trovato."
+msgstr "商品が見つかりませんでした。"
+
+msgid "Vedi tutti i risultati"
+msgstr "すべての結果を見る"
+
+msgid "Richiedi"
+msgstr "リクエスト"
+
+msgid "Cerca"
+msgstr "検索"
+
+msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+msgstr "Fast Index Live Search for WooCommerce を使用するには WooCommerce のインストールと有効化が必要です。"
+
+msgid "Fast Index Search"
+msgstr "Fast Index Search"
+
+msgid "Inizializzazione indicizzazione..."
+msgstr "インデックスを初期化中..."
+
+msgid "Indicizzazione in corso:"
+msgstr "インデックス作成中:"
+
+msgid "Indicizzazione completata con successo!"
+msgstr "インデックスの作成が完了しました！"
+
+msgid "Indicizzazione in pausa."
+msgstr "インデックス作成を一時停止しました。"
+
+msgid "Operazione annullata."
+msgstr "操作がキャンセルされました。"
+
+msgid "Errore temporaneo sul lotto, nuovo tentativo..."
+msgstr "バッチ処理の一時エラーです。再試行しています..."
+
+msgid "Errore durante la chiamata di rete."
+msgstr "ネットワーク通信エラーが発生しました。"
+
+msgid "Rimozione righe orfane in corso..."
+msgstr "孤立行を削除中..."
+
+msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
+msgstr "カタログ全体を再構築する前にインデックステーブルを空にしますか？"
+
+msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
+msgstr "収集した検索アナリティクスをすべてリセットしますか？"
+
+msgid "Seleziona icona o logo per il pulsante Cerca"
+msgstr "検索ボタンのアイコンまたはロゴを選択"
+
+msgid "Usa immagine"
+msgstr "画像を使用"
+
+msgid "Rimuovi"
+msgstr "削除"
+
+msgid "es. mp3"
+msgstr "例: mp3"
+
+msgid "es. /categoria/elettronica/"
+msgstr "例: /product-category/electronics/"
+
+msgid "Analisi campione prodotti in corso..."
+msgstr "商品サンプルを分析中..."
+
+msgid "Nessun campo personalizzato pubblico rilevato nel campione."
+msgstr "サンプル内に公開カスタムフィールドが見つかりませんでした。"
+
+msgid "Errore durante il rilevamento dei campi personalizzati."
+msgstr "カスタムフィールドの検出中にエラーが発生しました。"
+
+msgid "Permessi insufficienti."
+msgstr "権限が不足しています。"
+
+msgid "Non hai i permessi per accedere a questa pagina."
+msgstr "このページにアクセスする権限がありません。"
+
+msgid "Salvato"
+msgstr "保存済み"
+
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
+msgstr "大容量のWooCommerceカタログ向けの専用インデックステーブルを備えたMySQL 8 / InnoDB FULLTEXT検索エンジン。"
+
+msgid "Impostazioni salvate correttamente."
+msgstr "設定を保存しました。"
+
+msgid "Statistiche di ricerca azzerate correttamente."
+msgstr "検索アナリティクスをリセットしました。"
+
+msgid "1. Ricerca e Indice"
+msgstr "1. 検索とインデックス"
+
+msgid "2. Tendina e Pannello Dettagli"
+msgstr "2. ドロップダウンと詳細パネル"
+
+msgid "3. Aspetto, Lingua e Layout"
+msgstr "3. デザイン・言語・レイアウト"
+
+msgid "4. Reindirizzamenti e Indicizzazione"
+msgstr "4. リダイレクトとインデックス"
+
+msgid "5. Statistiche di Ricerca"
+msgstr "5. 検索統計"
+
+msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
+msgstr "検索対象フィールド（FULLTEXT インデックス）"
+
+msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
+msgstr "検索エンジンが解析・検索する商品データを選択します。"
+
+msgid "Titolo prodotto"
+msgstr "商品名"
+
+msgid "Descrizione completa"
+msgstr "詳細説明"
+
+msgid "Descrizione breve"
+msgstr "簡潔な説明"
+
+msgid "Codice SKU"
+msgstr "SKU"
+
+msgid "Categorie prodotto"
+msgstr "商品カテゴリー"
+
+msgid "Tag prodotto"
+msgstr "商品タグ"
+
+msgid "Attributi WooCommerce (pa_*)"
+msgstr "WooCommerce 属性 (pa_*)"
+
+msgid "Campi personalizzati (ACF / meta)"
+msgstr "カスタムフィールド (ACF / meta)"
+
+msgid "Tolleranza refusi e Sinonimi"
+msgstr "スペルミス許容と類義語"
+
+msgid "Ricerca approssimata (tolleranza errori)"
+msgstr "あいまい検索（誤字許容）"
+
+msgid "Disabilitata (solo corrispondenza esatta)"
+msgstr "無効（完全一致のみ）"
+
+msgid "Normale (tollera 1-2 errori di battitura)"
+msgstr "標準（1〜2文字の誤入力を許容）"
+
+msgid "Forte (tollera più varianti ortografiche)"
+msgstr "高（より多くの表記ゆれを許容）"
+
+msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
+msgstr "完全一致で結果が0件の場合に自動的に作動します。"
+
+msgid "Sinonimi personalizzati (1 gruppo per riga)"
+msgstr "カスタム類義語（1行につき1グループ）"
+
+msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
+msgstr "同義語をカンマ区切りで1行に1グループずつ入力してください。"
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
+msgstr "カスタムフィールド (ACF / meta) とタグ接頭辞"
+
+msgid "Rileva campi personalizzati (su richiesta)"
+msgstr "カスタムフィールドを検出（オンデマンド）"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
+msgstr "10万件以上の商品があるカタログでは読み込み時にメタスキャンを行いません。上のボタンで最新500件をサンプリングするか手動でキーを入力してください。"
+
+msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
+msgstr "フィールドがまだ選択または検出されていません。「カスタムフィールドを検出」を使うか下にキーを入力してください。"
+
+msgid "Chiavi meta manuali ricercabili (separate da virgola)"
+msgstr "検索可能な手動メタキー（カンマ区切り）"
+
+msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
+msgstr "検索および表示優先順のタグ接頭辞（カンマ区切り）"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "完全なタグ名とコロン以降の値をインデックスします。接頭辞の順番は画面表示時の優先順位にもなります（各グループ内はアルファベット順、その後に他のタグ）。"
+
+msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
+msgstr "インデックスから除外（検索対象外）"
+
+msgid "Escludi prodotti esauriti dai risultati"
+msgstr "在庫切れ商品を検索結果から除外"
+
+msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
+msgstr "インデックスから除外するカテゴリー（カンマ区切りの ID またはスラッグ）"
+
+msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
+msgstr "これらのカテゴリーは検索インデックスに保存されず結果にも表示されません（ページ読み込み時の負荷なし）。"
+
+msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
+msgstr "インデックスから除外するタグ（カンマ区切りの ID またはスラッグ）"
+
+msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
+msgstr "これらのタグはインデックスや検索に使用されません（10,460件超のタグ向けに最適化）。"
+
+msgid "Comportamento e Testi della Tendina"
+msgstr "ドロップダウンの動作とテキスト"
+
+msgid "Numero massimo di risultati (1–50)"
+msgstr "最大表示件数（1〜50）"
+
+msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
+msgstr "既定: 20。SQLクエリの上限とドロップダウンの両方に適用されます。"
+
+msgid "Caratteri minimi per avviare la ricerca (1–5)"
+msgstr "検索を開始する最小文字数（1〜5）"
+
+msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
+msgstr "サーバーへリクエストを送信する前の最小入力文字数。"
+
+msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
+msgstr "入力デバウンス遅延（ミリ秒）"
+
+msgid "Testo suggerito nella barra di ricerca"
+msgstr "検索バーのプレースホルダー文言"
+
+msgid "Messaggio \"Nessun risultato\""
+msgstr "「結果なし」メッセージ"
+
+msgid "Testo \"Vedi tutti i risultati\""
+msgstr "「すべての結果を見る」テキスト"
+
+msgid "Cronologia ricerche utente"
+msgstr "ユーザーの検索履歴"
+
+msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
+msgstr "検索バー選択時にブラウザの最近の検索履歴を表示"
+
+msgid "Composizione a Segnaposto Universali (Token)"
+msgstr "汎用プレースホルダー構成（トークン）"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
+msgstr "あらゆるショップ向けに各行や詳細パネルの表示構成をカスタマイズします。トークンをクリックして挿入でき、空の値の周囲の区切り文字は自動整理されます。"
+
+msgid "Segnaposto disponibili"
+msgstr "利用可能なトークン"
+
+msgid "Formato titolo risultato"
+msgstr "結果タイトルの形式"
+
+msgid "Formato riga metadati risultato"
+msgstr "結果メタデータ行の形式"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
+msgstr "例: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:brand}\""
+
+msgid "Formato descrizione breve risultato"
+msgstr "結果の簡潔な説明の形式"
+
+msgid "Formato metadati Pannello Dettagli"
+msgstr "詳細パネルのメタデータ形式"
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "新しい {meta:field_name} トークンを使う場合は、タブ4でインデックスを更新してください。"
+
+msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
+msgstr "表示のみのフィルター（インデックスと検索は維持）"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "タブ1とは異なり、これらの設定は検索対象から外さず、ドロップダウンと詳細パネル上の表示のみを非表示にします。"
+
+msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "表示時のみタグ接頭辞を非表示（例:「Artista: Vasco Rossi」を「Vasco Rossi」として表示）"
+
+msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "表示のみ非表示にするカテゴリー（カンマ区切りの ID またはスラッグ）"
+
+msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
+msgstr "これらのカテゴリーの商品は検索可能なままですが、ラベルは結果行や上部のグループには表示されません。"
+
+msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "表示のみ非表示にするタグ（カンマ区切りの ID またはスラッグ）"
+
+msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
+msgstr "これらのタグを持つ商品は検索可能なままですが、タグ自体はドロップダウンと詳細パネルに表示されません。"
+
+msgid "Elementi visibili e Gruppi nella lista risultati"
+msgstr "表示要素と検索結果グループ"
+
+msgid "Immagine miniatura"
+msgstr "サムネイル画像"
+
+msgid "Categorie per prodotto"
+msgstr "商品ごとのカテゴリー"
+
+msgid "Tag per prodotto"
+msgstr "商品ごとのタグ"
+
+msgid "Sezione Categorie in alto"
+msgstr "上部のカテゴリーセクション"
+
+msgid "Sezione Tag in alto"
+msgstr "上部のタグセクション"
+
+msgid "Prezzo"
+msgstr "価格"
+
+msgid "Pulsante azione"
+msgstr "アクションボタン"
+
+msgid "Limite caratteri descrizione breve"
+msgstr "簡潔な説明の文字数上限"
+
+msgid "Pannello Dettagli laterale e Pulsante Azione"
+msgstr "サイド詳細パネルとアクションボタン"
+
+msgid "Pannello Dettagli al passaggio del mouse"
+msgstr "ホバー時の詳細パネル"
+
+msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
+msgstr "結果にカーソルを合わせたときにサイド詳細パネルを表示"
+
+msgid "Selettore quantità (- / +)"
+msgstr "数量ステッパー (- / +)"
+
+msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
+msgstr "詳細パネルのボタン横に数量ステッパーを表示"
+
+msgid "Testo pulsante azione"
+msgstr "アクションボタンのテキスト"
+
+msgid "Comportamento pulsante azione"
+msgstr "アクションボタンの動作"
+
+msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
+msgstr "カートへ直接追加 (?add-to-cart=ID)"
+
+msgid "Collegamento diretto alla scheda prodotto"
+msgstr "商品ページへの直接リンク"
+
+msgid "Lingue Bacheca e Barra Pubblica"
+msgstr "管理画面とフロントエンドの言語"
+
+msgid "Lingua Bacheca del Plugin"
+msgstr "プラグイン管理画面の言語"
+
+msgid "Lingua Barra di Ricerca sul Sito"
+msgstr "サイト上の検索バーの言語"
+
+msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
+msgstr "管理画面とは独立して、サイト上のドロップダウンと結果ラベルの言語を選択します。"
+
+msgid "Aspetto, Dispositivi Mobili e Caricamento"
+msgstr "デザイン・モバイル・読み込み"
+
+msgid "Mostra pulsante Cerca"
+msgstr "検索ボタンを表示する"
+
+msgid "Visualizza il pulsante di invio all’interno della barra"
+msgstr "検索バー内に送信ボタンを表示します"
+
+msgid "Larghezza massima barra (px)"
+msgstr "検索バーの最大幅 (px)"
+
+msgid "0 = larghezza piena al 100% del contenitore."
+msgstr "0 = コンテナ幅100%。"
+
+msgid "Arrotondamento bordi (px)"
+msgstr "角丸の半径 (px)"
+
+msgid "Indicatore di caricamento"
+msgstr "読み込みインジケーター"
+
+msgid "Mostra rotellina animata durante il caricamento dei risultati"
+msgstr "結果の読み込み中にアニメーションスピナーを表示"
+
+msgid "Schermo intero mobile e Sfondo oscurato"
+msgstr "モバイル全画面表示と背景の暗転"
+
+msgid "Apri ricerca a schermo intero sui dispositivi mobili"
+msgstr "モバイル端末で検索を全画面表示"
+
+msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
+msgstr "検索ドロップダウンが開いている間、ページ背景を暗くする"
+
+msgid "Soglia schermo mobile (px)"
+msgstr "モバイル画面ブレークポイント (px)"
+
+msgid "Contenuto pulsante Cerca"
+msgstr "検索ボタンの表示内容"
+
+msgid "Icona lente predefinita"
+msgstr "既定の虫眼鏡アイコン"
+
+msgid "Immagine o logo personalizzato (Libreria Media)"
+msgstr "カスタム画像またはロゴ（メディアライブラリ）"
+
+msgid "Solo testo"
+msgstr "テキストのみ"
+
+msgid "Icona + Testo"
+msgstr "アイコン + テキスト"
+
+msgid "Testo pulsante Cerca"
+msgstr "検索ボタンのテキスト"
+
+msgid "Logo / Icona personalizzata"
+msgstr "カスタムロゴ・アイコン"
+
+msgid "Carica / Scegli logo pulsante"
+msgstr "ボタンロゴをアップロード / 選択"
+
+msgid "Animazione visiva"
+msgstr "ビジュアルアニメーション"
+
+msgid "Nessuna animazione"
+msgstr "アニメーションなし"
+
+msgid "Ingrandimento leggero al passaggio del cursore"
+msgstr "ホバー時に軽く拡大"
+
+msgid "Riflesso luminoso al passaggio del cursore"
+msgstr "ホバー時に光沢アニメーション"
+
+msgid "Espansione morbida della barra alla selezione"
+msgstr "フォーカス時に検索バーを滑らかに拡張"
+
+msgid "Tavolozza Colori"
+msgstr "カラーパレット"
+
+msgid "Chiaro"
+msgstr "ライト"
+
+msgid "Scuro"
+msgstr "ダーク"
+
+msgid "Sfondo barra ricerca"
+msgstr "検索バー背景色"
+
+msgid "Testo digitato nella barra"
+msgstr "検索バー内の入力文字色"
+
+msgid "Sfondo pulsante Cerca"
+msgstr "検索ボタンの背景"
+
+msgid "Sfondo pulsante Cerca al passaggio"
+msgstr "ホバー時の検索ボタン背景"
+
+msgid "Sfondo tendina risultati"
+msgstr "結果ドロップダウンの背景"
+
+msgid "Sfondo riga al passaggio"
+msgstr "行ホバー時の背景"
+
+msgid "Testo tendina risultati"
+msgstr "結果ドロップダウンの文字色"
+
+msgid "Evidenziazione parola cercata"
+msgstr "検索キーワードのハイライト"
+
+msgid "Colore bordi e divisori"
+msgstr "枠線と区切り線の色"
+
+msgid "Sfondo Pannello Dettagli"
+msgstr "詳細パネルの背景"
+
+msgid "Testo Pannello Dettagli"
+msgstr "詳細パネルの文字色"
+
+msgid "Sfondo pulsante azione"
+msgstr "アクションボタン背景色"
+
+msgid "Sfondo pulsante azione al passaggio"
+msgstr "ホバー時のアクションボタン背景"
+
+msgid "Anteprima Live in Bacheca"
+msgstr "管理画面ライブプレビュー"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
+msgstr "色、枠線、検索ボタン、アニメーション、詳細パネルの変更に合わせてリアルタイムに更新されます。"
+
+msgid "CATEGORIE:"
+msgstr "カテゴリー:"
+
+msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
+msgstr "アクティブノイズキャンセリングとトラベルケース付きスタジオヘッドホン。"
+
+msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
+msgstr "クイック 302 リダイレクト（即時実行）"
+
+msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
+msgstr "完全一致キーワードに転送先URLを設定します。検索送信時に即座に302リダイレクトし、ドロップダウンにもクイックリンクが表示されます。"
+
+msgid "Parola chiave esatta"
+msgstr "完全一致キーワード"
+
+msgid "Indirizzo di destinazione"
+msgstr "転送先 URL"
+
+msgid "Azione"
+msgstr "操作"
+
+msgid "+ Aggiungi regola"
+msgstr "+ ルールを追加"
+
+msgid "Shortcode e Sostituzione Barra WooCommerce"
+msgstr "ショートコードと WooCommerce 検索バー置換"
+
+msgid "Shortcode"
+msgstr "ショートコード"
+
+msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
+msgstr "オプション属性: placeholder=\"...\" class=\"...\""
+
+msgid "Sostituisci barra WooCommerce"
+msgstr "WooCommerce 検索バーを置換"
+
+msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
+msgstr "WooCommerce 標準の検索バーを自動的に置き換える"
+
+msgid "Prodotti per blocco di indicizzazione (25–500)"
+msgstr "インデックス処理のバッチ件数（25〜500）"
+
+msgid "Applica valore consigliato (%d)"
+msgstr "推奨値を適用 (%d)"
+
+msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
+msgstr "PHP メモリ上限、最大実行時間、商品数から自動算出されますが、手動で変更できます。"
+
+msgid "Risorse Server e Calibrazione Lotti"
+msgstr "サーバーリソースとバッチ最適化"
+
+msgid "Limite memoria PHP"
+msgstr "PHP メモリ上限"
+
+msgid "Tempo massimo esecuzione"
+msgstr "最大実行時間"
+
+msgid "Versione PHP"
+msgstr "PHP バージョン"
+
+msgid "Blocco sicuro consigliato"
+msgstr "推奨安全バッチサイズ"
+
+msgid "prodotti"
+msgstr "件"
+
+msgid "Stato Tabella Indice e Indicizzazione a Lotti"
+msgstr "インデックステーブル状況とバッチ処理"
+
+msgid "Prodotti Pubblicati"
+msgstr "公開済み商品数"
+
+msgid "Prodotti Indicizzati"
+msgstr "インデックス済み商品数"
+
+msgid "Dimensione Tabella"
+msgstr "テーブルサイズ"
+
+msgid "Ultimo aggiornamento"
+msgstr "最終更新日時"
+
+msgid "Mai"
+msgstr "未実行"
+
+msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
+msgstr "開始前にインデックスを完全に空にする（フィールドや除外設定の変更後に推奨）"
+
+msgid "Indicizza / Aggiorna catalogo"
+msgstr "カタログをインデックス / 更新"
+
+msgid "Pausa"
+msgstr "一時停止"
+
+msgid "Annulla"
+msgstr "キャンセル"
+
+msgid "Rimuovi righe orfane"
+msgstr "孤立行をクリーンアップ"
+
+msgid "Pronto per l’indicizzazione."
+msgstr "インデックス作成の準備完了。"
+
+msgid "Statistiche di Ricerca e Parole Critiche"
+msgstr "検索統計とヒット0件のキーワード"
+
+msgid "Esporta CSV"
+msgstr "CSV エクスポート"
+
+msgid "Azzera statistiche"
+msgstr "統計をリセット"
+
+msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
+msgstr "専用テーブル wp_filswc_analytics への検索統計記録を有効化"
+
+msgid "Ricerche nella tendina"
+msgstr "ドロップダウン検索数"
+
+msgid "Ricerche da pagina risultati"
+msgstr "検索送信数"
+
+msgid "% Ricerche con risultati"
+msgstr "ヒット率 (%)"
+
+msgid "Ricerche critiche senza risultati"
+msgstr "結果0件の重要クエリ"
+
+msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
+msgstr "商品が0件だった検索語句。タブ1で類義語を追加するのに役立ちます。"
+
+msgid "Nessuna ricerca critica registrata finora."
+msgstr "ヒット0件のクエリはまだ記録されていません。"
+
+msgid "Parola cercata"
+msgstr "検索キーワード"
+
+msgid "Ripetizioni (0 risultati)"
+msgstr "回数（0件）"
+
+msgid "Ultima ricerca"
+msgstr "最終検索日時"
+
+msgid "Ricerche più frequenti (Tendina)"
+msgstr "人気検索ワード（ドロップダウン）"
+
+msgid "Nessun dato disponibile."
+msgstr "データはまだありません。"
+
+msgid "Ricerche"
+msgstr "検索数"
+
+msgid "Risultati"
+msgstr "結果数"
+
+msgid "Ricerche più frequenti (Invio Modulo)"
+msgstr "人気検索ワード（送信）"
+
+msgid "Salva tutte le impostazioni"
+msgstr "すべての設定を保存"
+
+msgid "Ripristina predefiniti"
+msgstr "初期設定に戻す"
+
+msgid "Automatico (lingua del sito WordPress)"
+msgstr "自動（WordPress のサイト言語）"
+
+msgid "Illimitata (-1)"
+msgstr "無制限 (-1)"
+
+msgid "Illimitato (0 s)"
+msgstr "無制限 (0 秒)"
+
+msgid "Ricerca in corso..."
+msgstr "検索中..."
+
+msgid "Errore temporaneo nella ricerca. Riprova."
+msgstr "一時的な検索エラーが発生しました。再試行してください。"
+
+msgid "Vai alla categoria dedicata"
+msgstr "専用カテゴリーへ移動"
+
+msgid "Apri collegamento"
+msgstr "リンクを開く"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "Categorie:"
+msgstr "カテゴリー:"
+
+msgid "Tag:"
+msgstr "タグ:"
+
+msgid "CATEGORIE"
+msgstr "カテゴリー"
+
+msgid "TAG"
+msgstr "タグ"
+
+msgid "PRODOTTI"
+msgstr "商品"
+
+msgid "Ricerche recenti"
+msgstr "最近の検索"
+
+msgid "Cancella"
+msgstr "クリア"
+
+msgid "Chiudi"
+msgstr "閉じる"
+
+msgid "Cerca prodotti"
+msgstr "商品を検索"
+
+msgid "Pulisci ricerca"
+msgstr "検索をクリア"
+
+msgid "Risultati ricerca"
+msgstr "検索結果"
+
+msgid "Altezza massima tendina e Pannello Dettagli (px)"
+msgstr "ドロップダウンと詳細パネルの最大高さ (px)"
+
+msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
+msgstr "既定値: 450 px（範囲 220〜900 px）。内部スクロールが始まるまでの最大高さを設定します。"
+
+msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
+msgstr "画像のフィット方法（サムネイル・詳細パネル）"
+
+msgid "Ritaglia e riempi il riquadro (cover)"
+msgstr "枠に合わせてトリミングして埋める (cover)"
+
+msgid "Immagine intera senza tagli per formati rettangolari (contain)"
+msgstr "長方形画像向けに切り抜きなしで全体を表示 (contain)"
+
+msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
+msgstr "ジャケット画像や長方形の画像を切り抜かずに表示したい場合は「contain」を選択してください。"
+
+msgid "Modalità anteprima"
+msgstr "プレビュー表示"
+
+msgid "Desktop"
+msgstr "デスクトップ"
+
+msgid "Mobile"
+msgstr "モバイル"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
+msgstr "色、角丸、ドロップダウンの高さ、画像フォーマット、検索ボタン、詳細パネルの変更に応じてリアルタイムで更新されます。"
+
+msgid "Campi rilevati dal campione:"
+msgstr "サンプルから検出されたフィールド:"
+
+msgid "Cerca o seleziona..."
+msgstr "検索または選択..."
+
+msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
+msgstr "全タクソノミーから用語を検索するには入力してください（最大30件）..."
+
+msgid "Nessuna opzione corrispondente."
+msgstr "一致するオプションがありません。"
+
+msgid "Aggiungi"
+msgstr "追加"
+
+msgid "Nuovo prefisso (es. Artista:) e premi Invio"
+msgstr "新しい接頭辞（例: アーティスト:）を入力してEnter"
+
+msgid "Sposta prima"
+msgstr "前へ移動"
+
+msgid "Sposta dopo"
+msgstr "後ろへ移動"
+
+msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
+msgstr "プレースホルダー（{title}, {tax:...}, {meta:...}）を検索して選択中の項目に挿入..."
+
+msgid "Inserimento nel campo:"
+msgstr "挿入先フィールド:"
+
+msgid "Aggiungi chiave meta:"
+msgstr "メタキーを追加:"
+
+msgid "Elementi Risultato"
+msgstr "検索結果の要素"
+
+msgid "Sezioni in Alto (Gruppi)"
+msgstr "上部グループセクション"
+
+msgid "Tassonomie e Attributi nei Metadati"
+msgstr "メタデータ内のタクソノミーと属性"
+
+msgid "Sezione %s in alto"
+msgstr "上部の %s セクション"
+
+msgid "Campi Base"
+msgstr "基本フィールド"
+
+msgid "Tassonomie Prodotto"
+msgstr "商品タクソノミー"
+
+msgid "Attributi Prodotto"
+msgstr "商品属性"
+
+msgid "Campi Meta / ACF"
+msgstr "メタ / ACF フィールド"
+
+msgid "Campo Meta / ACF personalizzato"
+msgstr "カスタムメタ / ACF フィールド"
+
+msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
+msgstr "FULLTEXT検索に含める基本フィールド、商品タクソノミー、pa_*属性、カスタムフィールドを選択します。ボックス内をクリックして入力すると絞り込み追加できます。"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
+msgstr "10万点以上のカタログではページ読込時にメタキーをスキャンしません。上のボタンで最新500件をサンプリングするか、カスタムキーを入力してください。"
+
+msgid "Prefissi tag per ricerca e ordine di priorità"
+msgstr "検索および表示優先順位用のタグ接頭辞"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "完全なタグとコロン以降の整形済み値の両方をインデックス化します。チップの矢印で表示優先順（各グループ内はアルファベット順）を設定できます。"
+
+msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
+msgstr "カテゴリー、タグ、ブランド、タクソノミー、フィールド、属性を検索してインデックスから除外します（最大30件/回で1万以上のタグでも高速動作）。"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
+msgstr "各行と詳細パネルのテキスト構成を自由にカスタマイズできます。下の4つのフィールドから1つを選び、検索可能なドロップダウンからプレースホルダーをカーソル位置に挿入します。"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
+msgstr "例: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "新しい {meta:field_name}、{tax:...}、{attr:...} プレースホルダーを使用する場合は、タブ4でインデックスを更新してください。"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "タブ1とは異なり、これらの設定は検索対象から外さずにドロップダウンと詳細パネルでの表示のみを非表示にします。"
+
+msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
+msgstr "各商品に表示する要素と、ドロップダウン上部に表示するグループセクション（カテゴリー、タグ、ブランド、その他タクソノミー）を選択します。"
+
+msgid "Tutti gli attributi (pa_*)"
+msgstr "すべての属性 (pa_*)"
+
+msgid "Tutti i campi personalizzati selezionati"
+msgstr "選択されたすべてのカスタムフィールド"
+
+msgid "Riprendi"
+msgstr "再開"
+
+msgid "Righe orfane rimosse:"
+msgstr "削除された孤立行:"
+
+msgid "Opzioni"
+msgstr "オプション"
+
+msgid "Personalizzato"
+msgstr "カスタム"
+
+msgid "Segnaposto"
+msgstr "プレースホルダー"
+
+msgid "Post Meta"
+msgstr "投稿メタ"
+
+msgid "es:"
+msgstr "例:"
+
+msgid "Testi predefiniti della lingua applicati ai campi."
+msgstr "選択した言語のデフォルトテキストをフィールドに適用しました。"
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+msgstr "カスタムフィールド (ACF / meta) と汎用プレフィックス"
+
+msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+msgstr "検索と表示優先順のための汎用プレフィックス（全タクソノミー・属性・メタ）"
+
+msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
+msgstr "カテゴリー、タグ、カスタムタクソノミー、pa_* 属性、メタ/ACFフィールドに適用：フル値とコロン以降のクリーン値を両方インデックスし、表示優先順（各グループ内は五十音/アルファベット順）を決定します。"
+
+msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "タグ・カテゴリー・タクソノミー・属性・メタの表示時のみプレフィックスを隠す（例：「Artist: Vasco Rossi」ではなく「Vasco Rossi」を表示）"
+
+msgid "Applica testi predefiniti della lingua"
+msgstr "言語のデフォルトテキストを適用"
+
+msgid "Studio Pro"
+msgstr "Studio Pro"
+
+msgid "Elettronica, Audio"
+msgstr "家電・オーディオ"
+
+msgid "Cuffie Wireless"
+msgstr "ワイヤレスヘッドホン"
+
+msgid "Audio · Bluetooth, Hi-Fi"
+msgstr "オーディオ · Bluetooth, Hi-Fi"
+
+msgid "Microfono Condenser USB"
+msgstr "USBコンデンサーマイク"
+
+msgid "Elettronica · Podcast"
+msgstr "家電 · ポッドキャスト"
+
+msgid "Interfaccia Audio 2x2"
+msgstr "2x2 オーディオインターフェース"
+
+msgid "Audio · Studio"
+msgstr "オーディオ · スタジオ"
+
+msgid "Cuffie Wireless Studio Pro"
+msgstr "ワイヤレスヘッドホン Studio Pro"

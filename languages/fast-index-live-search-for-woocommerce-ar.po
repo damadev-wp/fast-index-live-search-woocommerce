@@ -1,0 +1,902 @@
+# Translation (ar) for Fast Index Live Search for WooCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: fast-index-live-search-for-woocommerce\n"
+
+msgid "Cerca nel catalogo prodotti..."
+msgstr "ابحث في كتالوج المنتجات..."
+
+msgid "Nessun prodotto trovato."
+msgstr "لم يتم العثور على منتجات."
+
+msgid "Vedi tutti i risultati"
+msgstr "عرض جميع النتائج"
+
+msgid "Richiedi"
+msgstr "أضف للسلة"
+
+msgid "Cerca"
+msgstr "بحث"
+
+msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+msgstr "يتطلب Fast Index Live Search for WooCommerce تثبيت وتفعيل WooCommerce."
+
+msgid "Fast Index Search"
+msgstr "البحث الفوري المفهرس"
+
+msgid "Inizializzazione indicizzazione..."
+msgstr "جارٍ تهيئة الفهرسة..."
+
+msgid "Indicizzazione in corso:"
+msgstr "جارٍ الفهرسة:"
+
+msgid "Indicizzazione completata con successo!"
+msgstr "اكتملت الفهرسة بنجاح!"
+
+msgid "Indicizzazione in pausa."
+msgstr "تم إيقاف الفهرسة مؤقتاً."
+
+msgid "Operazione annullata."
+msgstr "تم إلغاء العملية."
+
+msgid "Errore temporaneo sul lotto, nuovo tentativo..."
+msgstr "خطأ مؤقت في الدفعة، جارٍ إعادة المحاولة..."
+
+msgid "Errore durante la chiamata di rete."
+msgstr "خطأ في اتصال الشبكة."
+
+msgid "Rimozione righe orfane in corso..."
+msgstr "جارٍ إزالة الصفوف اليتيمة..."
+
+msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
+msgstr "هل تريد تفريغ جدول الفهرس قبل إعادة بناء الكتالوج بالكامل؟"
+
+msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
+msgstr "هل تريد تصفير جميع إحصائيات البحث المسجلة؟"
+
+msgid "Seleziona icona o logo per il pulsante Cerca"
+msgstr "اختر أيقونة أو شعاراً لزر البحث"
+
+msgid "Usa immagine"
+msgstr "استخدام الصورة"
+
+msgid "Rimuovi"
+msgstr "إزالة"
+
+msgid "es. mp3"
+msgstr "مثال: mp3"
+
+msgid "es. /categoria/elettronica/"
+msgstr "مثال: /category/electronics/"
+
+msgid "Analisi campione prodotti in corso..."
+msgstr "جارٍ تحليل عينة من المنتجات..."
+
+msgid "Nessun campo personalizzato pubblico rilevato nel campione."
+msgstr "لم يتم اكتشاف أي حقول مخصصة عامة في العينة."
+
+msgid "Errore durante il rilevamento dei campi personalizzati."
+msgstr "خطأ أثناء اكتشاف الحقول المخصصة."
+
+msgid "Permessi insufficienti."
+msgstr "صلاحيات غير كافية."
+
+msgid "Non hai i permessi per accedere a questa pagina."
+msgstr "ليس لديك صلاحية للوصول إلى هذه الصفحة."
+
+msgid "Salvato"
+msgstr "محفوظ"
+
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
+msgstr "محرك بحث MySQL 8 / InnoDB FULLTEXT مع جدول فهرس مخصص لمتاجر WooCommerce الكبيرة."
+
+msgid "Impostazioni salvate correttamente."
+msgstr "تم حفظ الإعدادات بنجاح."
+
+msgid "Statistiche di ricerca azzerate correttamente."
+msgstr "تم تصفير إحصائيات البحث بنجاح."
+
+msgid "1. Ricerca e Indice"
+msgstr "1. البحث والفهرس"
+
+msgid "2. Tendina e Pannello Dettagli"
+msgstr "2. القائمة المنسدلة ولوحة التفاصيل"
+
+msgid "3. Aspetto, Lingua e Layout"
+msgstr "3. المظهر واللغة والتخطيط"
+
+msgid "4. Reindirizzamenti e Indicizzazione"
+msgstr "4. إعادة التوجيه والفهرسة"
+
+msgid "5. Statistiche di Ricerca"
+msgstr "5. إحصائيات البحث"
+
+msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
+msgstr "الحقول المشمولة في البحث (فهرس FULLTEXT)"
+
+msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
+msgstr "اختر بيانات المنتج التي يحللها ويبحث فيها محرك البحث."
+
+msgid "Titolo prodotto"
+msgstr "عنوان المنتج"
+
+msgid "Descrizione completa"
+msgstr "الوصف الكامل"
+
+msgid "Descrizione breve"
+msgstr "الوصف المختصر"
+
+msgid "Codice SKU"
+msgstr "رمز SKU"
+
+msgid "Categorie prodotto"
+msgstr "تصنيفات المنتج"
+
+msgid "Tag prodotto"
+msgstr "وسوم المنتج"
+
+msgid "Attributi WooCommerce (pa_*)"
+msgstr "سمات WooCommerce (pa_*)"
+
+msgid "Campi personalizzati (ACF / meta)"
+msgstr "الحقول المخصصة (ACF / meta)"
+
+msgid "Tolleranza refusi e Sinonimi"
+msgstr "تحمّل الأخطاء الإملائية والمرادفات"
+
+msgid "Ricerca approssimata (tolleranza errori)"
+msgstr "البحث التقريبي (تحمّل الأخطاء)"
+
+msgid "Disabilitata (solo corrispondenza esatta)"
+msgstr "معطّل (مطابقة تامة فقط)"
+
+msgid "Normale (tollera 1-2 errori di battitura)"
+msgstr "متوسط (يتحمّل خطأً أو خطأين)"
+
+msgid "Forte (tollera più varianti ortografiche)"
+msgstr "قوي (يتحمّل اختلافات إملائية أوسع)"
+
+msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
+msgstr "يعمل تلقائياً عندما لا يُرجع البحث الدقيق أي نتائج."
+
+msgid "Sinonimi personalizzati (1 gruppo per riga)"
+msgstr "مرادفات مخصصة (مجموعة في كل سطر)"
+
+msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
+msgstr "أدخل المصطلحات المتكافئة مفصولة بفاصلة، مجموعة واحدة في كل سطر."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
+msgstr "الحقول المخصصة وبادئات الوسوم"
+
+msgid "Rileva campi personalizzati (su richiesta)"
+msgstr "اكتشاف الحقول المخصصة (عند الطلب)"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
+msgstr "في المتاجر التي تتجاوز 100,000 منتج لا يتم مسح الحقول عند فتح الصفحة. اضغط الزر أعلاه لأخذ عينة من آخر 500 منتج أو أدخل المفاتيح يدوياً."
+
+msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
+msgstr "لم يتم اختيار أو اكتشاف حقول بعد. استخدم «اكتشاف الحقول المخصصة» أو أدخل المفاتيح أدناه."
+
+msgid "Chiavi meta manuali ricercabili (separate da virgola)"
+msgstr "مفاتيح ميتا يدوية قابلة للبحث (مفصولة بفاصلة)"
+
+msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
+msgstr "بادئات الوسوم للبحث وأولوية الترتيب (مفصولة بفاصلة)"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "يفهرس الوسم كاملاً والقيمة بعد النقطتين، ويحدد ترتيب العرض حسب الأولوية."
+
+msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
+msgstr "المستبعدون من الفهرس (لا يُفهرسون ولا يُبحث عنهم)"
+
+msgid "Escludi prodotti esauriti dai risultati"
+msgstr "استبعاد المنتجات غير المتوفرة من النتائج"
+
+msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
+msgstr "التصنيفات المستبعدة من الفهرس"
+
+msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
+msgstr "لن يتم حفظ هذه التصنيفات في الفهرس أو عرضها في النتائج."
+
+msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
+msgstr "الوسوم المستبعدة من الفهرس"
+
+msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
+msgstr "لن يتم فهرسة هذه الوسوم أو استخدامها في البحث."
+
+msgid "Comportamento e Testi della Tendina"
+msgstr "سلوك ونصوص القائمة المنسدلة"
+
+msgid "Numero massimo di risultati (1–50)"
+msgstr "الحد الأقصى للنتائج (1–50)"
+
+msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
+msgstr "الافتراضي: 20. يُطبق على استعلام SQL والقائمة المنسدلة."
+
+msgid "Caratteri minimi per avviare la ricerca (1–5)"
+msgstr "الحد الأدنى للأحرف لبدء البحث (1–5)"
+
+msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
+msgstr "أقل عدد أحرف يتم كتابتها قبل إرسال الطلب إلى الخادم."
+
+msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
+msgstr "تأخير الكتابة بالمللي ثانية (الانتظار قبل البحث)"
+
+msgid "Testo suggerito nella barra di ricerca"
+msgstr "النص التوجيهي في شريط البحث"
+
+msgid "Messaggio \"Nessun risultato\""
+msgstr "رسالة «لا توجد نتائج»"
+
+msgid "Testo \"Vedi tutti i risultati\""
+msgstr "نص «عرض جميع النتائج»"
+
+msgid "Cronologia ricerche utente"
+msgstr "سجل بحث المستخدم"
+
+msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
+msgstr "إظهار عمليات البحث الأخيرة المحفوظة في المتصفح عند النقر على الشريط"
+
+msgid "Composizione a Segnaposto Universali (Token)"
+msgstr "تنسيق النصوص بالرموز الشاملة (Tokens)"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
+msgstr "خصص طريقة تركيب النصوص في كل صف ولوحة التفاصيل لأي متجر. انقر على الرمز لإدراجه؛ تُزال الفواصل الفارغة تلقائياً."
+
+msgid "Segnaposto disponibili"
+msgstr "الرموز المتاحة"
+
+msgid "Formato titolo risultato"
+msgstr "قالب عنوان النتيجة"
+
+msgid "Formato riga metadati risultato"
+msgstr "قالب سطر بيانات النتيجة"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
+msgstr "أمثلة: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:brand}\"."
+
+msgid "Formato descrizione breve risultato"
+msgstr "قالب الوصف المختصر للنتيجة"
+
+msgid "Formato metadati Pannello Dettagli"
+msgstr "قالب بيانات لوحة التفاصيل"
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "عند استخدام رموز {meta:field} جديدة، حدّث الفهرس في التبويب 4."
+
+msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
+msgstr "مرشحات للعرض فقط (تبقى مفهرسة وقابلة للبحث)"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "بخلاف التبويب 1، تخفي هذه الخيارات البادئات أو التصنيفات أو الوسوم عن العرض فقط مع بقائها فعالة في البحث."
+
+msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "إخفاء بادئات الوسوم في العرض فقط"
+
+msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "تصنيفات مخفية في العرض فقط"
+
+msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
+msgstr "تبقى منتجات هذه التصنيفات قابلة للبحث دون إظهار تسمياتها في النتائج."
+
+msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "وسوم مخفية في العرض فقط"
+
+msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
+msgstr "تبقى المنتجات بهذه الوسوم قابلة للبحث مع إخفاء الوسم في القائمة المنسدلة ولوحة التفاصيل."
+
+msgid "Elementi visibili e Gruppi nella lista risultati"
+msgstr "العناصر المرئية والمجموعات في قائمة النتائج"
+
+msgid "Immagine miniatura"
+msgstr "الصورة المصغرة"
+
+msgid "Categorie per prodotto"
+msgstr "تصنيفات لكل منتج"
+
+msgid "Tag per prodotto"
+msgstr "وسوم لكل منتج"
+
+msgid "Sezione Categorie in alto"
+msgstr "قسم التصنيفات في الأعلى"
+
+msgid "Sezione Tag in alto"
+msgstr "قسم الوسوم في الأعلى"
+
+msgid "Prezzo"
+msgstr "السعر"
+
+msgid "Pulsante azione"
+msgstr "زر الإجراء"
+
+msgid "Limite caratteri descrizione breve"
+msgstr "الحد الأقصى لأحرف الوصف المختصر"
+
+msgid "Pannello Dettagli laterale e Pulsante Azione"
+msgstr "لوحة التفاصيل الجانبية وزر الإجراء"
+
+msgid "Pannello Dettagli al passaggio del mouse"
+msgstr "لوحة التفاصيل عند التمرير"
+
+msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
+msgstr "عرض لوحة التفاصيل الجانبية عند تمرير المؤشر فوق نتيجة"
+
+msgid "Selettore quantità (- / +)"
+msgstr "محدد الكمية (- / +)"
+
+msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
+msgstr "عرض محدد الكمية بجانب الزر في لوحة التفاصيل"
+
+msgid "Testo pulsante azione"
+msgstr "نص زر الإجراء"
+
+msgid "Comportamento pulsante azione"
+msgstr "سلوك زر الإجراء"
+
+msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
+msgstr "إضافة مباشرة للسلة (?add-to-cart=ID)"
+
+msgid "Collegamento diretto alla scheda prodotto"
+msgstr "رابط مباشر لصفحة المنتج"
+
+msgid "Lingue Bacheca e Barra Pubblica"
+msgstr "لغات لوحة التحكم والواجهة الأمامية"
+
+msgid "Lingua Bacheca del Plugin"
+msgstr "لغة لوحة تحكم الإضافة"
+
+msgid "Lingua Barra di Ricerca sul Sito"
+msgstr "لغة شريط البحث في المتجر"
+
+msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
+msgstr "اختر لغة تسميات النظام في القائمة المنسدلة ونتائج المتجر بشكل مستقل عن لوحة التحكم."
+
+msgid "Aspetto, Dispositivi Mobili e Caricamento"
+msgstr "المظهر والأجهزة المحمولة والتحميل"
+
+msgid "Mostra pulsante Cerca"
+msgstr "إظهار زر البحث"
+
+msgid "Visualizza il pulsante di invio all’interno della barra"
+msgstr "عرض زر الإرسال داخل شريط البحث"
+
+msgid "Larghezza massima barra (px)"
+msgstr "أقصى عرض للشريط (px)"
+
+msgid "0 = larghezza piena al 100% del contenitore."
+msgstr "0 = عرض كامل بنسبة 100%."
+
+msgid "Arrotondamento bordi (px)"
+msgstr "استدارة الحواف (px)"
+
+msgid "Indicatore di caricamento"
+msgstr "مؤشر التحميل"
+
+msgid "Mostra rotellina animata durante il caricamento dei risultati"
+msgstr "إظهار مؤشر متحرك أثناء تحميل النتائج"
+
+msgid "Schermo intero mobile e Sfondo oscurato"
+msgstr "ملء الشاشة للجوال وخلفية داكنة"
+
+msgid "Apri ricerca a schermo intero sui dispositivi mobili"
+msgstr "فتح البحث بملء الشاشة على الأجهزة المحمولة"
+
+msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
+msgstr "تعتيم خلفية الصفحة أثناء فتح القائمة المنسدلة"
+
+msgid "Soglia schermo mobile (px)"
+msgstr "نقطة تحول شاشة الجوال (px)"
+
+msgid "Contenuto pulsante Cerca"
+msgstr "محتوى زر البحث"
+
+msgid "Icona lente predefinita"
+msgstr "أيقونة العدسة الافتراضية"
+
+msgid "Immagine o logo personalizzato (Libreria Media)"
+msgstr "صورة أو شعار مخصص (مكتبة الوسائط)"
+
+msgid "Solo testo"
+msgstr "نص فقط"
+
+msgid "Icona + Testo"
+msgstr "أيقونة + نص"
+
+msgid "Testo pulsante Cerca"
+msgstr "نص زر البحث"
+
+msgid "Logo / Icona personalizzata"
+msgstr "شعار / أيقونة مخصصة"
+
+msgid "Carica / Scegli logo pulsante"
+msgstr "رفع / اختيار شعار الزر"
+
+msgid "Animazione visiva"
+msgstr "الحركة المرئية"
+
+msgid "Nessuna animazione"
+msgstr "بدون حركة"
+
+msgid "Ingrandimento leggero al passaggio del cursore"
+msgstr "تكبير خفيف عند التمرير"
+
+msgid "Riflesso luminoso al passaggio del cursore"
+msgstr "ومضة ضوئية عند التمرير"
+
+msgid "Espansione morbida della barra alla selezione"
+msgstr "تمدد ناعم للشريط عند التركيز"
+
+msgid "Tavolozza Colori"
+msgstr "لوحة الألوان"
+
+msgid "Chiaro"
+msgstr "فاتح"
+
+msgid "Scuro"
+msgstr "داكن"
+
+msgid "Sfondo barra ricerca"
+msgstr "خلفية شريط البحث"
+
+msgid "Testo digitato nella barra"
+msgstr "النص المكتوب في الشريط"
+
+msgid "Sfondo pulsante Cerca"
+msgstr "خلفية زر البحث"
+
+msgid "Sfondo pulsante Cerca al passaggio"
+msgstr "خلفية زر البحث عند التمرير"
+
+msgid "Sfondo tendina risultati"
+msgstr "خلفية قائمة النتائج"
+
+msgid "Sfondo riga al passaggio"
+msgstr "خلفية الصف عند التمرير"
+
+msgid "Testo tendina risultati"
+msgstr "نص قائمة النتائج"
+
+msgid "Evidenziazione parola cercata"
+msgstr "تمييز الكلمة المبحوث عنها"
+
+msgid "Colore bordi e divisori"
+msgstr "لون الحدود والفواصل"
+
+msgid "Sfondo Pannello Dettagli"
+msgstr "خلفية لوحة التفاصيل"
+
+msgid "Testo Pannello Dettagli"
+msgstr "نص لوحة التفاصيل"
+
+msgid "Sfondo pulsante azione"
+msgstr "خلفية زر الإجراء"
+
+msgid "Sfondo pulsante azione al passaggio"
+msgstr "خلفية زر الإجراء عند التمرير"
+
+msgid "Anteprima Live in Bacheca"
+msgstr "المعاينة الحية في لوحة التحكم"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
+msgstr "تتحدّث لحظياً عند تغيير الألوان والحدود وزر البحث ولوحة التفاصيل."
+
+msgid "CATEGORIE:"
+msgstr "التصنيفات:"
+
+msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
+msgstr "سماعات استوديو بعزل نشط للضوضاء وحقيبة سفر."
+
+msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
+msgstr "توجيهات سريعة 302 (تنفيذ فوري)"
+
+msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
+msgstr "اربط كلمات مفتاحية محددة بعنوان وجهة. عند الإرسال يتم التحويل 302 فوراً ويظهر رابط سريع في القائمة."
+
+msgid "Parola chiave esatta"
+msgstr "الكلمة المفتاحية المطابقة"
+
+msgid "Indirizzo di destinazione"
+msgstr "رابط الوجهة"
+
+msgid "Azione"
+msgstr "إجراء"
+
+msgid "+ Aggiungi regola"
+msgstr "+ إضافة قاعدة"
+
+msgid "Shortcode e Sostituzione Barra WooCommerce"
+msgstr "الكود المختصر واستبدال شريط WooCommerce"
+
+msgid "Shortcode"
+msgstr "الكود المختصر"
+
+msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
+msgstr "سمات اختيارية: placeholder=\"...\" class=\"...\""
+
+msgid "Sostituisci barra WooCommerce"
+msgstr "استبدال شريط بحث WooCommerce"
+
+msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
+msgstr "استبدال شريط البحث الافتراضي في WooCommerce تلقائياً"
+
+msgid "Prodotti per blocco di indicizzazione (25–500)"
+msgstr "المنتجات في كل دفعة فهرسة (25–500)"
+
+msgid "Applica valore consigliato (%d)"
+msgstr "تطبيق القيمة الموصى بها (%d)"
+
+msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
+msgstr "محسوب تلقائياً بناءً على ذاكرة PHP ووقت التنفيذ وعدد المنتجات ويمكن تعديله يدوياً."
+
+msgid "Risorse Server e Calibrazione Lotti"
+msgstr "موارد الخادم ومعايرة الدفعات"
+
+msgid "Limite memoria PHP"
+msgstr "حد ذاكرة PHP"
+
+msgid "Tempo massimo esecuzione"
+msgstr "أقصى وقت للتنفيذ"
+
+msgid "Versione PHP"
+msgstr "إصدار PHP"
+
+msgid "Blocco sicuro consigliato"
+msgstr "الدفعة الآمنة الموصى بها"
+
+msgid "prodotti"
+msgstr "منتجات"
+
+msgid "Stato Tabella Indice e Indicizzazione a Lotti"
+msgstr "حالة جدول الفهرس والفهرسة على دفعات"
+
+msgid "Prodotti Pubblicati"
+msgstr "المنتجات المنشورة"
+
+msgid "Prodotti Indicizzati"
+msgstr "المنتجات المفهرسة"
+
+msgid "Dimensione Tabella"
+msgstr "حجم الجدول"
+
+msgid "Ultimo aggiornamento"
+msgstr "آخر تحديث"
+
+msgid "Mai"
+msgstr "أبداً"
+
+msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
+msgstr "تفريغ الفهرس بالكامل قبل البدء (مستحسن بعد تعديل الحقول أو الاستثناءات)"
+
+msgid "Indicizza / Aggiorna catalogo"
+msgstr "فهرسة / تحديث الكتالوج"
+
+msgid "Pausa"
+msgstr "إيقاف مؤقت"
+
+msgid "Annulla"
+msgstr "إلغاء"
+
+msgid "Rimuovi righe orfane"
+msgstr "تنظيف الصفوف اليتيمة"
+
+msgid "Pronto per l’indicizzazione."
+msgstr "جاهز للفهرسة."
+
+msgid "Statistiche di Ricerca e Parole Critiche"
+msgstr "إحصائيات البحث والكلمات الحرجة"
+
+msgid "Esporta CSV"
+msgstr "تصدير CSV"
+
+msgid "Azzera statistiche"
+msgstr "تصفير الإحصائيات"
+
+msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
+msgstr "تفعيل تسجيل إحصائيات البحث في الجدول المخصص wp_filswc_analytics"
+
+msgid "Ricerche nella tendina"
+msgstr "عمليات البحث في القائمة"
+
+msgid "Ricerche da pagina risultati"
+msgstr "عمليات البحث المُرسلة"
+
+msgid "% Ricerche con risultati"
+msgstr "% عمليات البحث بنتائج"
+
+msgid "Ricerche critiche senza risultati"
+msgstr "عمليات البحث الحرجة دون نتائج"
+
+msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
+msgstr "كلمات بحث لم تُرجع أي منتجات. مفيدة لإضافة المرادفات في التبويب 1."
+
+msgid "Nessuna ricerca critica registrata finora."
+msgstr "لم يتم تسجيل أي عمليات بحث حرجة حتى الآن."
+
+msgid "Parola cercata"
+msgstr "كلمة البحث"
+
+msgid "Ripetizioni (0 risultati)"
+msgstr "التكرارات (0 نتائج)"
+
+msgid "Ultima ricerca"
+msgstr "آخر بحث"
+
+msgid "Ricerche più frequenti (Tendina)"
+msgstr "الأكثر بحثاً (القائمة المنسدلة)"
+
+msgid "Nessun dato disponibile."
+msgstr "لا توجد بيانات متاحة."
+
+msgid "Ricerche"
+msgstr "عمليات البحث"
+
+msgid "Risultati"
+msgstr "النتائج"
+
+msgid "Ricerche più frequenti (Invio Modulo)"
+msgstr "الأكثر بحثاً (إرسال النموذج)"
+
+msgid "Salva tutte le impostazioni"
+msgstr "حفظ جميع الإعدادات"
+
+msgid "Ripristina predefiniti"
+msgstr "استعادة الافتراضيات"
+
+msgid "Automatico (lingua del sito WordPress)"
+msgstr "تلقائي (لغة موقع ووردبريس)"
+
+msgid "Illimitata (-1)"
+msgstr "غير محدود (-1)"
+
+msgid "Illimitato (0 s)"
+msgstr "غير محدود (0 ث)"
+
+msgid "Ricerca in corso..."
+msgstr "جارٍ البحث..."
+
+msgid "Errore temporaneo nella ricerca. Riprova."
+msgstr "خطأ مؤقت في البحث. يرجى المحاولة مرة أخرى."
+
+msgid "Vai alla categoria dedicata"
+msgstr "الانتقال إلى التصنيف المخصص"
+
+msgid "Apri collegamento"
+msgstr "فتح الرابط"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "Categorie:"
+msgstr "التصنيفات:"
+
+msgid "Tag:"
+msgstr "الوسوم:"
+
+msgid "CATEGORIE"
+msgstr "التصنيفات"
+
+msgid "TAG"
+msgstr "الوسوم"
+
+msgid "PRODOTTI"
+msgstr "المنتجات"
+
+msgid "Ricerche recenti"
+msgstr "عمليات البحث الأخيرة"
+
+msgid "Cancella"
+msgstr "مسح"
+
+msgid "Chiudi"
+msgstr "إغلاق"
+
+msgid "Cerca prodotti"
+msgstr "البحث عن منتجات"
+
+msgid "Pulisci ricerca"
+msgstr "مسح البحث"
+
+msgid "Risultati ricerca"
+msgstr "نتائج البحث"
+
+msgid "Altezza massima tendina e Pannello Dettagli (px)"
+msgstr "أقصى ارتفاع للقائمة المنسدلة ولوحة التفاصيل (px)"
+
+msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
+msgstr "الافتراضي: 450 px (النطاق 220–900 px). يتحكم في أقصى ارتفاع قبل التمرير الداخلي."
+
+msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
+msgstr "ملاءمة الصور (المصغرة ولوحة التفاصيل)"
+
+msgid "Ritaglia e riempi il riquadro (cover)"
+msgstr "قص وملء الإطار (cover)"
+
+msgid "Immagine intera senza tagli per formati rettangolari (contain)"
+msgstr "الصورة كاملة بدون قص للتنسيقات المستطيلة (contain)"
+
+msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
+msgstr "اختر «contain» للأغلفة أو الصور المستطيلة التي لا ينبغي قصها."
+
+msgid "Modalità anteprima"
+msgstr "وضع المعاينة"
+
+msgid "Desktop"
+msgstr "سطح المكتب"
+
+msgid "Mobile"
+msgstr "الجوال"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
+msgstr "يتحدث لحظياً مع تغير الألوان والحواف وارتفاع القائمة وتنسيق الصور وزر البحث ولوحة التفاصيل."
+
+msgid "Campi rilevati dal campione:"
+msgstr "الحقول المكتشفة من العينة:"
+
+msgid "Cerca o seleziona..."
+msgstr "ابحث أو اختر..."
+
+msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
+msgstr "اكتب للبحث عن المصطلحات في جميع التصنيفات (بحد أقصى 30 نتيجة)..."
+
+msgid "Nessuna opzione corrispondente."
+msgstr "لا توجد خيارات مطابقة."
+
+msgid "Aggiungi"
+msgstr "إضافة"
+
+msgid "Nuovo prefisso (es. Artista:) e premi Invio"
+msgstr "بادئة جديدة (مثال: Artist:) ثم اضغط Enter"
+
+msgid "Sposta prima"
+msgstr "نقل للأمام"
+
+msgid "Sposta dopo"
+msgstr "نقل للخلف"
+
+msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
+msgstr "ابحث عن رمز ({title}, {tax:...}, {meta:...}) لإدراجه في الحقل النشط..."
+
+msgid "Inserimento nel campo:"
+msgstr "الإدراج في الحقل:"
+
+msgid "Aggiungi chiave meta:"
+msgstr "إضافة مفتاح ميتا:"
+
+msgid "Elementi Risultato"
+msgstr "عناصر النتيجة"
+
+msgid "Sezioni in Alto (Gruppi)"
+msgstr "الأقسام العلوية (المجموعات)"
+
+msgid "Tassonomie e Attributi nei Metadati"
+msgstr "التصنيفات والسمات في البيانات"
+
+msgid "Sezione %s in alto"
+msgstr "القسم العلوي: %s"
+
+msgid "Campi Base"
+msgstr "الحقول الأساسية"
+
+msgid "Tassonomie Prodotto"
+msgstr "تصنيفات المنتج"
+
+msgid "Attributi Prodotto"
+msgstr "سمات المنتج"
+
+msgid "Campi Meta / ACF"
+msgstr "حقول Meta / ACF"
+
+msgid "Campo Meta / ACF personalizzato"
+msgstr "حقل Meta / ACF مخصص"
+
+msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
+msgstr "اختر الحقول الأساسية والتصنيفات وسمات pa_* والحقول المخصصة للبحث الكامل FULLTEXT. انقر واكتب للتصفية والإضافة."
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
+msgstr "للمتاجر بأكثر من 100,000 منتج لا تُمسح المفاتيح عند التحميل. اضغط الزر أعلاه لأخذ عينة من آخر 500 منتج أو اكتب مفتاحاً مخصصاً."
+
+msgid "Prefissi tag per ricerca e ordine di priorità"
+msgstr "بادئات الوسوم للبحث وأولوية الترتيب"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "يفهرس الوسم كاملاً والقيمة بعد النقطتين. استخدم الأسهم لتحديد أولوية العرض."
+
+msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
+msgstr "ابحث واستبعد التصنيفات أو الوسوم أو العلامات التجارية أو السمات من الفهرسة (بحد أقصى 30 نتيجة للبقاء سريعاً)."
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
+msgstr "خصص تركيب النصوص في كل صف ولوحة التفاصيل. اختر أولاً أحد الحقول الأربعة أدناه ثم اختر الرمز لإدراجه."
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
+msgstr "أمثلة: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "عند استخدام رموز {meta:field} أو {tax:...} أو {attr:...} جديدة، حدّث الفهرس في التبويب 4."
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "بخلاف التبويب 1، تخفي هذه الخيارات البادئات أو التصنيفات أو الوسوم أو الحقول من العرض فقط وتبقيها فعالة في البحث."
+
+msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
+msgstr "اختر العناصر الظاهرة لكل منتج والأقسام المجمعة المعروضة أعلى القائمة المنسدلة."
+
+msgid "Tutti gli attributi (pa_*)"
+msgstr "جميع السمات (pa_*)"
+
+msgid "Tutti i campi personalizzati selezionati"
+msgstr "جميع الحقول المخصصة المحددة"
+
+msgid "Riprendi"
+msgstr "استئناف"
+
+msgid "Righe orfane rimosse:"
+msgstr "الصفوف اليتيمة المحذوفة:"
+
+msgid "Opzioni"
+msgstr "الخيارات"
+
+msgid "Personalizzato"
+msgstr "مخصص"
+
+msgid "Segnaposto"
+msgstr "عنصر نائب"
+
+msgid "Post Meta"
+msgstr "بيانات المقال الوصفية"
+
+msgid "es:"
+msgstr "مثال:"
+
+msgid "Testi predefiniti della lingua applicati ai campi."
+msgstr "تم تطبيق النصوص الافتراضية للغة على الحقول."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+msgstr "الحقول المخصصة (ACF / meta) والبادئات الشاملة"
+
+msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+msgstr "البادئات الشاملة للبحث وترتيب الأولوية (جميع التصنيفات والسمات والحقول المخصصة)"
+
+msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
+msgstr "يُطبق على التصنيفات والوسوم والتصنيفات المخصصة وسمات pa_* وحقول meta/ACF: يفهرس القيمة الكاملة والجزء المنظّف بعد النقطتين ويحدد أولوية العرض (أبجدياً داخل كل مجموعة)."
+
+msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "إخفاء البادئات في العرض فقط للوسوم والتصنيفات والسمات والحقول المخصصة (مثلاً إظهار «Vasco Rossi» بدلاً من «Artist: Vasco Rossi»)"
+
+msgid "Applica testi predefiniti della lingua"
+msgstr "تطبيق النصوص الافتراضية للغة"
+
+msgid "Studio Pro"
+msgstr "Studio Pro"
+
+msgid "Elettronica, Audio"
+msgstr "إلكترونيات، صوتيات"
+
+msgid "Cuffie Wireless"
+msgstr "سماعات لاسلكية"
+
+msgid "Audio · Bluetooth, Hi-Fi"
+msgstr "صوتيات · بلوتوث، Hi-Fi"
+
+msgid "Microfono Condenser USB"
+msgstr "ميكروفون مكثف USB"
+
+msgid "Elettronica · Podcast"
+msgstr "إلكترونيات · بودكاست"
+
+msgid "Interfaccia Audio 2x2"
+msgstr "واجهة صوت 2x2"
+
+msgid "Audio · Studio"
+msgstr "صوتيات · استوديو"
+
+msgid "Cuffie Wireless Studio Pro"
+msgstr "سماعات لاسلكية Studio Pro"

@@ -1,0 +1,901 @@
+# Translation (it_IT) for Fast Index Live Search for WooCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it_IT\n"
+"X-Domain: fast-index-live-search-for-woocommerce\n"
+
+msgid "Cerca nel catalogo prodotti..."
+msgstr "Cerca nel catalogo prodotti..."
+
+msgid "Nessun prodotto trovato."
+msgstr "Nessun prodotto trovato."
+
+msgid "Vedi tutti i risultati"
+msgstr "Vedi tutti i risultati"
+
+msgid "Richiedi"
+msgstr "Richiedi"
+
+msgid "Cerca"
+msgstr "Cerca"
+
+msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+msgstr "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+
+msgid "Fast Index Search"
+msgstr "Fast Index Search"
+
+msgid "Inizializzazione indicizzazione..."
+msgstr "Inizializzazione indicizzazione..."
+
+msgid "Indicizzazione in corso:"
+msgstr "Indicizzazione in corso:"
+
+msgid "Indicizzazione completata con successo!"
+msgstr "Indicizzazione completata con successo!"
+
+msgid "Indicizzazione in pausa."
+msgstr "Indicizzazione in pausa."
+
+msgid "Operazione annullata."
+msgstr "Operazione annullata."
+
+msgid "Errore temporaneo sul lotto, nuovo tentativo..."
+msgstr "Errore temporaneo sul lotto, nuovo tentativo..."
+
+msgid "Errore durante la chiamata di rete."
+msgstr "Errore durante la chiamata di rete."
+
+msgid "Rimozione righe orfane in corso..."
+msgstr "Rimozione righe orfane in corso..."
+
+msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
+msgstr "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
+
+msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
+msgstr "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
+
+msgid "Seleziona icona o logo per il pulsante Cerca"
+msgstr "Seleziona icona o logo per il pulsante Cerca"
+
+msgid "Usa immagine"
+msgstr "Usa immagine"
+
+msgid "Rimuovi"
+msgstr "Rimuovi"
+
+msgid "es. mp3"
+msgstr "es. mp3"
+
+msgid "es. /categoria/elettronica/"
+msgstr "es. /categoria/elettronica/"
+
+msgid "Analisi campione prodotti in corso..."
+msgstr "Analisi campione prodotti in corso..."
+
+msgid "Nessun campo personalizzato pubblico rilevato nel campione."
+msgstr "Nessun campo personalizzato pubblico rilevato nel campione."
+
+msgid "Errore durante il rilevamento dei campi personalizzati."
+msgstr "Errore durante il rilevamento dei campi personalizzati."
+
+msgid "Permessi insufficienti."
+msgstr "Permessi insufficienti."
+
+msgid "Non hai i permessi per accedere a questa pagina."
+msgstr "Non hai i permessi per accedere a questa pagina."
+
+msgid "Salvato"
+msgstr "Salvato"
+
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
+msgstr "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
+
+msgid "Impostazioni salvate correttamente."
+msgstr "Impostazioni salvate correttamente."
+
+msgid "Statistiche di ricerca azzerate correttamente."
+msgstr "Statistiche di ricerca azzerate correttamente."
+
+msgid "1. Ricerca e Indice"
+msgstr "1. Ricerca e Indice"
+
+msgid "2. Tendina e Pannello Dettagli"
+msgstr "2. Tendina e Pannello Dettagli"
+
+msgid "3. Aspetto, Lingua e Layout"
+msgstr "3. Aspetto, Lingua e Layout"
+
+msgid "4. Reindirizzamenti e Indicizzazione"
+msgstr "4. Reindirizzamenti e Indicizzazione"
+
+msgid "5. Statistiche di Ricerca"
+msgstr "5. Statistiche di Ricerca"
+
+msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
+msgstr "Campi inclusi nella ricerca (indice FULLTEXT)"
+
+msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
+msgstr "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
+
+msgid "Titolo prodotto"
+msgstr "Titolo prodotto"
+
+msgid "Descrizione completa"
+msgstr "Descrizione completa"
+
+msgid "Descrizione breve"
+msgstr "Descrizione breve"
+
+msgid "Codice SKU"
+msgstr "Codice SKU"
+
+msgid "Categorie prodotto"
+msgstr "Categorie prodotto"
+
+msgid "Tag prodotto"
+msgstr "Tag prodotto"
+
+msgid "Attributi WooCommerce (pa_*)"
+msgstr "Attributi WooCommerce (pa_*)"
+
+msgid "Campi personalizzati (ACF / meta)"
+msgstr "Campi personalizzati (ACF / meta)"
+
+msgid "Tolleranza refusi e Sinonimi"
+msgstr "Tolleranza refusi e Sinonimi"
+
+msgid "Ricerca approssimata (tolleranza errori)"
+msgstr "Ricerca approssimata (tolleranza errori)"
+
+msgid "Disabilitata (solo corrispondenza esatta)"
+msgstr "Disabilitata (solo corrispondenza esatta)"
+
+msgid "Normale (tollera 1-2 errori di battitura)"
+msgstr "Normale (tollera 1-2 errori di battitura)"
+
+msgid "Forte (tollera più varianti ortografiche)"
+msgstr "Forte (tollera più varianti ortografiche)"
+
+msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
+msgstr "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
+
+msgid "Sinonimi personalizzati (1 gruppo per riga)"
+msgstr "Sinonimi personalizzati (1 gruppo per riga)"
+
+msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
+msgstr "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
+msgstr "Campi personalizzati (ACF / meta) e Prefissi tag"
+
+msgid "Rileva campi personalizzati (su richiesta)"
+msgstr "Rileva campi personalizzati (su richiesta)"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
+msgstr "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
+
+msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
+msgstr "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
+
+msgid "Chiavi meta manuali ricercabili (separate da virgola)"
+msgstr "Chiavi meta manuali ricercabili (separate da virgola)"
+
+msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
+msgstr "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+
+msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
+msgstr "Esclusi dall’indice (non indicizzati né ricercabili)"
+
+msgid "Escludi prodotti esauriti dai risultati"
+msgstr "Escludi prodotti esauriti dai risultati"
+
+msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
+msgstr "Categorie escluse dall’indice (ID o slug separati da virgola)"
+
+msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
+msgstr "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
+
+msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
+msgstr "Tag esclusi dall’indice (ID o slug separati da virgola)"
+
+msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
+msgstr "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
+
+msgid "Comportamento e Testi della Tendina"
+msgstr "Comportamento e Testi della Tendina"
+
+msgid "Numero massimo di risultati (1–50)"
+msgstr "Numero massimo di risultati (1–50)"
+
+msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
+msgstr "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
+
+msgid "Caratteri minimi per avviare la ricerca (1–5)"
+msgstr "Caratteri minimi per avviare la ricerca (1–5)"
+
+msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
+msgstr "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
+
+msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
+msgstr "Ritardo di digitazione in ms (attesa prima della ricerca)"
+
+msgid "Testo suggerito nella barra di ricerca"
+msgstr "Testo suggerito nella barra di ricerca"
+
+msgid "Messaggio \"Nessun risultato\""
+msgstr "Messaggio \"Nessun risultato\""
+
+msgid "Testo \"Vedi tutti i risultati\""
+msgstr "Testo \"Vedi tutti i risultati\""
+
+msgid "Cronologia ricerche utente"
+msgstr "Cronologia ricerche utente"
+
+msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
+msgstr "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
+
+msgid "Composizione a Segnaposto Universali (Token)"
+msgstr "Composizione a Segnaposto Universali (Token)"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
+msgstr "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
+
+msgid "Segnaposto disponibili"
+msgstr "Segnaposto disponibili"
+
+msgid "Formato titolo risultato"
+msgstr "Formato titolo risultato"
+
+msgid "Formato riga metadati risultato"
+msgstr "Formato riga metadati risultato"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
+msgstr "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
+
+msgid "Formato descrizione breve risultato"
+msgstr "Formato descrizione breve risultato"
+
+msgid "Formato metadati Pannello Dettagli"
+msgstr "Formato metadati Pannello Dettagli"
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+
+msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
+msgstr "Filtri solo visivi (restano indicizzati e ricercabili)"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+
+msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+
+msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
+
+msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
+msgstr "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
+
+msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
+
+msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
+msgstr "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
+
+msgid "Elementi visibili e Gruppi nella lista risultati"
+msgstr "Elementi visibili e Gruppi nella lista risultati"
+
+msgid "Immagine miniatura"
+msgstr "Immagine miniatura"
+
+msgid "Categorie per prodotto"
+msgstr "Categorie per prodotto"
+
+msgid "Tag per prodotto"
+msgstr "Tag per prodotto"
+
+msgid "Sezione Categorie in alto"
+msgstr "Sezione Categorie in alto"
+
+msgid "Sezione Tag in alto"
+msgstr "Sezione Tag in alto"
+
+msgid "Prezzo"
+msgstr "Prezzo"
+
+msgid "Pulsante azione"
+msgstr "Pulsante azione"
+
+msgid "Limite caratteri descrizione breve"
+msgstr "Limite caratteri descrizione breve"
+
+msgid "Pannello Dettagli laterale e Pulsante Azione"
+msgstr "Pannello Dettagli laterale e Pulsante Azione"
+
+msgid "Pannello Dettagli al passaggio del mouse"
+msgstr "Pannello Dettagli al passaggio del mouse"
+
+msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
+msgstr "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
+
+msgid "Selettore quantità (- / +)"
+msgstr "Selettore quantità (- / +)"
+
+msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
+msgstr "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
+
+msgid "Testo pulsante azione"
+msgstr "Testo pulsante azione"
+
+msgid "Comportamento pulsante azione"
+msgstr "Comportamento pulsante azione"
+
+msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
+msgstr "Aggiunta diretta al carrello (?add-to-cart=ID)"
+
+msgid "Collegamento diretto alla scheda prodotto"
+msgstr "Collegamento diretto alla scheda prodotto"
+
+msgid "Lingue Bacheca e Barra Pubblica"
+msgstr "Lingue Bacheca e Barra Pubblica"
+
+msgid "Lingua Bacheca del Plugin"
+msgstr "Lingua Bacheca del Plugin"
+
+msgid "Lingua Barra di Ricerca sul Sito"
+msgstr "Lingua Barra di Ricerca sul Sito"
+
+msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
+msgstr "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
+
+msgid "Aspetto, Dispositivi Mobili e Caricamento"
+msgstr "Aspetto, Dispositivi Mobili e Caricamento"
+
+msgid "Mostra pulsante Cerca"
+msgstr "Mostra pulsante Cerca"
+
+msgid "Visualizza il pulsante di invio all’interno della barra"
+msgstr "Visualizza il pulsante di invio all’interno della barra"
+
+msgid "Larghezza massima barra (px)"
+msgstr "Larghezza massima barra (px)"
+
+msgid "0 = larghezza piena al 100% del contenitore."
+msgstr "0 = larghezza piena al 100% del contenitore."
+
+msgid "Arrotondamento bordi (px)"
+msgstr "Arrotondamento bordi (px)"
+
+msgid "Indicatore di caricamento"
+msgstr "Indicatore di caricamento"
+
+msgid "Mostra rotellina animata durante il caricamento dei risultati"
+msgstr "Mostra rotellina animata durante il caricamento dei risultati"
+
+msgid "Schermo intero mobile e Sfondo oscurato"
+msgstr "Schermo intero mobile e Sfondo oscurato"
+
+msgid "Apri ricerca a schermo intero sui dispositivi mobili"
+msgstr "Apri ricerca a schermo intero sui dispositivi mobili"
+
+msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
+msgstr "Oscura lo sfondo della pagina quando la tendina è aperta"
+
+msgid "Soglia schermo mobile (px)"
+msgstr "Soglia schermo mobile (px)"
+
+msgid "Contenuto pulsante Cerca"
+msgstr "Contenuto pulsante Cerca"
+
+msgid "Icona lente predefinita"
+msgstr "Icona lente predefinita"
+
+msgid "Immagine o logo personalizzato (Libreria Media)"
+msgstr "Immagine o logo personalizzato (Libreria Media)"
+
+msgid "Solo testo"
+msgstr "Solo testo"
+
+msgid "Icona + Testo"
+msgstr "Icona + Testo"
+
+msgid "Testo pulsante Cerca"
+msgstr "Testo pulsante Cerca"
+
+msgid "Logo / Icona personalizzata"
+msgstr "Logo / Icona personalizzata"
+
+msgid "Carica / Scegli logo pulsante"
+msgstr "Carica / Scegli logo pulsante"
+
+msgid "Animazione visiva"
+msgstr "Animazione visiva"
+
+msgid "Nessuna animazione"
+msgstr "Nessuna animazione"
+
+msgid "Ingrandimento leggero al passaggio del cursore"
+msgstr "Ingrandimento leggero al passaggio del cursore"
+
+msgid "Riflesso luminoso al passaggio del cursore"
+msgstr "Riflesso luminoso al passaggio del cursore"
+
+msgid "Espansione morbida della barra alla selezione"
+msgstr "Espansione morbida della barra alla selezione"
+
+msgid "Tavolozza Colori"
+msgstr "Tavolozza Colori"
+
+msgid "Chiaro"
+msgstr "Chiaro"
+
+msgid "Scuro"
+msgstr "Scuro"
+
+msgid "Sfondo barra ricerca"
+msgstr "Sfondo barra ricerca"
+
+msgid "Testo digitato nella barra"
+msgstr "Testo digitato nella barra"
+
+msgid "Sfondo pulsante Cerca"
+msgstr "Sfondo pulsante Cerca"
+
+msgid "Sfondo pulsante Cerca al passaggio"
+msgstr "Sfondo pulsante Cerca al passaggio"
+
+msgid "Sfondo tendina risultati"
+msgstr "Sfondo tendina risultati"
+
+msgid "Sfondo riga al passaggio"
+msgstr "Sfondo riga al passaggio"
+
+msgid "Testo tendina risultati"
+msgstr "Testo tendina risultati"
+
+msgid "Evidenziazione parola cercata"
+msgstr "Evidenziazione parola cercata"
+
+msgid "Colore bordi e divisori"
+msgstr "Colore bordi e divisori"
+
+msgid "Sfondo Pannello Dettagli"
+msgstr "Sfondo Pannello Dettagli"
+
+msgid "Testo Pannello Dettagli"
+msgstr "Testo Pannello Dettagli"
+
+msgid "Sfondo pulsante azione"
+msgstr "Sfondo pulsante azione"
+
+msgid "Sfondo pulsante azione al passaggio"
+msgstr "Sfondo pulsante azione al passaggio"
+
+msgid "Anteprima Live in Bacheca"
+msgstr "Anteprima Live in Bacheca"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
+msgstr "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
+
+msgid "CATEGORIE:"
+msgstr "CATEGORIE:"
+
+msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
+msgstr "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
+
+msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
+msgstr "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
+
+msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
+msgstr "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
+
+msgid "Parola chiave esatta"
+msgstr "Parola chiave esatta"
+
+msgid "Indirizzo di destinazione"
+msgstr "Indirizzo di destinazione"
+
+msgid "Azione"
+msgstr "Azione"
+
+msgid "+ Aggiungi regola"
+msgstr "+ Aggiungi regola"
+
+msgid "Shortcode e Sostituzione Barra WooCommerce"
+msgstr "Shortcode e Sostituzione Barra WooCommerce"
+
+msgid "Shortcode"
+msgstr "Shortcode"
+
+msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
+msgstr "Attributi opzionali: placeholder=\"...\" class=\"...\""
+
+msgid "Sostituisci barra WooCommerce"
+msgstr "Sostituisci barra WooCommerce"
+
+msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
+msgstr "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
+
+msgid "Prodotti per blocco di indicizzazione (25–500)"
+msgstr "Prodotti per blocco di indicizzazione (25–500)"
+
+msgid "Applica valore consigliato (%d)"
+msgstr "Applica valore consigliato (%d)"
+
+msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
+msgstr "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
+
+msgid "Risorse Server e Calibrazione Lotti"
+msgstr "Risorse Server e Calibrazione Lotti"
+
+msgid "Limite memoria PHP"
+msgstr "Limite memoria PHP"
+
+msgid "Tempo massimo esecuzione"
+msgstr "Tempo massimo esecuzione"
+
+msgid "Versione PHP"
+msgstr "Versione PHP"
+
+msgid "Blocco sicuro consigliato"
+msgstr "Blocco sicuro consigliato"
+
+msgid "prodotti"
+msgstr "prodotti"
+
+msgid "Stato Tabella Indice e Indicizzazione a Lotti"
+msgstr "Stato Tabella Indice e Indicizzazione a Lotti"
+
+msgid "Prodotti Pubblicati"
+msgstr "Prodotti Pubblicati"
+
+msgid "Prodotti Indicizzati"
+msgstr "Prodotti Indicizzati"
+
+msgid "Dimensione Tabella"
+msgstr "Dimensione Tabella"
+
+msgid "Ultimo aggiornamento"
+msgstr "Ultimo aggiornamento"
+
+msgid "Mai"
+msgstr "Mai"
+
+msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
+msgstr "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
+
+msgid "Indicizza / Aggiorna catalogo"
+msgstr "Indicizza / Aggiorna catalogo"
+
+msgid "Pausa"
+msgstr "Pausa"
+
+msgid "Annulla"
+msgstr "Annulla"
+
+msgid "Rimuovi righe orfane"
+msgstr "Rimuovi righe orfane"
+
+msgid "Pronto per l’indicizzazione."
+msgstr "Pronto per l’indicizzazione."
+
+msgid "Statistiche di Ricerca e Parole Critiche"
+msgstr "Statistiche di Ricerca e Parole Critiche"
+
+msgid "Esporta CSV"
+msgstr "Esporta CSV"
+
+msgid "Azzera statistiche"
+msgstr "Azzera statistiche"
+
+msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
+msgstr "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
+
+msgid "Ricerche nella tendina"
+msgstr "Ricerche nella tendina"
+
+msgid "Ricerche da pagina risultati"
+msgstr "Ricerche da pagina risultati"
+
+msgid "% Ricerche con risultati"
+msgstr "% Ricerche con risultati"
+
+msgid "Ricerche critiche senza risultati"
+msgstr "Ricerche critiche senza risultati"
+
+msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
+msgstr "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
+
+msgid "Nessuna ricerca critica registrata finora."
+msgstr "Nessuna ricerca critica registrata finora."
+
+msgid "Parola cercata"
+msgstr "Parola cercata"
+
+msgid "Ripetizioni (0 risultati)"
+msgstr "Ripetizioni (0 risultati)"
+
+msgid "Ultima ricerca"
+msgstr "Ultima ricerca"
+
+msgid "Ricerche più frequenti (Tendina)"
+msgstr "Ricerche più frequenti (Tendina)"
+
+msgid "Nessun dato disponibile."
+msgstr "Nessun dato disponibile."
+
+msgid "Ricerche"
+msgstr "Ricerche"
+
+msgid "Risultati"
+msgstr "Risultati"
+
+msgid "Ricerche più frequenti (Invio Modulo)"
+msgstr "Ricerche più frequenti (Invio Modulo)"
+
+msgid "Salva tutte le impostazioni"
+msgstr "Salva tutte le impostazioni"
+
+msgid "Ripristina predefiniti"
+msgstr "Ripristina predefiniti"
+
+msgid "Automatico (lingua del sito WordPress)"
+msgstr "Automatico (lingua del sito WordPress)"
+
+msgid "Illimitata (-1)"
+msgstr "Illimitata (-1)"
+
+msgid "Illimitato (0 s)"
+msgstr "Illimitato (0 s)"
+
+msgid "Ricerca in corso..."
+msgstr "Ricerca in corso..."
+
+msgid "Errore temporaneo nella ricerca. Riprova."
+msgstr "Errore temporaneo nella ricerca. Riprova."
+
+msgid "Vai alla categoria dedicata"
+msgstr "Vai alla categoria dedicata"
+
+msgid "Apri collegamento"
+msgstr "Apri collegamento"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "Categorie:"
+msgstr "Categorie:"
+
+msgid "Tag:"
+msgstr "Tag:"
+
+msgid "CATEGORIE"
+msgstr "CATEGORIE"
+
+msgid "TAG"
+msgstr "TAG"
+
+msgid "PRODOTTI"
+msgstr "PRODOTTI"
+
+msgid "Ricerche recenti"
+msgstr "Ricerche recenti"
+
+msgid "Cancella"
+msgstr "Cancella"
+
+msgid "Chiudi"
+msgstr "Chiudi"
+
+msgid "Cerca prodotti"
+msgstr "Cerca prodotti"
+
+msgid "Pulisci ricerca"
+msgstr "Pulisci ricerca"
+
+msgid "Risultati ricerca"
+msgstr "Risultati ricerca"
+
+msgid "Altezza massima tendina e Pannello Dettagli (px)"
+msgstr "Altezza massima tendina e Pannello Dettagli (px)"
+
+msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
+msgstr "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
+
+msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
+msgstr "Adattamento immagini (miniatura e Pannello Dettagli)"
+
+msgid "Ritaglia e riempi il riquadro (cover)"
+msgstr "Ritaglia e riempi il riquadro (cover)"
+
+msgid "Immagine intera senza tagli per formati rettangolari (contain)"
+msgstr "Immagine intera senza tagli per formati rettangolari (contain)"
+
+msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
+msgstr "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
+
+msgid "Modalità anteprima"
+msgstr "Modalità anteprima"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Mobile"
+msgstr "Mobile"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
+msgstr "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
+
+msgid "Campi rilevati dal campione:"
+msgstr "Campi rilevati dal campione:"
+
+msgid "Cerca o seleziona..."
+msgstr "Cerca o seleziona..."
+
+msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
+msgstr "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
+
+msgid "Nessuna opzione corrispondente."
+msgstr "Nessuna opzione corrispondente."
+
+msgid "Aggiungi"
+msgstr "Aggiungi"
+
+msgid "Nuovo prefisso (es. Artista:) e premi Invio"
+msgstr "Nuovo prefisso (es. Artista:) e premi Invio"
+
+msgid "Sposta prima"
+msgstr "Sposta prima"
+
+msgid "Sposta dopo"
+msgstr "Sposta dopo"
+
+msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
+msgstr "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
+
+msgid "Inserimento nel campo:"
+msgstr "Inserimento nel campo:"
+
+msgid "Aggiungi chiave meta:"
+msgstr "Aggiungi chiave meta:"
+
+msgid "Elementi Risultato"
+msgstr "Elementi Risultato"
+
+msgid "Sezioni in Alto (Gruppi)"
+msgstr "Sezioni in Alto (Gruppi)"
+
+msgid "Tassonomie e Attributi nei Metadati"
+msgstr "Tassonomie e Attributi nei Metadati"
+
+msgid "Sezione %s in alto"
+msgstr "Sezione %s in alto"
+
+msgid "Campi Base"
+msgstr "Campi Base"
+
+msgid "Tassonomie Prodotto"
+msgstr "Tassonomie Prodotto"
+
+msgid "Attributi Prodotto"
+msgstr "Attributi Prodotto"
+
+msgid "Campi Meta / ACF"
+msgstr "Campi Meta / ACF"
+
+msgid "Campo Meta / ACF personalizzato"
+msgstr "Campo Meta / ACF personalizzato"
+
+msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
+msgstr "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
+msgstr "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
+
+msgid "Prefissi tag per ricerca e ordine di priorità"
+msgstr "Prefissi tag per ricerca e ordine di priorità"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+
+msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
+msgstr "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
+msgstr "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
+msgstr "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+
+msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
+msgstr "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
+
+msgid "Tutti gli attributi (pa_*)"
+msgstr "Tutti gli attributi (pa_*)"
+
+msgid "Tutti i campi personalizzati selezionati"
+msgstr "Tutti i campi personalizzati selezionati"
+
+msgid "Riprendi"
+msgstr "Riprendi"
+
+msgid "Righe orfane rimosse:"
+msgstr "Righe orfane rimosse:"
+
+msgid "Opzioni"
+msgstr "Opzioni"
+
+msgid "Personalizzato"
+msgstr "Personalizzato"
+
+msgid "Segnaposto"
+msgstr "Segnaposto"
+
+msgid "Post Meta"
+msgstr "Post Meta"
+
+msgid "es:"
+msgstr "es:"
+
+msgid "Testi predefiniti della lingua applicati ai campi."
+msgstr "Testi predefiniti della lingua applicati ai campi."
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+msgstr "Campi personalizzati (ACF / meta) e Prefissi universali"
+
+msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+msgstr "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+
+msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
+msgstr "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
+
+msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+
+msgid "Applica testi predefiniti della lingua"
+msgstr "Applica testi predefiniti della lingua"
+
+msgid "Studio Pro"
+msgstr "Studio Pro"
+
+msgid "Elettronica, Audio"
+msgstr "Elettronica, Audio"
+
+msgid "Cuffie Wireless"
+msgstr "Cuffie Wireless"
+
+msgid "Audio · Bluetooth, Hi-Fi"
+msgstr "Audio · Bluetooth, Hi-Fi"
+
+msgid "Microfono Condenser USB"
+msgstr "Microfono Condenser USB"
+
+msgid "Elettronica · Podcast"
+msgstr "Elettronica · Podcast"
+
+msgid "Interfaccia Audio 2x2"
+msgstr "Interfaccia Audio 2x2"
+
+msgid "Audio · Studio"
+msgstr "Audio · Studio"
+
+msgid "Cuffie Wireless Studio Pro"
+msgstr "Cuffie Wireless Studio Pro"

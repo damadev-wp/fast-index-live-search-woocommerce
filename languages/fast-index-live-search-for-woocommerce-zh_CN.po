@@ -1,0 +1,901 @@
+# Translation (zh_CN) for Fast Index Live Search for WooCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"X-Domain: fast-index-live-search-for-woocommerce\n"
+
+msgid "Cerca nel catalogo prodotti..."
+msgstr "搜索产品目录..."
+
+msgid "Nessun prodotto trovato."
+msgstr "未找到产品。"
+
+msgid "Vedi tutti i risultati"
+msgstr "查看所有结果"
+
+msgid "Richiedi"
+msgstr "申请"
+
+msgid "Cerca"
+msgstr "搜索"
+
+msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+msgstr "Fast Index Live Search for WooCommerce 需要安装并启用 WooCommerce。"
+
+msgid "Fast Index Search"
+msgstr "Fast Index Search"
+
+msgid "Inizializzazione indicizzazione..."
+msgstr "正在初始化索引..."
+
+msgid "Indicizzazione in corso:"
+msgstr "正在建立索引："
+
+msgid "Indicizzazione completata con successo!"
+msgstr "索引建立成功！"
+
+msgid "Indicizzazione in pausa."
+msgstr "索引已暂停。"
+
+msgid "Operazione annullata."
+msgstr "操作已取消。"
+
+msgid "Errore temporaneo sul lotto, nuovo tentativo..."
+msgstr "批次处理暂时出错，正在重试..."
+
+msgid "Errore durante la chiamata di rete."
+msgstr "网络请求出错。"
+
+msgid "Rimozione righe orfane in corso..."
+msgstr "正在清理孤立行..."
+
+msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
+msgstr "是否在重建整个目录前清空索引表？"
+
+msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
+msgstr "确定要重置所有已收集的搜索统计数据吗？"
+
+msgid "Seleziona icona o logo per il pulsante Cerca"
+msgstr "为搜索按钮选择图标或徽标"
+
+msgid "Usa immagine"
+msgstr "使用图片"
+
+msgid "Rimuovi"
+msgstr "移除"
+
+msgid "es. mp3"
+msgstr "例如 mp3"
+
+msgid "es. /categoria/elettronica/"
+msgstr "例如 /product-category/electronics/"
+
+msgid "Analisi campione prodotti in corso..."
+msgstr "正在采样分析商品..."
+
+msgid "Nessun campo personalizzato pubblico rilevato nel campione."
+msgstr "样本中未检测到公开自定义字段。"
+
+msgid "Errore durante il rilevamento dei campi personalizzati."
+msgstr "检测自定义字段时出错。"
+
+msgid "Permessi insufficienti."
+msgstr "权限不足。"
+
+msgid "Non hai i permessi per accedere a questa pagina."
+msgstr "您没有权限访问此页面。"
+
+msgid "Salvato"
+msgstr "已保存"
+
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
+msgstr "专为大容量 WooCommerce 目录打造的 MySQL 8 / InnoDB FULLTEXT 专用索引表搜索引擎。"
+
+msgid "Impostazioni salvate correttamente."
+msgstr "设置保存成功。"
+
+msgid "Statistiche di ricerca azzerate correttamente."
+msgstr "搜索统计数据已重置。"
+
+msgid "1. Ricerca e Indice"
+msgstr "1. 搜索与索引"
+
+msgid "2. Tendina e Pannello Dettagli"
+msgstr "2. 下拉列表与详情面板"
+
+msgid "3. Aspetto, Lingua e Layout"
+msgstr "3. 外观、语言与布局"
+
+msgid "4. Reindirizzamenti e Indicizzazione"
+msgstr "4. 重定向与索引"
+
+msgid "5. Statistiche di Ricerca"
+msgstr "5. 搜索统计"
+
+msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
+msgstr "搜索包含的字段（FULLTEXT 索引）"
+
+msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
+msgstr "选择搜索引擎分析和检索的商品数据。"
+
+msgid "Titolo prodotto"
+msgstr "产品标题"
+
+msgid "Descrizione completa"
+msgstr "完整描述"
+
+msgid "Descrizione breve"
+msgstr "简短描述"
+
+msgid "Codice SKU"
+msgstr "SKU"
+
+msgid "Categorie prodotto"
+msgstr "产品分类"
+
+msgid "Tag prodotto"
+msgstr "产品标签"
+
+msgid "Attributi WooCommerce (pa_*)"
+msgstr "WooCommerce 属性 (pa_*)"
+
+msgid "Campi personalizzati (ACF / meta)"
+msgstr "自定义字段 (ACF / meta)"
+
+msgid "Tolleranza refusi e Sinonimi"
+msgstr "容错匹配与同义词"
+
+msgid "Ricerca approssimata (tolleranza errori)"
+msgstr "模糊匹配（容错）"
+
+msgid "Disabilitata (solo corrispondenza esatta)"
+msgstr "已禁用（仅精确匹配）"
+
+msgid "Normale (tollera 1-2 errori di battitura)"
+msgstr "中等（容忍 1–2 个拼写错误）"
+
+msgid "Forte (tollera più varianti ortografiche)"
+msgstr "强（容忍更多拼写变体）"
+
+msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
+msgstr "当精确搜索无结果时自动触发。"
+
+msgid "Sinonimi personalizzati (1 gruppo per riga)"
+msgstr "自定义同义词（每行一组）"
+
+msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
+msgstr "每行输入一组以逗号分隔的等效词。"
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
+msgstr "自定义字段 (ACF / meta) 与标签前缀"
+
+msgid "Rileva campi personalizzati (su richiesta)"
+msgstr "按需检测自定义字段"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
+msgstr "对于超过 10 万件商品的目录，页面加载时不会扫描元字段。点击上方按钮抽样最新 500 件商品，或手动输入键名。"
+
+msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
+msgstr "尚未选择或检测到任何字段。请使用“检测自定义字段”按钮或在下方输入键名。"
+
+msgid "Chiavi meta manuali ricercabili (separate da virgola)"
+msgstr "可搜索的手动元键名（逗号分隔）"
+
+msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
+msgstr "用于搜索和优先排序的标签前缀（逗号分隔）"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "同时索引完整标签与冒号后的清理值。前缀顺序还决定了标签的显示排序优先级（每组内按字母排序，其余标签排在后面）。"
+
+msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
+msgstr "从索引中排除（不索引也不可搜索）"
+
+msgid "Escludi prodotti esauriti dai risultati"
+msgstr "在结果中排除缺货商品"
+
+msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
+msgstr "从索引排除的分类（逗号分隔的 ID 或别名）"
+
+msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
+msgstr "这些分类不会保存到搜索索引中，也不会在结果中显示（页面加载无批量查询）。"
+
+msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
+msgstr "从索引排除的标签（逗号分隔的 ID 或别名）"
+
+msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
+msgstr "这些标签不会被索引或用于搜索（针对超过 10,460 个标签优化）。"
+
+msgid "Comportamento e Testi della Tendina"
+msgstr "下拉框行为与文本"
+
+msgid "Numero massimo di risultati (1–50)"
+msgstr "最大结果数（1–50）"
+
+msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
+msgstr "默认：20。同时应用于 SQL 查询限制和下拉列表显示。"
+
+msgid "Caratteri minimi per avviare la ricerca (1–5)"
+msgstr "触发搜索的最小字符数（1–5）"
+
+msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
+msgstr "向服务器发送请求前所需输入的最少字符数。"
+
+msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
+msgstr "输入防抖延迟（毫秒）"
+
+msgid "Testo suggerito nella barra di ricerca"
+msgstr "搜索栏占位提示文本"
+
+msgid "Messaggio \"Nessun risultato\""
+msgstr "“无结果”提示文本"
+
+msgid "Testo \"Vedi tutti i risultati\""
+msgstr "“查看所有结果”文本"
+
+msgid "Cronologia ricerche utente"
+msgstr "用户搜索历史"
+
+msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
+msgstr "选中搜索栏时显示浏览器保存的最近搜索记录"
+
+msgid "Composizione a Segnaposto Universali (Token)"
+msgstr "通用占位符模板组合（Tokens）"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
+msgstr "自定义任意类型商店中每行结果与详情面板的文本格式。点击占位符即可插入当前输入框，空值周围的分隔符会自动清理。"
+
+msgid "Segnaposto disponibili"
+msgstr "可用占位符"
+
+msgid "Formato titolo risultato"
+msgstr "结果标题格式"
+
+msgid "Formato riga metadati risultato"
+msgstr "结果元数据行格式"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
+msgstr "示例：\"{categories} · {tags}\"、\"{sku} · {categories} · {meta:brand}\"。"
+
+msgid "Formato descrizione breve risultato"
+msgstr "结果简短描述格式"
+
+msgid "Formato metadati Pannello Dettagli"
+msgstr "详情面板元数据格式"
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "如果使用了新的 {meta:field_name} 占位符，请在选项卡 4 中更新索引以保存数据。"
+
+msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
+msgstr "仅显示过滤（仍保留索引并可搜索）"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "与选项卡 1 不同，这些选项仅在下拉列表和详情面板中隐藏前缀、分类或标签，同时保持它们可被完整搜索。"
+
+msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "仅在显示时隐藏标签前缀（例如显示“Vasco Rossi”而非“Artista: Vasco Rossi”）"
+
+msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "仅在显示时隐藏的分类（逗号分隔的 ID 或别名）"
+
+msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
+msgstr "这些分类下的商品仍可被搜索，但标签不会出现在结果行或顶部分组中。"
+
+msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
+msgstr "仅在显示时隐藏的标签（逗号分隔的 ID 或别名）"
+
+msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
+msgstr "带有这些标签的商品仍可被搜索，但标签本身在下拉列表和详情面板中隐藏。"
+
+msgid "Elementi visibili e Gruppi nella lista risultati"
+msgstr "结果列表可见元素与分组"
+
+msgid "Immagine miniatura"
+msgstr "缩略图"
+
+msgid "Categorie per prodotto"
+msgstr "产品所属分类"
+
+msgid "Tag per prodotto"
+msgstr "产品所属标签"
+
+msgid "Sezione Categorie in alto"
+msgstr "顶部分类区块"
+
+msgid "Sezione Tag in alto"
+msgstr "顶部标签区块"
+
+msgid "Prezzo"
+msgstr "价格"
+
+msgid "Pulsante azione"
+msgstr "操作按钮"
+
+msgid "Limite caratteri descrizione breve"
+msgstr "简短描述字数限制"
+
+msgid "Pannello Dettagli laterale e Pulsante Azione"
+msgstr "侧边详情面板与操作按钮"
+
+msgid "Pannello Dettagli al passaggio del mouse"
+msgstr "悬停详情面板"
+
+msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
+msgstr "鼠标悬停在结果上时显示侧边详情面板"
+
+msgid "Selettore quantità (- / +)"
+msgstr "数量选择器 (- / +)"
+
+msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
+msgstr "在详情面板的按钮旁显示数量选择器"
+
+msgid "Testo pulsante azione"
+msgstr "操作按钮文本"
+
+msgid "Comportamento pulsante azione"
+msgstr "操作按钮行为"
+
+msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
+msgstr "直接加入购物车 (?add-to-cart=ID)"
+
+msgid "Collegamento diretto alla scheda prodotto"
+msgstr "直接链接到商品页面"
+
+msgid "Lingue Bacheca e Barra Pubblica"
+msgstr "后台与前台语言"
+
+msgid "Lingua Bacheca del Plugin"
+msgstr "插件后台语言"
+
+msgid "Lingua Barra di Ricerca sul Sito"
+msgstr "网站前台搜索栏语言"
+
+msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
+msgstr "独立于管理后台选择网站下拉框和结果系统标签的语言。"
+
+msgid "Aspetto, Dispositivi Mobili e Caricamento"
+msgstr "外观、移动设备与加载"
+
+msgid "Mostra pulsante Cerca"
+msgstr "显示搜索提交按钮"
+
+msgid "Visualizza il pulsante di invio all’interno della barra"
+msgstr "在搜索栏内显示提交按钮"
+
+msgid "Larghezza massima barra (px)"
+msgstr "搜索栏最大宽度 (px)"
+
+msgid "0 = larghezza piena al 100% del contenitore."
+msgstr "0 = 占满容器 100% 宽度。"
+
+msgid "Arrotondamento bordi (px)"
+msgstr "边框圆角 (px)"
+
+msgid "Indicatore di caricamento"
+msgstr "加载指示器"
+
+msgid "Mostra rotellina animata durante il caricamento dei risultati"
+msgstr "加载结果时显示动画旋转图标"
+
+msgid "Schermo intero mobile e Sfondo oscurato"
+msgstr "移动端全屏与背景变暗"
+
+msgid "Apri ricerca a schermo intero sui dispositivi mobili"
+msgstr "在移动设备上全屏打开搜索"
+
+msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
+msgstr "搜索下拉框打开时将页面背景变暗"
+
+msgid "Soglia schermo mobile (px)"
+msgstr "移动端屏幕断点 (px)"
+
+msgid "Contenuto pulsante Cerca"
+msgstr "搜索按钮内容"
+
+msgid "Icona lente predefinita"
+msgstr "默认放大镜图标"
+
+msgid "Immagine o logo personalizzato (Libreria Media)"
+msgstr "自定义图片或徽标（媒体库）"
+
+msgid "Solo testo"
+msgstr "仅文字"
+
+msgid "Icona + Testo"
+msgstr "图标 + 文字"
+
+msgid "Testo pulsante Cerca"
+msgstr "搜索按钮文本"
+
+msgid "Logo / Icona personalizzata"
+msgstr "自定义徽标/图标"
+
+msgid "Carica / Scegli logo pulsante"
+msgstr "上传/选择按钮徽标"
+
+msgid "Animazione visiva"
+msgstr "视觉动画效果"
+
+msgid "Nessuna animazione"
+msgstr "无动画"
+
+msgid "Ingrandimento leggero al passaggio del cursore"
+msgstr "悬停时轻微放大"
+
+msgid "Riflesso luminoso al passaggio del cursore"
+msgstr "悬停时流光效果"
+
+msgid "Espansione morbida della barra alla selezione"
+msgstr "聚焦时搜索栏平滑展开"
+
+msgid "Tavolozza Colori"
+msgstr "调色板"
+
+msgid "Chiaro"
+msgstr "浅色"
+
+msgid "Scuro"
+msgstr "深色"
+
+msgid "Sfondo barra ricerca"
+msgstr "搜索栏背景"
+
+msgid "Testo digitato nella barra"
+msgstr "搜索栏输入文本颜色"
+
+msgid "Sfondo pulsante Cerca"
+msgstr "搜索按钮背景"
+
+msgid "Sfondo pulsante Cerca al passaggio"
+msgstr "搜索按钮悬停背景"
+
+msgid "Sfondo tendina risultati"
+msgstr "结果下拉列表背景"
+
+msgid "Sfondo riga al passaggio"
+msgstr "结果行悬停背景"
+
+msgid "Testo tendina risultati"
+msgstr "结果下拉列表文字"
+
+msgid "Evidenziazione parola cercata"
+msgstr "搜索关键词高亮"
+
+msgid "Colore bordi e divisori"
+msgstr "边框与分隔线颜色"
+
+msgid "Sfondo Pannello Dettagli"
+msgstr "详情面板背景"
+
+msgid "Testo Pannello Dettagli"
+msgstr "详情面板文字"
+
+msgid "Sfondo pulsante azione"
+msgstr "操作按钮背景"
+
+msgid "Sfondo pulsante azione al passaggio"
+msgstr "操作按钮悬停背景"
+
+msgid "Anteprima Live in Bacheca"
+msgstr "后台实时预览"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
+msgstr "随颜色、边框、搜索按钮、动画和详情面板设置实时更新。"
+
+msgid "CATEGORIE:"
+msgstr "分类："
+
+msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
+msgstr "带主动降噪和便携收纳盒的录音室耳机。"
+
+msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
+msgstr "快速 302 重定向（立即执行）"
+
+msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
+msgstr "将精确关键词关联到目标网址。提交搜索时立即触发 302 重定向，同时下拉框会显示快捷链接。"
+
+msgid "Parola chiave esatta"
+msgstr "精确关键词"
+
+msgid "Indirizzo di destinazione"
+msgstr "目标网址"
+
+msgid "Azione"
+msgstr "操作"
+
+msgid "+ Aggiungi regola"
+msgstr "+ 添加规则"
+
+msgid "Shortcode e Sostituzione Barra WooCommerce"
+msgstr "短代码与 WooCommerce 搜索栏替换"
+
+msgid "Shortcode"
+msgstr "短代码"
+
+msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
+msgstr "可选属性：placeholder=\"...\" class=\"...\""
+
+msgid "Sostituisci barra WooCommerce"
+msgstr "替换 WooCommerce 搜索栏"
+
+msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
+msgstr "自动替换默认的 WooCommerce 搜索栏"
+
+msgid "Prodotti per blocco di indicizzazione (25–500)"
+msgstr "每批索引商品数（25–500）"
+
+msgid "Applica valore consigliato (%d)"
+msgstr "应用建议值 (%d)"
+
+msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
+msgstr "根据 PHP 内存上限、最大执行时间和商品数量自动计算，也可手动修改。"
+
+msgid "Risorse Server e Calibrazione Lotti"
+msgstr "服务器资源与批处理校准"
+
+msgid "Limite memoria PHP"
+msgstr "PHP 内存上限"
+
+msgid "Tempo massimo esecuzione"
+msgstr "最大执行时间"
+
+msgid "Versione PHP"
+msgstr "PHP 版本"
+
+msgid "Blocco sicuro consigliato"
+msgstr "建议安全批量"
+
+msgid "prodotti"
+msgstr "件商品"
+
+msgid "Stato Tabella Indice e Indicizzazione a Lotti"
+msgstr "索引表状态与分批索引"
+
+msgid "Prodotti Pubblicati"
+msgstr "已发布商品数"
+
+msgid "Prodotti Indicizzati"
+msgstr "已索引商品数"
+
+msgid "Dimensione Tabella"
+msgstr "索引表大小"
+
+msgid "Ultimo aggiornamento"
+msgstr "最后更新时间"
+
+msgid "Mai"
+msgstr "从未"
+
+msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
+msgstr "启动前清空整个索引（更改字段或排除规则后推荐）"
+
+msgid "Indicizza / Aggiorna catalogo"
+msgstr "索引 / 更新商品目录"
+
+msgid "Pausa"
+msgstr "暂停"
+
+msgid "Annulla"
+msgstr "取消"
+
+msgid "Rimuovi righe orfane"
+msgstr "清理孤立行"
+
+msgid "Pronto per l’indicizzazione."
+msgstr "准备就绪，可以开始索引。"
+
+msgid "Statistiche di Ricerca e Parole Critiche"
+msgstr "搜索统计与零结果关键词"
+
+msgid "Esporta CSV"
+msgstr "导出 CSV"
+
+msgid "Azzera statistiche"
+msgstr "重置统计数据"
+
+msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
+msgstr "启用将搜索统计记录到专用表 wp_filswc_analytics"
+
+msgid "Ricerche nella tendina"
+msgstr "下拉框搜索次数"
+
+msgid "Ricerche da pagina risultati"
+msgstr "提交搜索次数"
+
+msgid "% Ricerche con risultati"
+msgstr "有结果搜索占比"
+
+msgid "Ricerche critiche senza risultati"
+msgstr "无结果的关键搜索"
+
+msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
+msgstr "返回零结果的用户搜索词，适合在选项卡 1 中补充同义词。"
+
+msgid "Nessuna ricerca critica registrata finora."
+msgstr "暂未记录到无结果的关键查询。"
+
+msgid "Parola cercata"
+msgstr "搜索关键词"
+
+msgid "Ripetizioni (0 risultati)"
+msgstr "重复次数（0结果）"
+
+msgid "Ultima ricerca"
+msgstr "最近搜索时间"
+
+msgid "Ricerche più frequenti (Tendina)"
+msgstr "热门搜索（下拉框）"
+
+msgid "Nessun dato disponibile."
+msgstr "暂无数据。"
+
+msgid "Ricerche"
+msgstr "搜索次数"
+
+msgid "Risultati"
+msgstr "结果数"
+
+msgid "Ricerche più frequenti (Invio Modulo)"
+msgstr "热门搜索（表单提交）"
+
+msgid "Salva tutte le impostazioni"
+msgstr "保存所有设置"
+
+msgid "Ripristina predefiniti"
+msgstr "恢复默认设置"
+
+msgid "Automatico (lingua del sito WordPress)"
+msgstr "自动（遵循 WordPress 站点语言）"
+
+msgid "Illimitata (-1)"
+msgstr "无限制 (-1)"
+
+msgid "Illimitato (0 s)"
+msgstr "无限制 (0 秒)"
+
+msgid "Ricerca in corso..."
+msgstr "正在搜索..."
+
+msgid "Errore temporaneo nella ricerca. Riprova."
+msgstr "搜索暂时出错，请重试。"
+
+msgid "Vai alla categoria dedicata"
+msgstr "前往专属分类"
+
+msgid "Apri collegamento"
+msgstr "打开链接"
+
+msgid "SKU:"
+msgstr "SKU:"
+
+msgid "Categorie:"
+msgstr "分类："
+
+msgid "Tag:"
+msgstr "标签："
+
+msgid "CATEGORIE"
+msgstr "分类"
+
+msgid "TAG"
+msgstr "标签"
+
+msgid "PRODOTTI"
+msgstr "商品"
+
+msgid "Ricerche recenti"
+msgstr "最近搜索"
+
+msgid "Cancella"
+msgstr "清除"
+
+msgid "Chiudi"
+msgstr "关闭"
+
+msgid "Cerca prodotti"
+msgstr "搜索商品"
+
+msgid "Pulisci ricerca"
+msgstr "清除搜索"
+
+msgid "Risultati ricerca"
+msgstr "搜索结果"
+
+msgid "Altezza massima tendina e Pannello Dettagli (px)"
+msgstr "下拉列表与详情面板最大高度 (px)"
+
+msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
+msgstr "默认值：450 px（范围 220–900 px）。控制出现内部滚动前的最大高度。"
+
+msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
+msgstr "图片适配模式（缩略图与详情面板）"
+
+msgid "Ritaglia e riempi il riquadro (cover)"
+msgstr "裁剪并填充容器 (cover)"
+
+msgid "Immagine intera senza tagli per formati rettangolari (contain)"
+msgstr "完整显示矩形图片不裁剪 (contain)"
+
+msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
+msgstr "如果您使用封面或不应被裁剪的矩形图片，请选择“contain”。"
+
+msgid "Modalità anteprima"
+msgstr "预览模式"
+
+msgid "Desktop"
+msgstr "桌面端"
+
+msgid "Mobile"
+msgstr "移动端"
+
+msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
+msgstr "随着颜色、边框圆角、下拉高度、图片适配、搜索按钮和详情面板的更改而实时更新。"
+
+msgid "Campi rilevati dal campione:"
+msgstr "从样本检测到的字段："
+
+msgid "Cerca o seleziona..."
+msgstr "搜索或选择..."
+
+msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
+msgstr "输入关键词以在所有分类法中搜索术语（最多30条结果）..."
+
+msgid "Nessuna opzione corrispondente."
+msgstr "没有匹配的选项。"
+
+msgid "Aggiungi"
+msgstr "添加"
+
+msgid "Nuovo prefisso (es. Artista:) e premi Invio"
+msgstr "输入新前缀（如 艺术家:）并按回车"
+
+msgid "Sposta prima"
+msgstr "前移"
+
+msgid "Sposta dopo"
+msgstr "后移"
+
+msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
+msgstr "搜索占位符（{title}, {tax:...}, {meta:...}）以插入当前字段..."
+
+msgid "Inserimento nel campo:"
+msgstr "正在插入字段："
+
+msgid "Aggiungi chiave meta:"
+msgstr "添加自定义字段键："
+
+msgid "Elementi Risultato"
+msgstr "结果项元素"
+
+msgid "Sezioni in Alto (Gruppi)"
+msgstr "顶部分组区块"
+
+msgid "Tassonomie e Attributi nei Metadati"
+msgstr "元数据中的分类法与属性"
+
+msgid "Sezione %s in alto"
+msgstr "顶部 %s 分组"
+
+msgid "Campi Base"
+msgstr "基础字段"
+
+msgid "Tassonomie Prodotto"
+msgstr "商品分类法"
+
+msgid "Attributi Prodotto"
+msgstr "商品属性"
+
+msgid "Campi Meta / ACF"
+msgstr "自定义字段 / ACF"
+
+msgid "Campo Meta / ACF personalizzato"
+msgstr "自定义 Meta / ACF 字段"
+
+msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
+msgstr "选择纳入 FULLTEXT 全文索引的基础字段、商品分类法、pa_* 属性及自定义字段。点击输入框并输入即可筛选添加。"
+
+msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
+msgstr "对于超过 100,000 件商品的目录，页面加载时不会扫描自定义字段。请点击上方按钮采样最近 500 件商品（含示例值），或直接输入自定义键名。"
+
+msgid "Prefissi tag per ricerca e ordine di priorità"
+msgstr "用于搜索和显示优先级的标签前缀"
+
+msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
+msgstr "同时索引完整标签及冒号后的清理值。使用标签块上的箭头调整屏幕显示优先级（每组内按字母排序，其余标签排在最后）。"
+
+msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
+msgstr "搜索并将分类、标签、品牌、分类法、字段或属性从索引中排除。每次最多查询 30 条术语，即使超过 10,460 个标签也瞬间响应。"
+
+msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
+msgstr "自定义每行结果和详情面板的文本格式，适用于任何类型商店。先点击下方 4 个输入框之一，再从可搜索下拉菜单中选择占位符插入到光标处。"
+
+msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
+msgstr "示例：\"{categories} · {tags}\"、\"{sku} · {tax:product_brand} · {meta:brand}\"。"
+
+msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
+msgstr "如果新增了 {meta:field_name}、{tax:...} 或 {attr:...} 占位符，请在选项卡 4 中更新索引以保存数据。"
+
+msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
+msgstr "与选项卡 1 不同，这些选项仅在下拉列表和详情面板中隐藏前缀、分类法、分类、标签或字段的显示，仍保留其完整搜索功能。"
+
+msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
+msgstr "选择每个商品显示的元素，以及在下拉框顶部显示哪些分组区块（分类、标签、品牌或其他分类法）。"
+
+msgid "Tutti gli attributi (pa_*)"
+msgstr "所有属性 (pa_*)"
+
+msgid "Tutti i campi personalizzati selezionati"
+msgstr "所有已选自定义字段"
+
+msgid "Riprendi"
+msgstr "继续"
+
+msgid "Righe orfane rimosse:"
+msgstr "已删除孤立行："
+
+msgid "Opzioni"
+msgstr "选项"
+
+msgid "Personalizzato"
+msgstr "自定义"
+
+msgid "Segnaposto"
+msgstr "占位符"
+
+msgid "Post Meta"
+msgstr "文章元数据"
+
+msgid "es:"
+msgstr "例如："
+
+msgid "Testi predefiniti della lingua applicati ai campi."
+msgstr "已将所选语言的默认文本应用到字段。"
+
+msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+msgstr "自定义字段 (ACF / meta) 与通用前缀"
+
+msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+msgstr "用于搜索和显示优先级的通用前缀（所有分类法、属性和元数据）"
+
+msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
+msgstr "适用于分类、标签、自定义分类法、pa_* 属性以及 meta/ACF 字段：同时索引完整值和冒号后的清理值，并决定显示排序优先级（每组内按字母顺序）。"
+
+msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
+msgstr "仅在显示时隐藏标签、分类、分类法、属性和元数据中的前缀（例如显示“Vasco Rossi”而非“Artist: Vasco Rossi”）"
+
+msgid "Applica testi predefiniti della lingua"
+msgstr "应用该语言的默认文本"
+
+msgid "Studio Pro"
+msgstr "Studio Pro"
+
+msgid "Elettronica, Audio"
+msgstr "电子产品、音频"
+
+msgid "Cuffie Wireless"
+msgstr "无线耳机"
+
+msgid "Audio · Bluetooth, Hi-Fi"
+msgstr "音频 · 蓝牙，Hi-Fi"
+
+msgid "Microfono Condenser USB"
+msgstr "USB 电容麦克风"
+
+msgid "Elettronica · Podcast"
+msgstr "电子 · 播客"
+
+msgid "Interfaccia Audio 2x2"
+msgstr "2x2 音频接口"
+
+msgid "Audio · Studio"
+msgstr "音频 · 工作室"
+
+msgid "Cuffie Wireless Studio Pro"
+msgstr "Studio Pro 无线耳机"
