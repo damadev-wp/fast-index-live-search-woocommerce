@@ -169,6 +169,7 @@ class FILSWC_Analytics {
 			return array(
 				'total_autocomplete' => 0,
 				'total_submit'       => 0,
+				'total_zero'         => 0,
 				'success_rate'       => 100,
 				'critical_queries'   => array(),
 				'top_autocomplete'   => array(),
@@ -225,6 +226,7 @@ class FILSWC_Analytics {
 		return array(
 			'total_autocomplete' => (int) ( isset( $summary['total_autocomplete'] ) ? $summary['total_autocomplete'] : 0 ),
 			'total_submit'       => (int) ( isset( $summary['total_submit'] ) ? $summary['total_submit'] : 0 ),
+			'total_zero'         => $total_zero,
 			'success_rate'       => max( 0, min( 100, $success ) ),
 			'critical_queries'   => is_array( $critical ) ? $critical : array(),
 			'top_autocomplete'   => is_array( $top_autocomplete ) ? $top_autocomplete : array(),

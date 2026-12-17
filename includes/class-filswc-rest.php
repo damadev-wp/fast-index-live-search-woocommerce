@@ -203,21 +203,28 @@ class FILSWC_REST {
 			}
 		}
 
-		// Visible elements & groups lookup.
+		// Visible elements & groups lookup (independent Dropdown List vs Details Panel).
 		$visible_list   = isset( $settings['visible_elements'] ) && is_array( $settings['visible_elements'] ) ? $settings['visible_elements'] : array();
 		$visible_lookup = array_flip( $visible_list );
 
-		$show_cats_row       = isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:categories'] ) : ! empty( $settings['show_categories'] );
-		$show_tags_row       = isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:tags'] ) : ! empty( $settings['show_tags'] );
-		$show_short_desc_row = isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:short_desc'] ) : ! empty( $settings['show_short_desc'] );
-		$show_price_row      = isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:price'] ) : ! empty( $settings['show_price'] );
-		$show_sku_row        = isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:sku'] ) : ! empty( $settings['show_sku'] );
+		$list_show_image     = isset( $settings['list_show_image'] ) ? ! empty( $settings['list_show_image'] ) : ! empty( $settings['show_thumb'] );
+		$show_cats_row       = isset( $settings['list_show_categories'] ) ? ! empty( $settings['list_show_categories'] ) : ( isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:categories'] ) : ! empty( $settings['show_categories'] ) );
+		$show_tags_row       = isset( $settings['list_show_tags'] ) ? ! empty( $settings['list_show_tags'] ) : ( isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:tags'] ) : ! empty( $settings['show_tags'] ) );
+		$show_short_desc_row = isset( $settings['list_show_short_desc'] ) ? ! empty( $settings['list_show_short_desc'] ) : ( isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:short_desc'] ) : ! empty( $settings['show_short_desc'] ) );
+		$show_price_row      = isset( $settings['list_show_price'] ) ? ! empty( $settings['list_show_price'] ) : ( isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:price'] ) : ! empty( $settings['show_price'] ) );
+		$show_sku_row        = isset( $settings['list_show_sku'] ) ? ! empty( $settings['list_show_sku'] ) : ( isset( $settings['visible_elements'] ) ? isset( $visible_lookup['el:sku'] ) : ! empty( $settings['show_sku'] ) );
 		$show_group_cats     = isset( $settings['visible_elements'] ) ? isset( $visible_lookup['group:product_cat'] ) : ! empty( $settings['show_group_categories'] );
 		$show_group_tags     = isset( $settings['visible_elements'] ) ? isset( $visible_lookup['group:product_tag'] ) : ! empty( $settings['show_group_tags'] );
 
-		$extra_tax_meta_slugs = array();
+		$details_show_cats       = isset( $settings['details_show_categories'] ) ? ! empty( $settings['details_show_categories'] ) : $show_cats_row;
+		$details_show_tags       = isset( $settings['details_show_tags'] ) ? ! empty( $settings['details_show_tags'] ) : $show_tags_row;
+		$details_show_short_desc = isset( $settings['details_show_short_desc'] ) ? ! empty( $settings['details_show_short_desc'] ) : $show_short_desc_row;
+		$details_show_price      = isset( $settings['details_show_price'] ) ? ! empty( $settings['details_show_price'] ) : true;
+		$details_show_sku        = isset( $settings['details_show_sku'] ) ? ! empty( $settings['details_show_sku'] ) : true;
+
+		$extra_tax_meta_slugs  = array();
 		$extra_attr_meta_slugs = array();
-		$extra_group_slugs    = array();
+		$extra_group_slugs     = array();
 		foreach ( $visible_list as $ve ) {
 			if ( 0 === strpos( $ve, 'tax_meta:' ) ) {
 				$extra_tax_meta_slugs[] = substr( $ve, 9 );
@@ -331,11 +338,11 @@ class FILSWC_REST {
 
 			$details_ctx = array(
 				'title'      => $title_clean,
-				'sku'        => $sku_clean,
-				'price'      => $price_clean,
-				'short_desc' => $short_full,
-				'categories' => $cats_display,
-				'tags'       => $tags_display,
+				'sku'        => $details_show_sku || false !== strpos( $tpl_details_meta, '{sku}' ) ? $sku_clean : '',
+				'price'      => $details_show_price || false !== strpos( $tpl_details_meta, '{price}' ) ? $price_clean : '',
+				'short_desc' => $details_show_short_desc ? $short_full : '',
+				'categories' => $details_show_cats ? $cats_display : '',
+				'tags'       => $details_show_tags ? $tags_display : '',
 			);
 
 			$row_title_out = self::resolve_token_template( $tpl_row_title, $row_ctx, $meta_map, $tax_display_map );
@@ -432,9 +439,18 @@ class FILSWC_REST {
 			}
 		}
 
+		// 3b. Optional lightweight WordPress Posts & Pages lookup (never stored inside wp_filswc_index).
+		$posts_results = ! empty( $settings['show_posts'] )
+			? self::search_wp_content( $query, 'post', 4, $list_show_image )
+			: array();
+		$pages_results = ! empty( $settings['show_pages'] )
+			? self::search_wp_content( $query, 'page', 4, $list_show_image )
+			: array();
+
 		// 4. Only log directly on GET /search when explicitly flagged as completed (log=1).
+		$total_hits = count( $results ) + count( $posts_results ) + count( $pages_results );
 		if ( $should_log ) {
-			FILSWC_Analytics::log_query( $query, count( $results ), 'autocomplete' );
+			FILSWC_Analytics::log_query( $query, $total_hits, 'autocomplete' );
 		}
 
 		$view_all_url = add_query_arg(
@@ -452,11 +468,13 @@ class FILSWC_REST {
 				'redirect_url'     => '',
 				'view_all_url'     => esc_url_raw( $view_all_url ),
 				'max_results'      => $max_results,
-				'count'            => count( $results ),
+				'count'            => $total_hits,
 				'categories_group' => $cat_group,
 				'tags_group'       => $tag_group,
 				'extra_groups'     => $extra_groups,
 				'results'          => $results,
+				'posts_results'    => $posts_results,
+				'pages_results'    => $pages_results,
 			)
 		);
 
@@ -529,7 +547,11 @@ class FILSWC_REST {
 			}
 		}
 
-		$rows = array();
+		$rows            = array();
+		$candidate_limit = max( $max_results, min( 180, max( 60, $max_results * 4 ) ) );
+		$w_content_cfg   = max( 0, min( 50, absint( isset( $settings['weight_content'] ) ? $settings['weight_content'] : 1 ) ) );
+		$w_meta_cfg      = max( 0, min( 50, absint( isset( $settings['weight_meta'] ) ? $settings['weight_meta'] : 2 ) ) );
+		$extra_select    = ( $w_content_cfg > 0 ? ', LEFT(description, 4000) AS description' : '' ) . ( $w_meta_cfg > 0 ? ', custom_fields' : '' );
 
 		// A) Primary InnoDB FULLTEXT Boolean Mode search (uses ft_filswc_all inverted index).
 		if ( ! empty( $ft_parts ) ) {
@@ -556,13 +578,13 @@ class FILSWC_REST {
 			}
 
 			$prepare_args[] = $wpdb->esc_like( $query ) . '%';
-			$prepare_args[] = $max_results;
+			$prepare_args[] = $candidate_limit;
 			$where_sql      = implode( ' AND ', $where_parts ) . $stock_clause;
 
 			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- Whitelisted columns and prepared values.
 			$sql = $wpdb->prepare(
 				"SELECT
-					product_id, title, short_desc, sku, categories, tags_display, attributes, taxonomies_json, categories_json, tags_json, meta_values, price_html, thumb_url, permalink, add_to_cart_url,
+					product_id, title, short_desc, sku, categories, tags, tags_display, attributes, taxonomies_text, taxonomies_json, categories_json, tags_json, meta_values, price_html, thumb_url, permalink, add_to_cart_url{$extra_select},
 					MATCH(title, description, short_desc, sku, categories, tags, attributes, custom_fields, taxonomies_text, price_html) AGAINST(%s IN BOOLEAN MODE) AS relevance
 				FROM `{$table_name}`
 				WHERE {$where_sql}
@@ -590,13 +612,14 @@ class FILSWC_REST {
 
 			if ( ! empty( $like_parts ) ) {
 				$like_args[] = $wpdb->esc_like( $query ) . '%';
-				$like_args[] = $max_results;
+				$like_args[] = $candidate_limit;
 				$where_like  = implode( ' AND ', $like_parts ) . $stock_clause;
 
 				// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- Whitelisted columns and prepared values.
 				$sql_fallback = $wpdb->prepare(
 					"SELECT
-						product_id, title, short_desc, sku, categories, tags_display, attributes, taxonomies_json, categories_json, tags_json, meta_values, price_html, thumb_url, permalink, add_to_cart_url
+						product_id, title, short_desc, sku, categories, tags, tags_display, attributes, taxonomies_text, taxonomies_json, categories_json, tags_json, meta_values, price_html, thumb_url, permalink, add_to_cart_url{$extra_select},
+						1 AS relevance
 					FROM `{$table_name}`
 					WHERE {$where_like}
 					ORDER BY (title LIKE %s) DESC, title ASC
@@ -611,23 +634,229 @@ class FILSWC_REST {
 		// C) Indexed Fuzzy Matching fallback (uses ft_filswc_all prefix + idx_title_prefix, zero full-table scans).
 		$fuzzy_mode = isset( $settings['fuzzy_matching'] ) ? (string) $settings['fuzzy_matching'] : 'moderate';
 		if ( empty( $rows ) && 'disabled' !== $fuzzy_mode && self::mb_len( $query ) >= 3 ) {
-			$rows = self::execute_fuzzy_fallback( $tokens, $stock_clause, $fuzzy_mode, $max_results );
+			$rows = self::execute_fuzzy_fallback( $tokens, $stock_clause, $fuzzy_mode, $max_results, $settings );
+			return is_array( $rows ) ? $rows : array();
 		}
 
-		return is_array( $rows ) ? $rows : array();
+		if ( ! is_array( $rows ) || empty( $rows ) ) {
+			return array();
+		}
+
+		return self::rank_weighted_results( $rows, $tokens, $query, $settings, $max_results );
+	}
+
+	/**
+	 * Re-ranks bounded candidate rows from FULLTEXT/short-token lookup using configurable field relevance weights.
+	 *
+	 * @param array<int, array<string, mixed>> $rows        Candidate rows (max ~180).
+	 * @param array<int, string>               $tokens      Query tokens.
+	 * @param string                           $query       Full normalized query.
+	 * @param array<string, mixed>             $settings    Plugin settings.
+	 * @param int                              $max_results Max results to return.
+	 * @return array<int, array<string, mixed>>
+	 */
+	private static function rank_weighted_results( $rows, $tokens, $query, $settings, $max_results ) {
+		if ( count( $rows ) <= 1 ) {
+			return array_slice( $rows, 0, $max_results );
+		}
+
+		$w_title      = max( 0, min( 50, absint( isset( $settings['weight_title'] ) ? $settings['weight_title'] : 10 ) ) );
+		$w_sku        = max( 0, min( 50, absint( isset( $settings['weight_sku'] ) ? $settings['weight_sku'] : 8 ) ) );
+		$w_tags       = max( 0, min( 50, absint( isset( $settings['weight_tags'] ) ? $settings['weight_tags'] : 5 ) ) );
+		$w_categories = max( 0, min( 50, absint( isset( $settings['weight_categories'] ) ? $settings['weight_categories'] : 3 ) ) );
+		$w_short_desc = max( 0, min( 50, absint( isset( $settings['weight_short_desc'] ) ? $settings['weight_short_desc'] : 1 ) ) );
+		$w_content    = max( 0, min( 50, absint( isset( $settings['weight_content'] ) ? $settings['weight_content'] : 1 ) ) );
+		$w_meta       = max( 0, min( 50, absint( isset( $settings['weight_meta'] ) ? $settings['weight_meta'] : 2 ) ) );
+
+		$q_low = function_exists( 'mb_strtolower' ) ? mb_strtolower( $query, 'UTF-8' ) : strtolower( $query );
+		$toks  = array();
+		foreach ( array_slice( $tokens, 0, 6 ) as $tok ) {
+			$toks[] = function_exists( 'mb_strtolower' ) ? mb_strtolower( $tok, 'UTF-8' ) : strtolower( $tok );
+		}
+
+		foreach ( $rows as &$row ) {
+			$title_low = function_exists( 'mb_strtolower' ) ? mb_strtolower( (string) ( $row['title'] ?? '' ), 'UTF-8' ) : strtolower( (string) ( $row['title'] ?? '' ) );
+			$sku_low   = function_exists( 'mb_strtolower' ) ? mb_strtolower( (string) ( $row['sku'] ?? '' ), 'UTF-8' ) : strtolower( (string) ( $row['sku'] ?? '' ) );
+			$tags_raw  = (string) ( $row['tags'] ?? '' ) . ' ' . (string) ( $row['tags_display'] ?? '' ) . ' ' . (string) ( $row['taxonomies_text'] ?? '' ) . ' ' . (string) ( $row['attributes'] ?? '' );
+			$tags_low  = function_exists( 'mb_strtolower' ) ? mb_strtolower( $tags_raw, 'UTF-8' ) : strtolower( $tags_raw );
+			$cats_low  = function_exists( 'mb_strtolower' ) ? mb_strtolower( (string) ( $row['categories'] ?? '' ), 'UTF-8' ) : strtolower( (string) ( $row['categories'] ?? '' ) );
+			$desc_low  = function_exists( 'mb_strtolower' ) ? mb_strtolower( (string) ( $row['short_desc'] ?? '' ), 'UTF-8' ) : strtolower( (string) ( $row['short_desc'] ?? '' ) );
+
+			$score = isset( $row['relevance'] ) ? (float) $row['relevance'] : 0.0;
+
+			if ( $w_title > 0 && '' !== $title_low ) {
+				if ( $title_low === $q_low ) {
+					$score += $w_title * 4.0;
+				} elseif ( 0 === strpos( $title_low, $q_low ) ) {
+					$score += $w_title * 2.5;
+				} elseif ( false !== strpos( $title_low, $q_low ) ) {
+					$score += $w_title * 1.6;
+				}
+				foreach ( $toks as $tk ) {
+					if ( false !== strpos( $title_low, $tk ) ) {
+						$score += $w_title;
+					}
+				}
+			}
+
+			if ( $w_sku > 0 && '' !== $sku_low ) {
+				if ( $sku_low === $q_low ) {
+					$score += $w_sku * 4.0;
+				} elseif ( 0 === strpos( $sku_low, $q_low ) ) {
+					$score += $w_sku * 2.5;
+				} elseif ( false !== strpos( $sku_low, $q_low ) ) {
+					$score += $w_sku * 1.5;
+				} else {
+					foreach ( $toks as $tk ) {
+						if ( false !== strpos( $sku_low, $tk ) ) {
+							$score += $w_sku;
+						}
+					}
+				}
+			}
+
+			if ( $w_tags > 0 && '' !== $tags_low ) {
+				if ( false !== strpos( $tags_low, $q_low ) ) {
+					$score += $w_tags * 1.5;
+				}
+				foreach ( $toks as $tk ) {
+					if ( false !== strpos( $tags_low, $tk ) ) {
+						$score += $w_tags;
+					}
+				}
+			}
+
+			if ( $w_categories > 0 && '' !== $cats_low ) {
+				if ( false !== strpos( $cats_low, $q_low ) ) {
+					$score += $w_categories * 1.5;
+				}
+				foreach ( $toks as $tk ) {
+					if ( false !== strpos( $cats_low, $tk ) ) {
+						$score += $w_categories;
+					}
+				}
+			}
+
+			if ( $w_short_desc > 0 && '' !== $desc_low ) {
+				foreach ( $toks as $tk ) {
+					if ( false !== strpos( $desc_low, $tk ) ) {
+						$score += $w_short_desc;
+					}
+				}
+			}
+
+			if ( $w_content > 0 && ! empty( $row['description'] ) ) {
+				$content_low = function_exists( 'mb_strtolower' ) ? mb_strtolower( (string) $row['description'], 'UTF-8' ) : strtolower( (string) $row['description'] );
+				if ( false !== strpos( $content_low, $q_low ) ) {
+					$score += $w_content * 1.2;
+				}
+				foreach ( $toks as $tk ) {
+					if ( false !== strpos( $content_low, $tk ) ) {
+						$score += $w_content;
+					}
+				}
+			}
+
+			if ( $w_meta > 0 ) {
+				$meta_raw = trim( (string) ( $row['attributes'] ?? '' ) . ' ' . (string) ( $row['custom_fields'] ?? '' ) . ' ' . (string) ( $row['meta_values'] ?? '' ) );
+				if ( '' !== $meta_raw ) {
+					$meta_low = function_exists( 'mb_strtolower' ) ? mb_strtolower( $meta_raw, 'UTF-8' ) : strtolower( $meta_raw );
+					if ( false !== strpos( $meta_low, $q_low ) ) {
+						$score += $w_meta * 1.5;
+					}
+					foreach ( $toks as $tk ) {
+						if ( false !== strpos( $meta_low, $tk ) ) {
+							$score += $w_meta;
+						}
+					}
+				}
+			}
+
+			$row['_filswc_wscore'] = $score;
+		}
+		unset( $row );
+
+		usort(
+			$rows,
+			static function ( $a, $b ) {
+				if ( $a['_filswc_wscore'] === $b['_filswc_wscore'] ) {
+					return strnatcasecmp( (string) ( $a['title'] ?? '' ), (string) ( $b['title'] ?? '' ) );
+				}
+				return ( $a['_filswc_wscore'] > $b['_filswc_wscore'] ) ? -1 : 1;
+			}
+		);
+
+		$rows = array_slice( $rows, 0, $max_results );
+		foreach ( $rows as &$item ) {
+			unset( $item['_filswc_wscore'], $item['description'], $item['custom_fields'] );
+		}
+		unset( $item );
+
+		return $rows;
+	}
+
+	/**
+	 * Lightweight separate WP_Query search for WordPress posts or pages (never touches wp_filswc_index).
+	 *
+	 * @param string $query         Search query.
+	 * @param string $post_type     'post' or 'page'.
+	 * @param int    $limit         Max items (3-5).
+	 * @param bool   $include_thumb Whether to resolve featured image URL.
+	 * @return array<int, array{id: int, post_type: string, title: string, permalink: string, thumb_url: string}>
+	 */
+	private static function search_wp_content( $query, $post_type, $limit = 4, $include_thumb = true ) {
+		$post_type = ( 'page' === $post_type ) ? 'page' : 'post';
+		$limit     = max( 1, min( 5, (int) $limit ) );
+
+		$wp_q = new WP_Query(
+			array(
+				'post_type'              => $post_type,
+				'post_status'            => 'publish',
+				's'                      => $query,
+				'posts_per_page'         => $limit,
+				'no_found_rows'          => true,
+				'ignore_sticky_posts'    => true,
+				'update_post_term_cache' => false,
+				'update_post_meta_cache' => false,
+			)
+		);
+
+		$items = array();
+		if ( ! empty( $wp_q->posts ) && is_array( $wp_q->posts ) ) {
+			foreach ( $wp_q->posts as $p ) {
+				$pid   = (int) $p->ID;
+				$thumb = '';
+				if ( $include_thumb ) {
+					$turl = get_the_post_thumbnail_url( $pid, 'thumbnail' );
+					if ( $turl ) {
+						$thumb = (string) $turl;
+					}
+				}
+				$items[] = array(
+					'id'        => $pid,
+					'post_type' => $post_type,
+					'title'     => wp_strip_all_tags( (string) get_the_title( $p ) ),
+					'permalink' => esc_url_raw( (string) get_permalink( $p ) ),
+					'thumb_url' => $thumb ? esc_url_raw( $thumb ) : '',
+				);
+			}
+		}
+
+		return $items;
 	}
 
 	/**
 	 * Executes typo-tolerant fuzzy search over up to 120 sargable index candidates
 	 * using InnoDB FULLTEXT prefix tokens + trailing-wildcard idx_title_prefix (no full-table scans on 100k+ rows).
 	 *
-	 * @param array<int, string> $tokens       Query tokens.
-	 * @param string             $stock_clause Stock filter SQL.
-	 * @param string             $fuzzy_mode   'moderate' or 'high'.
-	 * @param int                $max_results  Max results.
+	 * @param array<int, string>   $tokens       Query tokens.
+	 * @param string               $stock_clause Stock filter SQL.
+	 * @param string               $fuzzy_mode   'moderate' or 'high'.
+	 * @param int                  $max_results  Max results.
+	 * @param array<string, mixed> $settings     Plugin settings.
 	 * @return array<int, array<string, mixed>>
 	 */
-	private static function execute_fuzzy_fallback( $tokens, $stock_clause, $fuzzy_mode, $max_results ) {
+	private static function execute_fuzzy_fallback( $tokens, $stock_clause, $fuzzy_mode, $max_results, $settings = array() ) {
 		global $wpdb;
 
 		$table_name   = FILSWC_Schema::get_table_name();
@@ -651,9 +880,13 @@ class FILSWC_REST {
 
 		$boolean_prefix = implode( ' ', array_unique( $ft_queries ) );
 
+		$w_content_cfg = max( 0, min( 50, absint( isset( $settings['weight_content'] ) ? $settings['weight_content'] : 1 ) ) );
+		$w_meta_cfg    = max( 0, min( 50, absint( isset( $settings['weight_meta'] ) ? $settings['weight_meta'] : 2 ) ) );
+		$extra_select  = ( $w_content_cfg > 0 ? ', LEFT(description, 4000) AS description' : '' ) . ( $w_meta_cfg > 0 ? ', custom_fields' : '' );
+
 		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Uses indexed ft_filswc_all and idx_title_prefix (trailing wildcard only).
 		$sql = $wpdb->prepare(
-			"SELECT product_id, title, short_desc, sku, categories, tags_display, attributes, taxonomies_json, categories_json, tags_json, meta_values, price_html, thumb_url, permalink, add_to_cart_url
+			"SELECT product_id, title, short_desc, sku, categories, tags, tags_display, attributes, taxonomies_text, taxonomies_json, categories_json, tags_json, meta_values, price_html, thumb_url, permalink, add_to_cart_url{$extra_select}
 			FROM `{$table_name}`
 			WHERE (
 				MATCH(title, description, short_desc, sku, categories, tags, attributes, custom_fields, taxonomies_text, price_html) AGAINST(%s IN BOOLEAN MODE)
@@ -668,6 +901,10 @@ class FILSWC_REST {
 		if ( ! is_array( $candidates ) || empty( $candidates ) ) {
 			return array();
 		}
+
+		$w_title = max( 0, min( 50, absint( isset( $settings['weight_title'] ) ? $settings['weight_title'] : 10 ) ) );
+		$w_sku   = max( 0, min( 50, absint( isset( $settings['weight_sku'] ) ? $settings['weight_sku'] : 8 ) ) );
+		$w_tags  = max( 0, min( 50, absint( isset( $settings['weight_tags'] ) ? $settings['weight_tags'] : 5 ) ) );
 
 		$scored = array();
 		foreach ( $candidates as $row ) {
@@ -706,7 +943,29 @@ class FILSWC_REST {
 			}
 
 			if ( $matched ) {
+				$tie_bonus = 0;
+				$first_tok = strtolower( $tokens[0] );
+				$prefix3   = substr( $first_tok, 0, 3 );
+				if ( $w_title > 0 && false !== strpos( strtolower( (string) $row['title'] ), $prefix3 ) ) {
+					$tie_bonus += $w_title;
+				}
+				if ( $w_sku > 0 && false !== strpos( strtolower( (string) $row['sku'] ), $prefix3 ) ) {
+					$tie_bonus += $w_sku;
+				}
+				if ( $w_tags > 0 && false !== strpos( strtolower( (string) $row['tags_display'] ), $prefix3 ) ) {
+					$tie_bonus += $w_tags;
+				}
+				if ( $w_content_cfg > 0 && ! empty( $row['description'] ) && false !== strpos( strtolower( (string) $row['description'] ), $prefix3 ) ) {
+					$tie_bonus += $w_content_cfg;
+				}
+				if ( $w_meta_cfg > 0 ) {
+					$meta_hay = strtolower( (string) ( $row['attributes'] ?? '' ) . ' ' . (string) ( $row['custom_fields'] ?? '' ) . ' ' . (string) ( $row['meta_values'] ?? '' ) );
+					if ( '' !== trim( $meta_hay ) && false !== strpos( $meta_hay, $prefix3 ) ) {
+						$tie_bonus += $w_meta_cfg;
+					}
+				}
 				$row['_fuzzy_score'] = $total_dist;
+				$row['_fuzzy_tie']   = $tie_bonus;
 				$scored[]            = $row;
 			}
 		}
@@ -714,16 +973,19 @@ class FILSWC_REST {
 		usort(
 			$scored,
 			static function ( $a, $b ) {
-				if ( $a['_fuzzy_score'] === $b['_fuzzy_score'] ) {
-					return 0;
+				if ( $a['_fuzzy_score'] !== $b['_fuzzy_score'] ) {
+					return ( $a['_fuzzy_score'] < $b['_fuzzy_score'] ) ? -1 : 1;
 				}
-				return ( $a['_fuzzy_score'] < $b['_fuzzy_score'] ) ? -1 : 1;
+				if ( $a['_fuzzy_tie'] !== $b['_fuzzy_tie'] ) {
+					return ( $a['_fuzzy_tie'] > $b['_fuzzy_tie'] ) ? -1 : 1;
+				}
+				return 0;
 			}
 		);
 
 		$scored = array_slice( $scored, 0, $max_results );
 		foreach ( $scored as &$item ) {
-			unset( $item['_fuzzy_score'] );
+			unset( $item['_fuzzy_score'], $item['_fuzzy_tie'], $item['description'], $item['custom_fields'] );
 		}
 
 		return $scored;

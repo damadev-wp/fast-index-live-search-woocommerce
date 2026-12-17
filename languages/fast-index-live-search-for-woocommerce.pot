@@ -903,3 +903,144 @@ msgstr ""
 
 msgid "Cuffie Wireless Studio Pro"
 msgstr ""
+
+msgid "Tutte"
+msgstr ""
+
+msgid "Solo 0 risultati"
+msgstr ""
+
+msgid "Nessuna ricerca a 0 risultati in questa tabella."
+msgstr ""
+
+msgid "Pesi Rilevanza Campi (Ricerca pesata)"
+msgstr ""
+
+msgid "Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve)."
+msgstr ""
+
+msgid "Peso Titolo prodotto"
+msgstr ""
+
+msgid "Peso Codice SKU"
+msgstr ""
+
+msgid "Peso Tag e Tassonomie"
+msgstr ""
+
+msgid "Peso Categorie"
+msgstr ""
+
+msgid "Peso Descrizione breve"
+msgstr ""
+
+msgid "Contenuti WordPress aggiuntivi (opzionale)"
+msgstr ""
+
+msgid "Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti."
+msgstr ""
+
+msgid "Mostra Articoli del blog nei risultati"
+msgstr ""
+
+msgid "Mostra Pagine informative nei risultati"
+msgstr ""
+
+msgid "Tendina Principale (Lista Risultati)"
+msgstr ""
+
+msgid "Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra."
+msgstr ""
+
+msgid "Adattamento miniatura nella lista"
+msgstr ""
+
+msgid "Immagine intera senza tagli (contain)"
+msgstr ""
+
+msgid "Dimensione miniatura lista (px)"
+msgstr ""
+
+msgid "Predefinito: 48 px (intervallo 28–96 px)."
+msgstr ""
+
+msgid "Pannello Dettagli Laterale (Hover Desktop)"
+msgstr ""
+
+msgid "Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi \"contain\"."
+msgstr ""
+
+msgid "Elementi mostrati nel Pannello Dettagli"
+msgstr ""
+
+msgid "Immagine prodotto"
+msgstr ""
+
+msgid "Categorie"
+msgstr ""
+
+msgid "Tag"
+msgstr ""
+
+msgid "Adattamento immagine Pannello Dettagli"
+msgstr ""
+
+msgid "Con \"contain\" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori."
+msgstr ""
+
+msgid "Altezza massima immagine Pannello Dettagli (px)"
+msgstr ""
+
+msgid "Predefinito: 220 px (intervallo 100–400 px)."
+msgstr ""
+
+msgid "Ricerca vocale (microfono)"
+msgstr ""
+
+msgid "Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)"
+msgstr ""
+
+msgid "CSS Personalizzato"
+msgstr ""
+
+msgid "Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca."
+msgstr ""
+
+msgid "Ricerca vocale"
+msgstr ""
+
+msgid "Ricerche a 0 risultati"
+msgstr ""
+
+msgid "Aggiungi sinonimi (Scheda 1)"
+msgstr ""
+
+msgid "Filtra tabelle ricerche"
+msgstr ""
+
+msgid "Filtra tabelle:"
+msgstr ""
+
+msgid "0 risultati"
+msgstr ""
+
+msgid "ARTICOLI"
+msgstr ""
+
+msgid "PAGINE"
+msgstr ""
+
+msgid "In ascolto..."
+msgstr ""
+
+msgid "Elementi Pannello Dettagli"
+msgstr ""
+
+msgid "Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi."
+msgstr ""
+
+msgid "Peso Descrizione estesa"
+msgstr ""
+
+msgid "Peso Campi Meta / Attributi"
+msgstr ""

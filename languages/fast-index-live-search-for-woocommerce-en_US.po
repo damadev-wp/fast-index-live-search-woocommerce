@@ -899,3 +899,144 @@ msgstr "Audio · Studio"
 
 msgid "Cuffie Wireless Studio Pro"
 msgstr "Wireless Headphones Studio Pro"
+
+msgid "Tutte"
+msgstr "All"
+
+msgid "Solo 0 risultati"
+msgstr "Zero results only"
+
+msgid "Nessuna ricerca a 0 risultati in questa tabella."
+msgstr "No zero-result queries in this table."
+
+msgid "Pesi Rilevanza Campi (Ricerca pesata)"
+msgstr "Field Relevance Weights (Weighted Search)"
+
+msgid "Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve)."
+msgstr "Assign a weight from 0 to 50 to prioritize results matching the most important fields (e.g. Title or SKU before Short Description)."
+
+msgid "Peso Titolo prodotto"
+msgstr "Product Title Weight"
+
+msgid "Peso Codice SKU"
+msgstr "SKU Code Weight"
+
+msgid "Peso Tag e Tassonomie"
+msgstr "Tags & Taxonomies Weight"
+
+msgid "Peso Categorie"
+msgstr "Categories Weight"
+
+msgid "Peso Descrizione breve"
+msgstr "Short Description Weight"
+
+msgid "Contenuti WordPress aggiuntivi (opzionale)"
+msgstr "Additional WordPress Content (Optional)"
+
+msgid "Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti."
+msgstr "Display published posts and pages at the bottom of the dropdown via a separate lightweight query (max 4 per section), without bloating the product index table."
+
+msgid "Mostra Articoli del blog nei risultati"
+msgstr "Show Blog Posts in Results"
+
+msgid "Mostra Pagine informative nei risultati"
+msgstr "Show Pages in Results"
+
+msgid "Tendina Principale (Lista Risultati)"
+msgstr "Main Dropdown (Results List)"
+
+msgid "Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra."
+msgstr "Independently configure visible items, top sections, and thumbnail styling in the left results list."
+
+msgid "Adattamento miniatura nella lista"
+msgstr "List Thumbnail Image Fit"
+
+msgid "Immagine intera senza tagli (contain)"
+msgstr "Full uncropped image (contain)"
+
+msgid "Dimensione miniatura lista (px)"
+msgstr "List Thumbnail Size (px)"
+
+msgid "Predefinito: 48 px (intervallo 28–96 px)."
+msgstr "Default: 48 px (range 28–96 px)."
+
+msgid "Pannello Dettagli Laterale (Hover Desktop)"
+msgstr "Side Details Panel (Desktop Hover)"
+
+msgid "Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi \"contain\"."
+msgstr "The Details Panel is completely independent from the main dropdown: its height automatically fits its content and never crops vertical or horizontal images when using \"contain\"."
+
+msgid "Elementi mostrati nel Pannello Dettagli"
+msgstr "Elements Shown in Details Panel"
+
+msgid "Immagine prodotto"
+msgstr "Product Image"
+
+msgid "Categorie"
+msgstr "Categories"
+
+msgid "Tag"
+msgstr "Tags"
+
+msgid "Adattamento immagine Pannello Dettagli"
+msgstr "Details Panel Image Fit"
+
+msgid "Con \"contain\" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori."
+msgstr "With \"contain\", the image keeps its real aspect ratio with no top or side cropping."
+
+msgid "Altezza massima immagine Pannello Dettagli (px)"
+msgstr "Details Panel Max Image Height (px)"
+
+msgid "Predefinito: 220 px (intervallo 100–400 px)."
+msgstr "Default: 220 px (range 100–400 px)."
+
+msgid "Ricerca vocale (microfono)"
+msgstr "Voice Search (Microphone)"
+
+msgid "Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)"
+msgstr "Show microphone icon for voice input (automatically hidden if browser does not support Web Speech API)"
+
+msgid "CSS Personalizzato"
+msgstr "Custom CSS"
+
+msgid "Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca."
+msgstr "Enter custom CSS rules (e.g. .filswc-row { padding: 12px; }). Loaded only on pages displaying the search bar."
+
+msgid "Ricerca vocale"
+msgstr "Voice Search"
+
+msgid "Ricerche a 0 risultati"
+msgstr "Zero-Result Searches"
+
+msgid "Aggiungi sinonimi (Scheda 1)"
+msgstr "Add Synonyms (Tab 1)"
+
+msgid "Filtra tabelle ricerche"
+msgstr "Filter Search Tables"
+
+msgid "Filtra tabelle:"
+msgstr "Filter tables:"
+
+msgid "0 risultati"
+msgstr "0 results"
+
+msgid "ARTICOLI"
+msgstr "POSTS"
+
+msgid "PAGINE"
+msgstr "PAGES"
+
+msgid "In ascolto..."
+msgstr "Listening..."
+
+msgid "Elementi Pannello Dettagli"
+msgstr "Details Panel Elements"
+
+msgid "Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi."
+msgstr "Recommended: 120–150 ms (0 ms = instant search). Values below 100 ms increase server requests on large catalogs."
+
+msgid "Peso Descrizione estesa"
+msgstr "Full Description Weight"
+
+msgid "Peso Campi Meta / Attributi"
+msgstr "Meta Fields / Attributes Weight"

@@ -899,3 +899,144 @@ msgstr "Audio · Studio"
 
 msgid "Cuffie Wireless Studio Pro"
 msgstr "Słuchawki Bezprzewodowe Studio Pro"
+
+msgid "Tutte"
+msgstr "Wszystkie"
+
+msgid "Solo 0 risultati"
+msgstr "Tylko 0 wyników"
+
+msgid "Nessuna ricerca a 0 risultati in questa tabella."
+msgstr "Brak zapytań z 0 wynikami w tej tabeli."
+
+msgid "Pesi Rilevanza Campi (Ricerca pesata)"
+msgstr "Wagi trafności pól (Wyszukiwanie ważone)"
+
+msgid "Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve)."
+msgstr "Przypisz wagę od 0 do 50, aby priorytetowo traktować dopasowania w najważniejszych polach (np. Tytuł lub SKU przed Krótkim opisem)."
+
+msgid "Peso Titolo prodotto"
+msgstr "Waga Tytułu produktu"
+
+msgid "Peso Codice SKU"
+msgstr "Waga kodu SKU"
+
+msgid "Peso Tag e Tassonomie"
+msgstr "Waga Tagów i Taksonomii"
+
+msgid "Peso Categorie"
+msgstr "Waga Kategorii"
+
+msgid "Peso Descrizione breve"
+msgstr "Waga Krótkiego opisu"
+
+msgid "Contenuti WordPress aggiuntivi (opzionale)"
+msgstr "Dodatkowe treści WordPress (opcjonalnie)"
+
+msgid "Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti."
+msgstr "Wyświetla opublikowane wpisy i strony na dole listy rozwijanej przez lekkie oddzielne zapytanie (maks. 4 na sekcję), bez obciążania indeksu produktów."
+
+msgid "Mostra Articoli del blog nei risultati"
+msgstr "Pokaż wpisy blogowe w wynikach"
+
+msgid "Mostra Pagine informative nei risultati"
+msgstr "Pokaż strony w wynikach"
+
+msgid "Tendina Principale (Lista Risultati)"
+msgstr "Główna lista rozwijana (Wyniki)"
+
+msgid "Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra."
+msgstr "Niezależnie skonfiguruj widoczne elementy, górne sekcje i styl miniatur na lewej liście wyników."
+
+msgid "Adattamento miniatura nella lista"
+msgstr "Dopasowanie miniatury na liście"
+
+msgid "Immagine intera senza tagli (contain)"
+msgstr "Pełny obraz bez przycinania (contain)"
+
+msgid "Dimensione miniatura lista (px)"
+msgstr "Rozmiar miniatury na liście (px)"
+
+msgid "Predefinito: 48 px (intervallo 28–96 px)."
+msgstr "Domyślnie: 48 px (zakres 28–96 px)."
+
+msgid "Pannello Dettagli Laterale (Hover Desktop)"
+msgstr "Boczny panel szczegółów (Hover desktop)"
+
+msgid "Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi \"contain\"."
+msgstr "Panel szczegółów jest całkowicie niezależny od głównej listy: automatycznie dopasowuje wysokość do treści i nie przycina obrazów w trybie \"contain\"."
+
+msgid "Elementi mostrati nel Pannello Dettagli"
+msgstr "Elementy wyświetlane w Panelu Szczegółów"
+
+msgid "Immagine prodotto"
+msgstr "Obraz produktu"
+
+msgid "Categorie"
+msgstr "Kategorie"
+
+msgid "Tag"
+msgstr "Tagi"
+
+msgid "Adattamento immagine Pannello Dettagli"
+msgstr "Dopasowanie obrazu Panelu Szczegółów"
+
+msgid "Con \"contain\" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori."
+msgstr "W trybie \"contain\" obraz zachowuje oryginalne proporcje bez przycinania."
+
+msgid "Altezza massima immagine Pannello Dettagli (px)"
+msgstr "Maksymalna wysokość obrazu Panelu Szczegółów (px)"
+
+msgid "Predefinito: 220 px (intervallo 100–400 px)."
+msgstr "Domyślnie: 220 px (zakres 100–400 px)."
+
+msgid "Ricerca vocale (microfono)"
+msgstr "Wyszukiwanie głosowe (mikrofon)"
+
+msgid "Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)"
+msgstr "Pokaż ikonę mikrofonu do wyszukiwania głosowego (automatycznie ukrywana przy braku wsparcia przeglądarki)"
+
+msgid "CSS Personalizzato"
+msgstr "Własny CSS"
+
+msgid "Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca."
+msgstr "Wpisz własne reguły CSS (np. .filswc-row { padding: 12px; }). Ładowane tylko na stronach z paskiem wyszukiwania."
+
+msgid "Ricerca vocale"
+msgstr "Wyszukiwanie głosowe"
+
+msgid "Ricerche a 0 risultati"
+msgstr "Wyszukiwania z 0 wynikami"
+
+msgid "Aggiungi sinonimi (Scheda 1)"
+msgstr "Dodaj synonimy (Zakładka 1)"
+
+msgid "Filtra tabelle ricerche"
+msgstr "Filtruj tabele wyszukiwań"
+
+msgid "Filtra tabelle:"
+msgstr "Filtruj tabele:"
+
+msgid "0 risultati"
+msgstr "0 wyników"
+
+msgid "ARTICOLI"
+msgstr "WPISY"
+
+msgid "PAGINE"
+msgstr "STRONY"
+
+msgid "In ascolto..."
+msgstr "Słucham..."
+
+msgid "Elementi Pannello Dettagli"
+msgstr "Elementy Panelu Szczegółów"
+
+msgid "Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi."
+msgstr "Zalecane: 120–150 ms (0 ms = wyszukiwanie natychmiastowe). Wartości poniżej 100 ms zwiększają liczbę żądań do serwera w dużych katalogach."
+
+msgid "Peso Descrizione estesa"
+msgstr "Waga Pełnego opisu"
+
+msgid "Peso Campi Meta / Attributi"
+msgstr "Waga Pól Meta / Atrybutów"

@@ -22,6 +22,13 @@ class FILSWC_Shortcode {
 	private static $instance_counter = 0;
 
 	/**
+	 * Prevents outputting custom inline CSS multiple times when multiple bars render.
+	 *
+	 * @var bool
+	 */
+	private static $custom_css_enqueued = false;
+
+	/**
 	 * Registers shortcode and frontend assets.
 	 */
 	public static function init() {
@@ -76,7 +83,19 @@ class FILSWC_Shortcode {
 		wp_enqueue_style( 'filswc-live-search' );
 		wp_enqueue_script( 'filswc-live-search' );
 
-		$is_rtl = FILSWC_I18n::is_frontend_rtl();
+		if ( ! self::$custom_css_enqueued && ! empty( $settings['custom_css'] ) ) {
+			self::$custom_css_enqueued = true;
+			$safe_css = wp_strip_all_tags( (string) $settings['custom_css'] );
+			$safe_css = str_ireplace( array( '</style', '<script', '</script' ), '', $safe_css );
+			$safe_css = trim( $safe_css );
+			if ( '' !== $safe_css ) {
+				wp_add_inline_style( 'filswc-live-search', $safe_css );
+			}
+		}
+
+		$is_rtl       = FILSWC_I18n::is_frontend_rtl();
+		$front_locale = FILSWC_I18n::get_frontend_locale();
+		$voice_lang   = str_replace( '_', '-', $front_locale );
 
 		wp_localize_script(
 			'filswc-live-search',
@@ -96,18 +115,36 @@ class FILSWC_Shortcode {
 				'mobileBreakpoint'  => max( 360, min( 1280, (int) ( $settings['mobile_breakpoint'] ?? 768 ) ) ),
 				'darkenedBg'        => ! empty( $settings['darkened_background'] ),
 				'enableHistory'     => ! empty( $settings['enable_search_history'] ),
+				'enableVoiceSearch' => ! empty( $settings['enable_voice_search'] ),
+				'voiceLang'         => $voice_lang,
+				'showPosts'         => ! empty( $settings['show_posts'] ),
+				'showPages'         => ! empty( $settings['show_pages'] ),
 				'visibility'        => array(
-					'thumb'           => ! empty( $settings['show_thumb'] ),
-					'categories'      => ! empty( $settings['show_categories'] ),
-					'tags'            => ! empty( $settings['show_tags'] ),
-					'groupCategories' => ! empty( $settings['show_group_categories'] ),
-					'groupTags'       => ! empty( $settings['show_group_tags'] ),
-					'shortDesc'       => ! empty( $settings['show_short_desc'] ),
-					'price'           => ! empty( $settings['show_price'] ),
-					'sku'             => ! empty( $settings['show_sku'] ),
-					'actionBtn'       => ! empty( $settings['show_action_btn'] ),
-					'detailsPanel'    => ! empty( $settings['enable_details_panel'] ),
-					'detailsQty'      => ! empty( $settings['show_details_qty'] ),
+					'thumb'             => ! empty( $settings['list_show_image'] ),
+					'categories'        => ! empty( $settings['list_show_categories'] ),
+					'tags'              => ! empty( $settings['list_show_tags'] ),
+					'shortDesc'         => ! empty( $settings['list_show_short_desc'] ),
+					'price'             => ! empty( $settings['list_show_price'] ),
+					'sku'               => ! empty( $settings['list_show_sku'] ),
+					'actionBtn'         => ! empty( $settings['list_show_button'] ),
+					'listThumb'         => ! empty( $settings['list_show_image'] ),
+					'listCategories'    => ! empty( $settings['list_show_categories'] ),
+					'listTags'          => ! empty( $settings['list_show_tags'] ),
+					'listShortDesc'     => ! empty( $settings['list_show_short_desc'] ),
+					'listPrice'         => ! empty( $settings['list_show_price'] ),
+					'listSku'           => ! empty( $settings['list_show_sku'] ),
+					'listActionBtn'     => ! empty( $settings['list_show_button'] ),
+					'groupCategories'   => ! empty( $settings['show_group_categories'] ),
+					'groupTags'         => ! empty( $settings['show_group_tags'] ),
+					'detailsPanel'      => ! empty( $settings['enable_details_panel'] ),
+					'detailsImage'      => ! empty( $settings['details_show_image'] ),
+					'detailsShortDesc'  => ! empty( $settings['details_show_short_desc'] ),
+					'detailsTags'       => ! empty( $settings['details_show_tags'] ),
+					'detailsCategories' => ! empty( $settings['details_show_categories'] ),
+					'detailsPrice'      => ! empty( $settings['details_show_price'] ),
+					'detailsSku'        => ! empty( $settings['details_show_sku'] ),
+					'detailsActionBtn'  => ! empty( $settings['details_show_button'] ),
+					'detailsQty'        => ! empty( $settings['show_details_qty'] ),
 				),
 				'templates'         => array(
 					'titleHasPrice'    => false !== strpos( (string) ( $settings['template_row_title'] ?? '' ), '{price}' ),
@@ -133,18 +170,25 @@ class FILSWC_Shortcode {
 					'groupCats'       => __( 'CATEGORIE', 'fast-index-live-search-for-woocommerce' ),
 					'groupTags'       => __( 'TAG', 'fast-index-live-search-for-woocommerce' ),
 					'groupProducts'   => __( 'PRODOTTI', 'fast-index-live-search-for-woocommerce' ),
+					'groupPosts'      => __( 'ARTICOLI', 'fast-index-live-search-for-woocommerce' ),
+					'groupPages'      => __( 'PAGINE', 'fast-index-live-search-for-woocommerce' ),
 					'recentSearches'  => __( 'Ricerche recenti', 'fast-index-live-search-for-woocommerce' ),
 					'clearHistory'    => __( 'Cancella', 'fast-index-live-search-for-woocommerce' ),
 					'closeOverlay'    => __( 'Chiudi', 'fast-index-live-search-for-woocommerce' ),
+					'voiceStart'      => __( 'Ricerca vocale', 'fast-index-live-search-for-woocommerce' ),
+					'voiceListening'  => __( 'In ascolto...', 'fast-index-live-search-for-woocommerce' ),
 					'actionBtnLabel'  => FILSWC_I18n::get_default_texts_for_locale( $settings['frontend_language'] )['action_btn_text'],
 				),
 			)
 		);
 
-		$max_width           = absint( $settings['max_form_width'] ?? 0 );
-		$border_radius       = max( 0, min( 30, absint( $settings['border_radius'] ?? 10 ) ) );
-		$dropdown_max_height = max( 220, min( 900, absint( $settings['dropdown_max_height'] ?? 450 ) ) );
-		$image_fit_mode      = ( isset( $settings['image_fit_mode'] ) && 'contain' === $settings['image_fit_mode'] ) ? 'contain' : 'cover';
+		$max_width               = absint( $settings['max_form_width'] ?? 0 );
+		$border_radius           = max( 0, min( 30, absint( $settings['border_radius'] ?? 10 ) ) );
+		$dropdown_max_height     = max( 220, min( 900, absint( $settings['dropdown_max_height'] ?? 450 ) ) );
+		$list_image_fit          = ( isset( $settings['list_image_fit'] ) && 'contain' === $settings['list_image_fit'] ) ? 'contain' : 'cover';
+		$list_image_size         = max( 28, min( 96, absint( $settings['list_image_size'] ?? 48 ) ) );
+		$details_image_fit       = ( isset( $settings['details_image_fit'] ) && 'cover' === $settings['details_image_fit'] ) ? 'cover' : 'contain';
+		$details_img_max_height  = max( 100, min( 400, absint( $settings['details_image_max_height'] ?? 220 ) ) );
 
 		$css_vars = array(
 			'--filswc-bar-bg:' . $settings['color_bar_bg'],
@@ -165,7 +209,11 @@ class FILSWC_Shortcode {
 			'--filswc-radius:' . $border_radius . 'px',
 			'--filswc-max-width:' . ( $max_width > 0 ? $max_width . 'px' : '100%' ),
 			'--filswc-dropdown-max-height:' . $dropdown_max_height . 'px',
-			'--filswc-img-fit:' . $image_fit_mode,
+			'--filswc-img-fit:' . $list_image_fit,
+			'--filswc-list-img-fit:' . $list_image_fit,
+			'--filswc-list-img-size:' . $list_image_size . 'px',
+			'--filswc-details-img-fit:' . $details_image_fit,
+			'--filswc-details-img-max-height:' . $details_img_max_height . 'px',
 		);
 
 		$show_submit = ! empty( $settings['show_submit_btn'] );
@@ -192,6 +240,8 @@ class FILSWC_Shortcode {
 			style="<?php echo esc_attr( implode( ';', $css_vars ) . ';' ); ?>"
 			data-filswc-search
 			data-anim="<?php echo esc_attr( $anim_style ); ?>"
+			data-list-fit="<?php echo esc_attr( $list_image_fit ); ?>"
+			data-details-fit="<?php echo esc_attr( $details_image_fit ); ?>"
 		>
 			<div class="filswc-backdrop" hidden data-filswc-backdrop></div>
 			<form class="filswc-form" role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>">
@@ -221,6 +271,9 @@ class FILSWC_Shortcode {
 					<button type="button" class="filswc-clear-btn" aria-label="<?php esc_attr_e( 'Pulisci ricerca', 'fast-index-live-search-for-woocommerce' ); ?>" hidden data-filswc-clear>
 						&times;
 					</button>
+					<button type="button" class="filswc-voice-btn" aria-label="<?php esc_attr_e( 'Ricerca vocale', 'fast-index-live-search-for-woocommerce' ); ?>" hidden data-filswc-voice>
+						<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+					</button>
 					<?php if ( $show_submit ) : ?>
 						<button type="submit" class="filswc-submit-btn" aria-label="<?php echo esc_attr( $btn_text ); ?>">
 							<?php if ( 'custom_image' === $btn_mode && '' !== $custom_img ) : ?>
@@ -242,6 +295,8 @@ class FILSWC_Shortcode {
 				id="<?php echo esc_attr( $listbox_id ); ?>"
 				class="filswc-popover<?php echo $is_rtl ? ' filswc-rtl' : ''; ?>"
 				dir="<?php echo $is_rtl ? 'rtl' : 'ltr'; ?>"
+				data-list-fit="<?php echo esc_attr( $list_image_fit ); ?>"
+				data-details-fit="<?php echo esc_attr( $details_image_fit ); ?>"
 				hidden
 				data-filswc-popover
 			>

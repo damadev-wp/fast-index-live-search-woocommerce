@@ -165,6 +165,30 @@
 	cursor: pointer;
 }
 
+.filswc-color-control .filswc-hex-input {
+	width: 86px;
+	height: 30px;
+	min-height: 30px;
+	padding: 0 8px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	background: #ffffff;
+	color: #1d2327;
+	font-size: 12px;
+	line-height: 28px;
+}
+
+.filswc-color-control .filswc-hex-input:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	outline: none;
+}
+
+.filswc-color-control .filswc-hex-input.is-invalid {
+	border-color: #d63638;
+	box-shadow: 0 0 0 1px rgba(214, 54, 56, 0.2);
+}
+
 /* Anteprima Live CSS Variables */
 .filswc-preview-stage {
 	--color-bar-bg: #ffffff;
@@ -185,7 +209,10 @@
 	--filswc-pv-radius: 10px;
 	--filswc-pv-max-width: 100%;
 	--filswc-pv-max-height: 450px;
-	--filswc-pv-img-fit: cover;
+	--filswc-pv-list-fit: cover;
+	--filswc-pv-list-size: 38px;
+	--filswc-pv-details-fit: contain;
+	--filswc-pv-details-max-h: 140px;
 	margin-top: 14px;
 	padding: 14px;
 	border: 1px dashed #c3c4c7;
@@ -211,6 +238,7 @@
 .filswc-pv-bar {
 	display: flex;
 	align-items: center;
+	gap: 4px;
 	max-width: var(--filswc-pv-max-width);
 	background: var(--color-bar-bg);
 	border: 1px solid var(--color-border);
@@ -226,6 +254,20 @@
 	box-shadow: none !important;
 	color: var(--color-bar-text) !important;
 	font-size: 13px;
+}
+
+.filswc-pv-voice-btn {
+	background: transparent;
+	border: 0;
+	padding: 4px 6px;
+	font-size: 14px;
+	line-height: 1;
+	cursor: default;
+	opacity: 0.75;
+}
+
+.filswc-pv-voice-btn[hidden] {
+	display: none;
 }
 
 .filswc-pv-search-btn {
@@ -253,6 +295,7 @@
 	grid-template-columns: 1.2fr 1fr;
 	gap: 8px;
 	margin-top: 8px;
+	align-items: start;
 }
 
 .filswc-pv-dropdown {
@@ -290,10 +333,10 @@
 }
 
 .filswc-pv-thumb {
-	width: 34px;
-	height: 34px;
+	width: var(--filswc-pv-list-size, 38px);
+	height: var(--filswc-pv-list-size, 38px);
 	border-radius: 4px;
-	object-fit: var(--filswc-pv-img-fit, cover);
+	object-fit: var(--filswc-pv-list-fit, cover);
 	object-position: center;
 	background: rgba(148, 163, 184, 0.12);
 	flex-shrink: 0;
@@ -341,6 +384,9 @@
 .filswc-pv-details {
 	display: flex;
 	flex-direction: column;
+	align-self: flex-start;
+	height: auto;
+	min-height: 0;
 	gap: 6px;
 	padding: 10px;
 	background: var(--color-details-bg);
@@ -352,13 +398,48 @@
 	overflow-y: auto;
 }
 
+.filswc-pv-details-img-wrap {
+	width: 100%;
+	border-radius: 4px;
+	background: rgba(148, 163, 184, 0.12);
+}
+
 .filswc-pv-details-img {
 	width: 100%;
-	height: 68px;
-	object-fit: var(--filswc-pv-img-fit, cover);
+	height: auto;
+	max-height: var(--filswc-pv-details-max-h, 140px);
+	object-fit: contain;
 	object-position: center;
-	background: rgba(148, 163, 184, 0.12);
+	display: block;
 	border-radius: 4px;
+}
+
+.filswc-preview-stage[data-details-fit="cover"] .filswc-pv-details-img-wrap {
+	height: min(92px, var(--filswc-pv-details-max-h, 140px));
+	overflow: hidden;
+}
+
+.filswc-preview-stage[data-details-fit="cover"] .filswc-pv-details-img {
+	height: 100%;
+	max-height: none;
+	object-fit: cover;
+}
+
+.filswc-pv-details-meta-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px;
+	font-size: 11px;
+}
+
+.filswc-pv-details-price {
+	font-weight: 700;
+	color: var(--color-highlight-text);
+}
+
+.filswc-pv-details-sku {
+	opacity: 0.72;
 }
 
 .filswc-pv-details-desc {
@@ -425,6 +506,63 @@
 	font-size: 18px;
 	color: #1d2327;
 	font-variant-numeric: tabular-nums;
+}
+
+.filswc-stat-box--warn {
+	background: #fff1f2;
+	border-color: #fecdd3;
+}
+
+.filswc-stat-box--warn strong {
+	color: #be123c;
+}
+
+.filswc-weights-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+	gap: 12px;
+	margin-top: 12px;
+}
+
+.filswc-weight-box {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 10px 12px;
+	background: #f8fafc;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	font-size: 12px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.filswc-analytics-filter-bar {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-top: 14px;
+}
+
+.filswc-filter-label {
+	font-size: 12px;
+	font-weight: 600;
+	color: #50575e;
+}
+
+.filswc-zero-badge {
+	display: inline-block;
+	padding: 2px 7px;
+	border-radius: 999px;
+	background: #ffe4e6;
+	color: #be123c;
+	font-size: 11px;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.filswc-row-zero td {
+	background: rgba(255, 228, 230, 0.28);
 }
 
 .filswc-actions-row {

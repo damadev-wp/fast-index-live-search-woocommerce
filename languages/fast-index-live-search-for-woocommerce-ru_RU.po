@@ -900,3 +900,144 @@ msgstr "Аудио · Студия"
 
 msgid "Cuffie Wireless Studio Pro"
 msgstr "Беспроводные наушники Studio Pro"
+
+msgid "Tutte"
+msgstr "Все"
+
+msgid "Solo 0 risultati"
+msgstr "Только 0 результатов"
+
+msgid "Nessuna ricerca a 0 risultati in questa tabella."
+msgstr "В этой таблице нет запросов с 0 результатами."
+
+msgid "Pesi Rilevanza Campi (Ricerca pesata)"
+msgstr "Веса релевантности полей (Взвешенный поиск)"
+
+msgid "Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve)."
+msgstr "Назначьте вес от 0 до 50 для приоритета совпадений в ключевых полях (например, Заголовок или SKU выше краткого описания)."
+
+msgid "Peso Titolo prodotto"
+msgstr "Вес названия товара"
+
+msgid "Peso Codice SKU"
+msgstr "Вес кода SKU"
+
+msgid "Peso Tag e Tassonomie"
+msgstr "Вес меток и таксономий"
+
+msgid "Peso Categorie"
+msgstr "Вес категорий"
+
+msgid "Peso Descrizione breve"
+msgstr "Вес краткого описания"
+
+msgid "Contenuti WordPress aggiuntivi (opzionale)"
+msgstr "Дополнительный контент WordPress (необязательно)"
+
+msgid "Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti."
+msgstr "Отображает опубликованные записи и страницы внизу выпадающего списка через отдельный лёгкий запрос (макс. 4 на раздел) без нагрузки на индекс товаров."
+
+msgid "Mostra Articoli del blog nei risultati"
+msgstr "Показывать записи блога в результатах"
+
+msgid "Mostra Pagine informative nei risultati"
+msgstr "Показывать страницы в результатах"
+
+msgid "Tendina Principale (Lista Risultati)"
+msgstr "Основной выпадающий список (Результаты)"
+
+msgid "Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra."
+msgstr "Независимо настройте видимые элементы, верхние разделы и миниатюры в левом списке результатов."
+
+msgid "Adattamento miniatura nella lista"
+msgstr "Масштаб миниатюры в списке"
+
+msgid "Immagine intera senza tagli (contain)"
+msgstr "Полное изображение без обрезки (contain)"
+
+msgid "Dimensione miniatura lista (px)"
+msgstr "Размер миниатюры списка (px)"
+
+msgid "Predefinito: 48 px (intervallo 28–96 px)."
+msgstr "По умолчанию: 48 px (диапазон 28–96 px)."
+
+msgid "Pannello Dettagli Laterale (Hover Desktop)"
+msgstr "Боковая панель деталей (при наведении)"
+
+msgid "Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi \"contain\"."
+msgstr "Панель деталей полностью независима от основного списка: её высота автоматически подстраивается под содержимое, а изображения в режиме \"contain\" не обрезаются."
+
+msgid "Elementi mostrati nel Pannello Dettagli"
+msgstr "Элементы в панели деталей"
+
+msgid "Immagine prodotto"
+msgstr "Изображение товара"
+
+msgid "Categorie"
+msgstr "Категории"
+
+msgid "Tag"
+msgstr "Метки"
+
+msgid "Adattamento immagine Pannello Dettagli"
+msgstr "Масштаб изображения в панели деталей"
+
+msgid "Con \"contain\" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori."
+msgstr "В режиме \"contain\" изображение сохраняет реальные пропорции без обрезки."
+
+msgid "Altezza massima immagine Pannello Dettagli (px)"
+msgstr "Макс. высота изображения панели деталей (px)"
+
+msgid "Predefinito: 220 px (intervallo 100–400 px)."
+msgstr "По умолчанию: 220 px (диапазон 100–400 px)."
+
+msgid "Ricerca vocale (microfono)"
+msgstr "Голосовой поиск (микрофон)"
+
+msgid "Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)"
+msgstr "Показывать значок микрофона для голосового ввода (скрывается автоматически при отсутствии поддержки браузером)"
+
+msgid "CSS Personalizzato"
+msgstr "Пользовательский CSS"
+
+msgid "Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca."
+msgstr "Введите пользовательские правила CSS (например, .filswc-row { padding: 12px; }). Загружается только на страницах с строкой поиска."
+
+msgid "Ricerca vocale"
+msgstr "Голосовой поиск"
+
+msgid "Ricerche a 0 risultati"
+msgstr "Запросы с 0 результатами"
+
+msgid "Aggiungi sinonimi (Scheda 1)"
+msgstr "Добавить синонимы (Вкладка 1)"
+
+msgid "Filtra tabelle ricerche"
+msgstr "Фильтровать таблицы запросов"
+
+msgid "Filtra tabelle:"
+msgstr "Фильтр таблиц:"
+
+msgid "0 risultati"
+msgstr "0 результатов"
+
+msgid "ARTICOLI"
+msgstr "ЗАПИСИ"
+
+msgid "PAGINE"
+msgstr "СТРАНИЦЫ"
+
+msgid "In ascolto..."
+msgstr "Слушаю..."
+
+msgid "Elementi Pannello Dettagli"
+msgstr "Элементы панели деталей"
+
+msgid "Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi."
+msgstr "Рекомендуется: 120–150 мс (0 мс = мгновенный поиск). Значения ниже 100 мс увеличивают нагрузку на сервер в больших каталогах."
+
+msgid "Peso Descrizione estesa"
+msgstr "Вес Полного описания"
+
+msgid "Peso Campi Meta / Attributi"
+msgstr "Вес Мета-полей / Атрибутов"

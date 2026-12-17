@@ -899,3 +899,144 @@ msgstr "オーディオ · スタジオ"
 
 msgid "Cuffie Wireless Studio Pro"
 msgstr "ワイヤレスヘッドホン Studio Pro"
+
+msgid "Tutte"
+msgstr "すべて"
+
+msgid "Solo 0 risultati"
+msgstr "0件の結果のみ"
+
+msgid "Nessuna ricerca a 0 risultati in questa tabella."
+msgstr "この表に結果0件の検索はありません。"
+
+msgid "Pesi Rilevanza Campi (Ricerca pesata)"
+msgstr "フィールド関連度ウェイト（重み付け検索）"
+
+msgid "Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve)."
+msgstr "0〜50の重みを設定し、重要なフィールド（短い説明よりタイトルやSKUなど）の一致を優先します。"
+
+msgid "Peso Titolo prodotto"
+msgstr "商品タイトルの重み"
+
+msgid "Peso Codice SKU"
+msgstr "SKUコードの重み"
+
+msgid "Peso Tag e Tassonomie"
+msgstr "タグとタクソノミーの重み"
+
+msgid "Peso Categorie"
+msgstr "カテゴリーの重み"
+
+msgid "Peso Descrizione breve"
+msgstr "短い説明の重み"
+
+msgid "Contenuti WordPress aggiuntivi (opzionale)"
+msgstr "追加のWordPressコンテンツ（任意）"
+
+msgid "Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti."
+msgstr "独立した軽量クエリで公開済みの投稿と固定ページをドロップダウン下部に表示します（各セクション最大4件、商品インデックステーブルに影響しません）。"
+
+msgid "Mostra Articoli del blog nei risultati"
+msgstr "検索結果にブログ投稿を表示"
+
+msgid "Mostra Pagine informative nei risultati"
+msgstr "検索結果に固定ページを表示"
+
+msgid "Tendina Principale (Lista Risultati)"
+msgstr "メインドロップダウン（検索結果リスト）"
+
+msgid "Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra."
+msgstr "左側の結果リストの表示要素、上部セクション、サムネイル表示を独立して設定します。"
+
+msgid "Adattamento miniatura nella lista"
+msgstr "リストサムネイルのフィット方法"
+
+msgid "Immagine intera senza tagli (contain)"
+msgstr "切り抜きなしで全体表示（contain）"
+
+msgid "Dimensione miniatura lista (px)"
+msgstr "リストサムネイルサイズ（px）"
+
+msgid "Predefinito: 48 px (intervallo 28–96 px)."
+msgstr "初期値: 48 px（範囲 28–96 px）。"
+
+msgid "Pannello Dettagli Laterale (Hover Desktop)"
+msgstr "サイド詳細パネル（デスクトップホバー）"
+
+msgid "Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi \"contain\"."
+msgstr "詳細パネルはメインドロップダウンから完全に独立しており、内容に応じて高さが自動調整され、「contain」使用時に縦長・横長画像が切り抜かれません。"
+
+msgid "Elementi mostrati nel Pannello Dettagli"
+msgstr "詳細パネルに表示する要素"
+
+msgid "Immagine prodotto"
+msgstr "商品画像"
+
+msgid "Categorie"
+msgstr "カテゴリー"
+
+msgid "Tag"
+msgstr "タグ"
+
+msgid "Adattamento immagine Pannello Dettagli"
+msgstr "詳細パネル画像のフィット方法"
+
+msgid "Con \"contain\" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori."
+msgstr "「contain」では上下左右の切り抜きなしに元の比率を維持します。"
+
+msgid "Altezza massima immagine Pannello Dettagli (px)"
+msgstr "詳細パネル画像の最大高さ（px）"
+
+msgid "Predefinito: 220 px (intervallo 100–400 px)."
+msgstr "初期値: 220 px（範囲 100–400 px）。"
+
+msgid "Ricerca vocale (microfono)"
+msgstr "音声検索（マイク）"
+
+msgid "Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)"
+msgstr "音声入力用のマイクアイコンを表示（非対応ブラウザでは自動的に非表示）"
+
+msgid "CSS Personalizzato"
+msgstr "カスタムCSS"
+
+msgid "Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca."
+msgstr "カスタムCSSルールを入力します（例: .filswc-row { padding: 12px; }）。検索バーのあるページでのみ読み込まれます。"
+
+msgid "Ricerca vocale"
+msgstr "音声検索"
+
+msgid "Ricerche a 0 risultati"
+msgstr "0件の結果となった検索"
+
+msgid "Aggiungi sinonimi (Scheda 1)"
+msgstr "同義語を追加（タブ1）"
+
+msgid "Filtra tabelle ricerche"
+msgstr "検索テーブルを絞り込む"
+
+msgid "Filtra tabelle:"
+msgstr "テーブル絞込:"
+
+msgid "0 risultati"
+msgstr "0件"
+
+msgid "ARTICOLI"
+msgstr "投稿"
+
+msgid "PAGINE"
+msgstr "固定ページ"
+
+msgid "In ascolto..."
+msgstr "音声認識中..."
+
+msgid "Elementi Pannello Dettagli"
+msgstr "詳細パネルの要素"
+
+msgid "Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi."
+msgstr "推奨: 120–150 ms（0 ms = 即時検索）。100 ms 未満の値は、大規模カタログでサーバーへのリクエストが増加します。"
+
+msgid "Peso Descrizione estesa"
+msgstr "詳細説明の重み"
+
+msgid "Peso Campi Meta / Attributi"
+msgstr "メタフィールド / 属性の重み"

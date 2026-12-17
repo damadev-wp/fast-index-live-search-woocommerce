@@ -900,3 +900,144 @@ msgstr "صوتيات · استوديو"
 
 msgid "Cuffie Wireless Studio Pro"
 msgstr "سماعات لاسلكية Studio Pro"
+
+msgid "Tutte"
+msgstr "الكل"
+
+msgid "Solo 0 risultati"
+msgstr "0 نتائج فقط"
+
+msgid "Nessuna ricerca a 0 risultati in questa tabella."
+msgstr "لا توجد عمليات بحث بدون نتائج في هذا الجدول."
+
+msgid "Pesi Rilevanza Campi (Ricerca pesata)"
+msgstr "أوزان أهمية الحقول (البحث الموزون)"
+
+msgid "Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve)."
+msgstr "عيّن وزناً من 0 إلى 50 لمنح الأولوية للنتائج المطابقة في الحقول الأهم (مثل العنوان أو SKU قبل الوصف المختصر)."
+
+msgid "Peso Titolo prodotto"
+msgstr "وزن عنوان المنتج"
+
+msgid "Peso Codice SKU"
+msgstr "وزن رمز SKU"
+
+msgid "Peso Tag e Tassonomie"
+msgstr "وزن الوسوم والتصنيفات المخصصة"
+
+msgid "Peso Categorie"
+msgstr "وزن التصنيفات"
+
+msgid "Peso Descrizione breve"
+msgstr "وزن الوصف المختصر"
+
+msgid "Contenuti WordPress aggiuntivi (opzionale)"
+msgstr "محتوى ووردبريس إضافي (اختياري)"
+
+msgid "Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti."
+msgstr "عرض المقالات والصفحات المنشورة أسفل القائمة عبر استعلام خفيف منفصل (بحد أقصى 4 لكل قسم) دون إثقال جدول فهرس المنتجات."
+
+msgid "Mostra Articoli del blog nei risultati"
+msgstr "عرض مقالات المدونة في النتائج"
+
+msgid "Mostra Pagine informative nei risultati"
+msgstr "عرض الصفحات في النتائج"
+
+msgid "Tendina Principale (Lista Risultati)"
+msgstr "القائمة المنسدلة الرئيسية (قائمة النتائج)"
+
+msgid "Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra."
+msgstr "إعداد العناصر المرئية والأقسام العلوية وتنسيق الصورة المصغرة في قائمة النتائج اليسرى بشكل مستقل."
+
+msgid "Adattamento miniatura nella lista"
+msgstr "ملاءمة الصورة المصغرة في القائمة"
+
+msgid "Immagine intera senza tagli (contain)"
+msgstr "صورة كاملة بدون قص (contain)"
+
+msgid "Dimensione miniatura lista (px)"
+msgstr "حجم الصورة المصغرة في القائمة (px)"
+
+msgid "Predefinito: 48 px (intervallo 28–96 px)."
+msgstr "الافتراضي: 48 بكسل (النطاق 28–96 بكسل)."
+
+msgid "Pannello Dettagli Laterale (Hover Desktop)"
+msgstr "لوحة التفاصيل الجانبية (عند التمرير)"
+
+msgid "Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi \"contain\"."
+msgstr "لوحة التفاصيل مستقلة تماماً عن القائمة الرئيسية: يتكيف ارتفاعها تلقائياً مع المحتوى ولا تقص الصور العمودية أو الأفقية عند استخدام \"contain\"."
+
+msgid "Elementi mostrati nel Pannello Dettagli"
+msgstr "العناصر المعروضة في لوحة التفاصيل"
+
+msgid "Immagine prodotto"
+msgstr "صورة المنتج"
+
+msgid "Categorie"
+msgstr "التصنيفات"
+
+msgid "Tag"
+msgstr "الوسوم"
+
+msgid "Adattamento immagine Pannello Dettagli"
+msgstr "ملاءمة صورة لوحة التفاصيل"
+
+msgid "Con \"contain\" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori."
+msgstr "مع \"contain\" تحافظ الصورة على أبعادها الحقيقية دون أي قص."
+
+msgid "Altezza massima immagine Pannello Dettagli (px)"
+msgstr "الحد الأقصى لارتفاع صورة لوحة التفاصيل (px)"
+
+msgid "Predefinito: 220 px (intervallo 100–400 px)."
+msgstr "الافتراضي: 220 بكسل (النطاق 100–400 بكسل)."
+
+msgid "Ricerca vocale (microfono)"
+msgstr "البحث الصوتي (الميكروفون)"
+
+msgid "Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)"
+msgstr "إظهار أيقونة الميكروفون للإدخال الصوتي (تُخفى تلقائياً إذا لم يدعمها المتصفح)"
+
+msgid "CSS Personalizzato"
+msgstr "CSS مخصص"
+
+msgid "Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca."
+msgstr "أدخل قواعد CSS مخصصة (مثل .filswc-row { padding: 12px; }). يتم تحميلها فقط في الصفحات التي تعرض شريط البحث."
+
+msgid "Ricerca vocale"
+msgstr "بحث صوتي"
+
+msgid "Ricerche a 0 risultati"
+msgstr "عمليات البحث بدون نتائج"
+
+msgid "Aggiungi sinonimi (Scheda 1)"
+msgstr "إضافة مرادفات (التبويب 1)"
+
+msgid "Filtra tabelle ricerche"
+msgstr "تصفية جداول البحث"
+
+msgid "Filtra tabelle:"
+msgstr "تصفية الجداول:"
+
+msgid "0 risultati"
+msgstr "0 نتائج"
+
+msgid "ARTICOLI"
+msgstr "المقالات"
+
+msgid "PAGINE"
+msgstr "الصفحات"
+
+msgid "In ascolto..."
+msgstr "جارٍ الاستماع..."
+
+msgid "Elementi Pannello Dettagli"
+msgstr "عناصر لوحة التفاصيل"
+
+msgid "Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi."
+msgstr "الموصى به: 120–150 مللي ثانية (0 = بحث فوري). القيم الأقل من 100 مللي ثانية تزيد طلبات الخادم في الكتالوجات الكبيرة."
+
+msgid "Peso Descrizione estesa"
+msgstr "وزن الوصف الكامل"
+
+msgid "Peso Campi Meta / Attributi"
+msgstr "وزن الحقول المخصصة / السمات"

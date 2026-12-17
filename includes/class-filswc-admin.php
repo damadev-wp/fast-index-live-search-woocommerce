@@ -198,6 +198,9 @@ class FILSWC_Admin {
 					'defaultSearchBtnText' => $front_defaults['search_btn_text'],
 					'defaultActionBtnText' => $front_defaults['action_btn_text'],
 					'langDefaultsApplied'  => __( 'Testi predefiniti della lingua applicati ai campi.', 'fast-index-live-search-for-woocommerce' ),
+					'allQueries'           => __( 'Tutte', 'fast-index-live-search-for-woocommerce' ),
+					'zeroOnly'             => __( 'Solo 0 risultati', 'fast-index-live-search-for-woocommerce' ),
+					'noZeroRows'           => __( 'Nessuna ricerca a 0 risultati in questa tabella.', 'fast-index-live-search-for-woocommerce' ),
 				),
 			)
 		);
@@ -729,6 +732,26 @@ class FILSWC_Admin {
 			}
 		}
 
+		// Details Panel visible elements (Bulky chip selector in Tab 2, preserving details_show_* & show_details_qty).
+		$grp_dp          = __( 'Elementi Pannello Dettagli', 'fast-index-live-search-for-woocommerce' );
+		$details_options = array(
+			array( 'value' => 'details_show_image', 'label' => __( 'Immagine prodotto', 'fast-index-live-search-for-woocommerce' ), 'meta' => 'details_show_image', 'group' => $grp_dp ),
+			array( 'value' => 'details_show_price', 'label' => __( 'Prezzo', 'fast-index-live-search-for-woocommerce' ), 'meta' => 'details_show_price', 'group' => $grp_dp ),
+			array( 'value' => 'details_show_sku', 'label' => __( 'Codice SKU', 'fast-index-live-search-for-woocommerce' ), 'meta' => 'details_show_sku', 'group' => $grp_dp ),
+			array( 'value' => 'details_show_short_desc', 'label' => __( 'Descrizione breve', 'fast-index-live-search-for-woocommerce' ), 'meta' => 'details_show_short_desc', 'group' => $grp_dp ),
+			array( 'value' => 'details_show_categories', 'label' => __( 'Categorie', 'fast-index-live-search-for-woocommerce' ), 'meta' => 'details_show_categories', 'group' => $grp_dp ),
+			array( 'value' => 'details_show_tags', 'label' => __( 'Tag', 'fast-index-live-search-for-woocommerce' ), 'meta' => 'details_show_tags', 'group' => $grp_dp ),
+			array( 'value' => 'details_show_button', 'label' => __( 'Pulsante azione', 'fast-index-live-search-for-woocommerce' ), 'meta' => 'details_show_button', 'group' => $grp_dp ),
+			array( 'value' => 'details_show_qty', 'label' => __( 'Selettore quantità (- / +)', 'fast-index-live-search-for-woocommerce' ), 'meta' => 'details_show_qty', 'group' => $grp_dp ),
+		);
+		$details_selected = array();
+		foreach ( $details_options as $dopt ) {
+			$check_key = ( 'details_show_qty' === $dopt['value'] ) ? 'show_details_qty' : $dopt['value'];
+			if ( ! empty( $settings[ $check_key ] ) || ! empty( $settings[ $dopt['value'] ] ) ) {
+				$details_selected[] = $dopt;
+			}
+		}
+
 		// Token catalog for Tab 2 searchable token dropdown.
 		$token_catalog = array(
 			array( 'token' => '{title}', 'label' => __( 'Titolo prodotto', 'fast-index-live-search-for-woocommerce' ), 'group' => __( 'Campi Base', 'fast-index-live-search-for-woocommerce' ), 'sample' => '' ),
@@ -785,6 +808,8 @@ class FILSWC_Admin {
 			'hiddenDisplaySelected' => $hidden_display_selected,
 			'visibleOptions'        => $visible_options,
 			'visibleSelected'       => $visible_selected,
+			'detailsOptions'        => $details_options,
+			'detailsSelected'       => $details_selected,
 			'tokenCatalog'          => $token_catalog,
 		);
 	}
@@ -915,6 +940,60 @@ class FILSWC_Admin {
 					</div>
 
 					<div class="filswc-card">
+						<h2><?php esc_html_e( 'Pesi Rilevanza Campi (Ricerca pesata)', 'fast-index-live-search-for-woocommerce' ); ?></h2>
+						<p class="description">
+							<?php esc_html_e( 'Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve).', 'fast-index-live-search-for-woocommerce' ); ?>
+						</p>
+						<div class="filswc-weights-grid">
+							<label class="filswc-weight-box">
+								<span><?php esc_html_e( 'Peso Titolo prodotto', 'fast-index-live-search-for-woocommerce' ); ?></span>
+								<input type="number" name="filswc[weight_title]" min="0" max="50" value="<?php echo esc_attr( (string) ( $settings['weight_title'] ?? 10 ) ); ?>" class="small-text" />
+							</label>
+							<label class="filswc-weight-box">
+								<span><?php esc_html_e( 'Peso Codice SKU', 'fast-index-live-search-for-woocommerce' ); ?></span>
+								<input type="number" name="filswc[weight_sku]" min="0" max="50" value="<?php echo esc_attr( (string) ( $settings['weight_sku'] ?? 8 ) ); ?>" class="small-text" />
+							</label>
+							<label class="filswc-weight-box">
+								<span><?php esc_html_e( 'Peso Tag e Tassonomie', 'fast-index-live-search-for-woocommerce' ); ?></span>
+								<input type="number" name="filswc[weight_tags]" min="0" max="50" value="<?php echo esc_attr( (string) ( $settings['weight_tags'] ?? 5 ) ); ?>" class="small-text" />
+							</label>
+							<label class="filswc-weight-box">
+								<span><?php esc_html_e( 'Peso Categorie', 'fast-index-live-search-for-woocommerce' ); ?></span>
+								<input type="number" name="filswc[weight_categories]" min="0" max="50" value="<?php echo esc_attr( (string) ( $settings['weight_categories'] ?? 3 ) ); ?>" class="small-text" />
+							</label>
+							<label class="filswc-weight-box">
+								<span><?php esc_html_e( 'Peso Descrizione breve', 'fast-index-live-search-for-woocommerce' ); ?></span>
+								<input type="number" name="filswc[weight_short_desc]" min="0" max="50" value="<?php echo esc_attr( (string) ( $settings['weight_short_desc'] ?? 1 ) ); ?>" class="small-text" />
+							</label>
+							<label class="filswc-weight-box">
+								<span><?php esc_html_e( 'Peso Descrizione estesa', 'fast-index-live-search-for-woocommerce' ); ?></span>
+								<input type="number" name="filswc[weight_content]" min="0" max="50" value="<?php echo esc_attr( (string) ( $settings['weight_content'] ?? 1 ) ); ?>" class="small-text" />
+							</label>
+							<label class="filswc-weight-box">
+								<span><?php esc_html_e( 'Peso Campi Meta / Attributi', 'fast-index-live-search-for-woocommerce' ); ?></span>
+								<input type="number" name="filswc[weight_meta]" min="0" max="50" value="<?php echo esc_attr( (string) ( $settings['weight_meta'] ?? 2 ) ); ?>" class="small-text" />
+							</label>
+						</div>
+					</div>
+
+					<div class="filswc-card">
+						<h2><?php esc_html_e( 'Contenuti WordPress aggiuntivi (opzionale)', 'fast-index-live-search-for-woocommerce' ); ?></h2>
+						<p class="description">
+							<?php esc_html_e( 'Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti.', 'fast-index-live-search-for-woocommerce' ); ?>
+						</p>
+						<div class="filswc-checkbox-grid">
+							<label class="filswc-check-item">
+								<input type="checkbox" name="filswc[show_posts]" value="1" <?php checked( ! empty( $settings['show_posts'] ) ); ?> />
+								<span><?php esc_html_e( 'Mostra Articoli del blog nei risultati', 'fast-index-live-search-for-woocommerce' ); ?></span>
+							</label>
+							<label class="filswc-check-item">
+								<input type="checkbox" name="filswc[show_pages]" value="1" <?php checked( ! empty( $settings['show_pages'] ) ); ?> />
+								<span><?php esc_html_e( 'Mostra Pagine informative nei risultati', 'fast-index-live-search-for-woocommerce' ); ?></span>
+							</label>
+						</div>
+					</div>
+
+					<div class="filswc-card">
 						<div class="filswc-card-head-row">
 							<h2><?php esc_html_e( 'Campi personalizzati (ACF / meta) e Prefissi universali', 'fast-index-live-search-for-woocommerce' ); ?></h2>
 							<button type="button" class="button button-secondary" id="filswc-btn-discover-meta">
@@ -997,7 +1076,8 @@ class FILSWC_Admin {
 							<tr>
 								<th scope="row"><label for="filswc-debounce"><?php esc_html_e( 'Ritardo di digitazione in ms (attesa prima della ricerca)', 'fast-index-live-search-for-woocommerce' ); ?></label></th>
 								<td>
-									<input type="number" id="filswc-debounce" name="filswc[debounce_ms]" min="100" max="1500" step="50" value="<?php echo esc_attr( (string) $settings['debounce_ms'] ); ?>" class="small-text" />
+									<input type="number" id="filswc-debounce" name="filswc[debounce_ms]" min="0" max="1500" step="10" value="<?php echo esc_attr( (string) $settings['debounce_ms'] ); ?>" class="small-text" />
+									<p class="description"><?php esc_html_e( 'Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi.', 'fast-index-live-search-for-woocommerce' ); ?></p>
 								</td>
 							</tr>
 							<tr>
@@ -1082,25 +1162,31 @@ class FILSWC_Admin {
 					</div>
 
 					<div class="filswc-card">
-						<h2><?php esc_html_e( 'Elementi visibili e Gruppi nella lista risultati', 'fast-index-live-search-for-woocommerce' ); ?></h2>
+						<h2><?php esc_html_e( 'Tendina Principale (Lista Risultati)', 'fast-index-live-search-for-woocommerce' ); ?></h2>
 						<p class="description">
-							<?php esc_html_e( 'Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina.', 'fast-index-live-search-for-woocommerce' ); ?>
+							<?php esc_html_e( 'Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra.', 'fast-index-live-search-for-woocommerce' ); ?>
 						</p>
 						<input type="hidden" name="filswc[visible_elements_submitted]" value="1" />
 						<div class="filswc-bulky-mount" id="filswc-bulky-visible-elements" data-bulky-field="visible_elements"></div>
 						<table class="form-table">
 							<tr>
-								<th scope="row"><label for="filswc-image-fit"><?php esc_html_e( 'Adattamento immagini (miniatura e Pannello Dettagli)', 'fast-index-live-search-for-woocommerce' ); ?></label></th>
+								<th scope="row"><label for="filswc-list-image-fit"><?php esc_html_e( 'Adattamento miniatura nella lista', 'fast-index-live-search-for-woocommerce' ); ?></label></th>
 								<td>
-									<select id="filswc-image-fit" name="filswc[image_fit_mode]">
-										<option value="cover" <?php selected( (string) ( $settings['image_fit_mode'] ?? 'cover' ), 'cover' ); ?>>
+									<select id="filswc-list-image-fit" name="filswc[list_image_fit]">
+										<option value="cover" <?php selected( (string) ( $settings['list_image_fit'] ?? 'cover' ), 'cover' ); ?>>
 											<?php esc_html_e( 'Ritaglia e riempi il riquadro (cover)', 'fast-index-live-search-for-woocommerce' ); ?>
 										</option>
-										<option value="contain" <?php selected( (string) ( $settings['image_fit_mode'] ?? 'cover' ), 'contain' ); ?>>
-											<?php esc_html_e( 'Immagine intera senza tagli per formati rettangolari (contain)', 'fast-index-live-search-for-woocommerce' ); ?>
+										<option value="contain" <?php selected( (string) ( $settings['list_image_fit'] ?? 'cover' ), 'contain' ); ?>>
+											<?php esc_html_e( 'Immagine intera senza tagli (contain)', 'fast-index-live-search-for-woocommerce' ); ?>
 										</option>
 									</select>
-									<p class="description"><?php esc_html_e( 'Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate.', 'fast-index-live-search-for-woocommerce' ); ?></p>
+								</td>
+							</tr>
+							<tr>
+								<th scope="row"><label for="filswc-list-image-size"><?php esc_html_e( 'Dimensione miniatura lista (px)', 'fast-index-live-search-for-woocommerce' ); ?></label></th>
+								<td>
+									<input type="number" id="filswc-list-image-size" name="filswc[list_image_size]" min="28" max="96" step="2" value="<?php echo esc_attr( (string) ( $settings['list_image_size'] ?? 48 ) ); ?>" class="small-text" />
+									<p class="description"><?php esc_html_e( 'Predefinito: 48 px (intervallo 28–96 px).', 'fast-index-live-search-for-woocommerce' ); ?></p>
 								</td>
 							</tr>
 							<tr>
@@ -1113,7 +1199,10 @@ class FILSWC_Admin {
 					</div>
 
 					<div class="filswc-card">
-						<h2><?php esc_html_e( 'Pannello Dettagli laterale e Pulsante Azione', 'fast-index-live-search-for-woocommerce' ); ?></h2>
+						<h2><?php esc_html_e( 'Pannello Dettagli Laterale (Hover Desktop)', 'fast-index-live-search-for-woocommerce' ); ?></h2>
+						<p class="description">
+							<?php esc_html_e( 'Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi "contain".', 'fast-index-live-search-for-woocommerce' ); ?>
+						</p>
 						<table class="form-table">
 							<tr>
 								<th scope="row"><?php esc_html_e( 'Pannello Dettagli al passaggio del mouse', 'fast-index-live-search-for-woocommerce' ); ?></th>
@@ -1125,12 +1214,31 @@ class FILSWC_Admin {
 								</td>
 							</tr>
 							<tr>
-								<th scope="row"><?php esc_html_e( 'Selettore quantità (- / +)', 'fast-index-live-search-for-woocommerce' ); ?></th>
+								<th scope="row"><?php esc_html_e( 'Elementi mostrati nel Pannello Dettagli', 'fast-index-live-search-for-woocommerce' ); ?></th>
 								<td>
-									<label class="filswc-check-item">
-										<input type="checkbox" name="filswc[show_details_qty]" value="1" <?php checked( ! empty( $settings['show_details_qty'] ) ); ?> data-filswc-preview-toggle="show_details_qty" />
-										<span><?php esc_html_e( 'Mostra selettore quantità accanto al pulsante nel Pannello Dettagli', 'fast-index-live-search-for-woocommerce' ); ?></span>
-									</label>
+									<input type="hidden" name="filswc[details_elements_submitted]" value="1" />
+									<div class="filswc-bulky-mount" id="filswc-bulky-details-elements" data-bulky-field="details_elements"></div>
+								</td>
+							</tr>
+							<tr>
+								<th scope="row"><label for="filswc-details-image-fit"><?php esc_html_e( 'Adattamento immagine Pannello Dettagli', 'fast-index-live-search-for-woocommerce' ); ?></label></th>
+								<td>
+									<select id="filswc-details-image-fit" name="filswc[details_image_fit]">
+										<option value="contain" <?php selected( (string) ( $settings['details_image_fit'] ?? 'contain' ), 'contain' ); ?>>
+											<?php esc_html_e( 'Immagine intera senza tagli (contain)', 'fast-index-live-search-for-woocommerce' ); ?>
+										</option>
+										<option value="cover" <?php selected( (string) ( $settings['details_image_fit'] ?? 'contain' ), 'cover' ); ?>>
+											<?php esc_html_e( 'Ritaglia e riempi il riquadro (cover)', 'fast-index-live-search-for-woocommerce' ); ?>
+										</option>
+									</select>
+									<p class="description"><?php esc_html_e( 'Con "contain" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori.', 'fast-index-live-search-for-woocommerce' ); ?></p>
+								</td>
+							</tr>
+							<tr>
+								<th scope="row"><label for="filswc-details-img-max-height"><?php esc_html_e( 'Altezza massima immagine Pannello Dettagli (px)', 'fast-index-live-search-for-woocommerce' ); ?></label></th>
+								<td>
+									<input type="number" id="filswc-details-img-max-height" name="filswc[details_image_max_height]" min="100" max="400" step="10" value="<?php echo esc_attr( (string) ( $settings['details_image_max_height'] ?? 220 ) ); ?>" class="small-text" />
+									<p class="description"><?php esc_html_e( 'Predefinito: 220 px (intervallo 100–400 px).', 'fast-index-live-search-for-woocommerce' ); ?></p>
 								</td>
 							</tr>
 							<tr>
@@ -1206,6 +1314,15 @@ class FILSWC_Admin {
 											<label class="filswc-check-item">
 												<input type="checkbox" id="filswc-show-submit" name="filswc[show_submit_btn]" value="1" <?php checked( ! empty( $settings['show_submit_btn'] ) ); ?> />
 												<span><?php esc_html_e( 'Visualizza il pulsante di invio all’interno della barra', 'fast-index-live-search-for-woocommerce' ); ?></span>
+											</label>
+										</td>
+									</tr>
+									<tr>
+										<th scope="row"><?php esc_html_e( 'Ricerca vocale (microfono)', 'fast-index-live-search-for-woocommerce' ); ?></th>
+										<td>
+											<label class="filswc-check-item">
+												<input type="checkbox" id="filswc-enable-voice" name="filswc[enable_voice_search]" value="1" <?php checked( ! empty( $settings['enable_voice_search'] ) ); ?> />
+												<span><?php esc_html_e( 'Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)', 'fast-index-live-search-for-woocommerce' ); ?></span>
 											</label>
 										</td>
 									</tr>
@@ -1320,16 +1437,25 @@ class FILSWC_Admin {
 										'color_action_hover'     => __( 'Sfondo pulsante azione al passaggio', 'fast-index-live-search-for-woocommerce' ),
 									);
 									foreach ( $color_controls as $c_key => $c_label ) :
+										$c_input_id = 'filswc-color-' . str_replace( '_', '-', $c_key );
 										?>
-										<label class="filswc-color-field">
-											<span><?php echo esc_html( $c_label ); ?></span>
+										<div class="filswc-color-field">
+											<label for="<?php echo esc_attr( $c_input_id ); ?>"><?php echo esc_html( $c_label ); ?></label>
 											<span class="filswc-color-control">
-												<input type="color" name="filswc[<?php echo esc_attr( $c_key ); ?>]" value="<?php echo esc_attr( $settings[ $c_key ] ); ?>" data-filswc-color="<?php echo esc_attr( $c_key ); ?>" />
-												<code><?php echo esc_html( $settings[ $c_key ] ); ?></code>
+												<input type="color" id="<?php echo esc_attr( $c_input_id ); ?>" name="filswc[<?php echo esc_attr( $c_key ); ?>]" value="<?php echo esc_attr( $settings[ $c_key ] ); ?>" data-filswc-color="<?php echo esc_attr( $c_key ); ?>" />
+												<input type="text" value="<?php echo esc_attr( $settings[ $c_key ] ); ?>" data-filswc-hex="<?php echo esc_attr( $c_key ); ?>" maxlength="7" spellcheck="false" autocomplete="off" placeholder="#rrggbb" aria-label="<?php echo esc_attr( $c_label . ' HEX' ); ?>" class="filswc-hex-input code" />
 											</span>
-										</label>
+										</div>
 									<?php endforeach; ?>
 								</div>
+							</div>
+
+							<div class="filswc-card">
+								<h2><?php esc_html_e( 'CSS Personalizzato', 'fast-index-live-search-for-woocommerce' ); ?></h2>
+								<p class="description">
+									<?php esc_html_e( 'Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca.', 'fast-index-live-search-for-woocommerce' ); ?>
+								</p>
+								<textarea id="filswc-custom-css" name="filswc[custom_css]" rows="5" class="large-text code" placeholder=".filswc-input-group { box-shadow: 0 2px 10px rgba(0,0,0,0.06); }"><?php echo esc_textarea( (string) ( $settings['custom_css'] ?? '' ) ); ?></textarea>
 							</div>
 						</div>
 
@@ -1352,6 +1478,7 @@ class FILSWC_Admin {
 								<div id="filswc-live-preview-root" class="filswc-preview-stage<?php echo $is_front_rtl ? ' filswc-pv-rtl' : ''; ?>" dir="<?php echo $is_front_rtl ? 'rtl' : 'ltr'; ?>">
 									<div class="filswc-pv-bar" id="filswc-pv-bar">
 										<input type="text" readonly value="<?php esc_attr_e( 'Studio Pro', 'fast-index-live-search-for-woocommerce' ); ?>" placeholder="<?php echo esc_attr( (string) $settings['search_placeholder'] ); ?>" class="filswc-pv-input" id="filswc-pv-input" />
+										<button type="button" class="filswc-pv-voice-btn" id="filswc-pv-voice-btn" <?php echo empty( $settings['enable_voice_search'] ) ? 'hidden' : ''; ?> aria-label="<?php esc_attr_e( 'Ricerca vocale', 'fast-index-live-search-for-woocommerce' ); ?>">🎤</button>
 										<button type="button" class="filswc-pv-search-btn" id="filswc-pv-search-btn">
 											<span id="filswc-pv-btn-content">🔍</span>
 										</button>
@@ -1389,13 +1516,19 @@ class FILSWC_Admin {
 										</div>
 
 										<div class="filswc-pv-details" id="filswc-pv-details">
-											<img src="<?php echo esc_url( FILSWC_URL . 'assets/img/placeholder.svg' ); ?>" alt="" class="filswc-pv-details-img" />
+											<div class="filswc-pv-details-img-wrap" id="filswc-pv-details-img-wrap">
+												<img src="<?php echo esc_url( FILSWC_URL . 'assets/img/placeholder.svg' ); ?>" alt="" class="filswc-pv-details-img" />
+											</div>
 											<strong class="filswc-pv-details-title"><?php esc_html_e( 'Cuffie Wireless Studio Pro', 'fast-index-live-search-for-woocommerce' ); ?></strong>
-											<p class="filswc-pv-details-desc"><?php esc_html_e( 'Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio.', 'fast-index-live-search-for-woocommerce' ); ?></p>
-											<div class="filswc-pv-details-tags"><?php esc_html_e( 'Audio · Bluetooth, Hi-Fi', 'fast-index-live-search-for-woocommerce' ); ?></div>
-											<div class="filswc-pv-dp-actions">
+											<div class="filswc-pv-details-meta-top" id="filswc-pv-details-meta-top">
+												<span class="filswc-pv-details-price" id="filswc-pv-details-price">€ 129,00</span>
+												<span class="filswc-pv-details-sku" id="filswc-pv-details-sku">SKU: SP-100</span>
+											</div>
+											<p class="filswc-pv-details-desc" id="filswc-pv-details-desc"><?php esc_html_e( 'Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio.', 'fast-index-live-search-for-woocommerce' ); ?></p>
+											<div class="filswc-pv-details-tags" id="filswc-pv-details-tags"><?php esc_html_e( 'Audio · Bluetooth, Hi-Fi', 'fast-index-live-search-for-woocommerce' ); ?></div>
+											<div class="filswc-pv-dp-actions" id="filswc-pv-dp-actions">
 												<span class="filswc-pv-qty-badge" id="filswc-pv-qty">- 1 +</span>
-												<span class="filswc-pv-action-btn filswc-pv-action-lg"><?php echo esc_html( $settings['action_btn_text'] ); ?></span>
+												<span class="filswc-pv-action-btn filswc-pv-action-lg" id="filswc-pv-details-btn"><?php echo esc_html( $settings['action_btn_text'] ); ?></span>
 											</div>
 										</div>
 									</div>
@@ -1606,11 +1739,20 @@ class FILSWC_Admin {
 								<span><?php esc_html_e( '% Ricerche con risultati', 'fast-index-live-search-for-woocommerce' ); ?></span>
 								<strong><?php echo esc_html( (int) $report['success_rate'] . '%' ); ?></strong>
 							</div>
+							<div class="filswc-stat-box <?php echo ! empty( $report['total_zero'] ) ? 'filswc-stat-box--warn' : ''; ?>">
+								<span><?php esc_html_e( 'Ricerche a 0 risultati', 'fast-index-live-search-for-woocommerce' ); ?></span>
+								<strong><?php echo esc_html( number_format_i18n( (int) ( $report['total_zero'] ?? 0 ) ) ); ?></strong>
+							</div>
 						</div>
 					</div>
 
 					<div class="filswc-card">
-						<h2><?php esc_html_e( 'Ricerche critiche senza risultati', 'fast-index-live-search-for-woocommerce' ); ?></h2>
+						<div class="filswc-card-head-row">
+							<h2><?php esc_html_e( 'Ricerche critiche senza risultati', 'fast-index-live-search-for-woocommerce' ); ?></h2>
+							<button type="button" class="button button-secondary" id="filswc-jump-synonyms">
+								<?php esc_html_e( 'Aggiungi sinonimi (Scheda 1)', 'fast-index-live-search-for-woocommerce' ); ?>
+							</button>
+						</div>
 						<p class="description"><?php esc_html_e( 'Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1.', 'fast-index-live-search-for-woocommerce' ); ?></p>
 						<?php if ( empty( $report['critical_queries'] ) ) : ?>
 							<p class="filswc-muted"><?php esc_html_e( 'Nessuna ricerca critica registrata finora.', 'fast-index-live-search-for-woocommerce' ); ?></p>
@@ -1625,9 +1767,9 @@ class FILSWC_Admin {
 								</thead>
 								<tbody>
 									<?php foreach ( $report['critical_queries'] as $c_row ) : ?>
-										<tr>
+										<tr class="filswc-row-zero">
 											<td><code><?php echo esc_html( (string) $c_row['query_text'] ); ?></code></td>
-											<td><strong><?php echo esc_html( number_format_i18n( (int) $c_row['repetitions'] ) ); ?></strong></td>
+											<td><span class="filswc-zero-badge"><?php echo esc_html( number_format_i18n( (int) $c_row['repetitions'] ) ); ?></span></td>
 											<td><?php echo esc_html( (string) $c_row['last_seen'] ); ?></td>
 										</tr>
 									<?php endforeach; ?>
@@ -1636,13 +1778,23 @@ class FILSWC_Admin {
 						<?php endif; ?>
 					</div>
 
+					<div class="filswc-analytics-filter-bar" role="group" aria-label="<?php esc_attr_e( 'Filtra tabelle ricerche', 'fast-index-live-search-for-woocommerce' ); ?>">
+						<span class="filswc-filter-label"><?php esc_html_e( 'Filtra tabelle:', 'fast-index-live-search-for-woocommerce' ); ?></span>
+						<button type="button" class="button button-primary button-small" data-filswc-analytics-filter="all">
+							<?php esc_html_e( 'Tutte', 'fast-index-live-search-for-woocommerce' ); ?>
+						</button>
+						<button type="button" class="button button-secondary button-small" data-filswc-analytics-filter="zero">
+							<?php esc_html_e( 'Solo 0 risultati', 'fast-index-live-search-for-woocommerce' ); ?>
+						</button>
+					</div>
+
 					<div class="filswc-two-col">
 						<div class="filswc-card">
 							<h2><?php esc_html_e( 'Ricerche più frequenti (Tendina)', 'fast-index-live-search-for-woocommerce' ); ?></h2>
 							<?php if ( empty( $report['top_autocomplete'] ) ) : ?>
 								<p class="filswc-muted"><?php esc_html_e( 'Nessun dato disponibile.', 'fast-index-live-search-for-woocommerce' ); ?></p>
 							<?php else : ?>
-								<table class="widefat striped">
+								<table class="widefat striped filswc-analytics-table">
 									<thead>
 										<tr>
 											<th><?php esc_html_e( 'Parola cercata', 'fast-index-live-search-for-woocommerce' ); ?></th>
@@ -1652,14 +1804,22 @@ class FILSWC_Admin {
 									</thead>
 									<tbody>
 										<?php foreach ( $report['top_autocomplete'] as $t_row ) : ?>
-											<tr>
+											<?php $t_res = (int) $t_row['results_count']; ?>
+											<tr data-results-count="<?php echo esc_attr( (string) $t_res ); ?>" class="<?php echo 0 === $t_res ? 'filswc-row-zero' : ''; ?>">
 												<td><?php echo esc_html( (string) $t_row['query_text'] ); ?></td>
 												<td><strong><?php echo esc_html( number_format_i18n( (int) $t_row['hits'] ) ); ?></strong></td>
-												<td><?php echo esc_html( (string) (int) $t_row['results_count'] ); ?></td>
+												<td>
+													<?php if ( 0 === $t_res ) : ?>
+														<span class="filswc-zero-badge"><?php esc_html_e( '0 risultati', 'fast-index-live-search-for-woocommerce' ); ?></span>
+													<?php else : ?>
+														<?php echo esc_html( (string) $t_res ); ?>
+													<?php endif; ?>
+												</td>
 											</tr>
 										<?php endforeach; ?>
 									</tbody>
 								</table>
+								<p class="filswc-muted filswc-analytics-empty-msg" hidden><?php esc_html_e( 'Nessuna ricerca a 0 risultati in questa tabella.', 'fast-index-live-search-for-woocommerce' ); ?></p>
 							<?php endif; ?>
 						</div>
 
@@ -1668,7 +1828,7 @@ class FILSWC_Admin {
 							<?php if ( empty( $report['top_submit'] ) ) : ?>
 								<p class="filswc-muted"><?php esc_html_e( 'Nessun dato disponibile.', 'fast-index-live-search-for-woocommerce' ); ?></p>
 							<?php else : ?>
-								<table class="widefat striped">
+								<table class="widefat striped filswc-analytics-table">
 									<thead>
 										<tr>
 											<th><?php esc_html_e( 'Parola cercata', 'fast-index-live-search-for-woocommerce' ); ?></th>
@@ -1678,14 +1838,22 @@ class FILSWC_Admin {
 									</thead>
 									<tbody>
 										<?php foreach ( $report['top_submit'] as $s_row ) : ?>
-											<tr>
+											<?php $s_res = (int) $s_row['results_count']; ?>
+											<tr data-results-count="<?php echo esc_attr( (string) $s_res ); ?>" class="<?php echo 0 === $s_res ? 'filswc-row-zero' : ''; ?>">
 												<td><?php echo esc_html( (string) $s_row['query_text'] ); ?></td>
 												<td><strong><?php echo esc_html( number_format_i18n( (int) $s_row['hits'] ) ); ?></strong></td>
-												<td><?php echo esc_html( (string) (int) $s_row['results_count'] ); ?></td>
+												<td>
+													<?php if ( 0 === $s_res ) : ?>
+														<span class="filswc-zero-badge"><?php esc_html_e( '0 risultati', 'fast-index-live-search-for-woocommerce' ); ?></span>
+													<?php else : ?>
+														<?php echo esc_html( (string) $s_res ); ?>
+													<?php endif; ?>
+												</td>
 											</tr>
 										<?php endforeach; ?>
 									</tbody>
 								</table>
+								<p class="filswc-muted filswc-analytics-empty-msg" hidden><?php esc_html_e( 'Nessuna ricerca a 0 risultati in questa tabella.', 'fast-index-live-search-for-woocommerce' ); ?></p>
 							<?php endif; ?>
 						</div>
 					</div>
