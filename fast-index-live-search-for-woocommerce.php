@@ -1017,3 +1017,16 @@ function filswc_deactivate_plugin() {
 register_deactivation_hook( __FILE__, 'filswc_deactivate_plugin' );
 
 FILSWC_Plugin::instance();
+
+
+add_filter( 'plugin_row_meta', function ( $links, $file ) {
+	if ( plugin_basename( __FILE__ ) !== $file ) {
+		return $links;
+	}
+
+	$links[] = '<a href="https://ko-fi.com/damadev" target="_blank" rel="noopener noreferrer">'
+		. esc_html__( 'Support on Ko-fi', 'fast-index-live-search-for-woocommerce' )
+		. '</a>';
+
+	return $links;
+}, 10, 2 );
