@@ -1,5 +1,5 @@
 === Fast Index Live Search for WooCommerce ===
-Contributors: l4mdev
+Contributors: Damadev.wp
 Tags: woocommerce, live search, ajax search, fulltext, mysql8, analytics
 Donate link: https://ko-fi.com/damadev
 Requires at least: 6.2
