@@ -1,6 +1,7 @@
 === Fast Index Live Search for WooCommerce ===
 Contributors: l4mdev
 Tags: woocommerce, live search, ajax search, fulltext, mysql8, analytics
+Donate link: https://ko-fi.com/damadev
 Requires at least: 6.2
 Tested up to: 7.0
 Requires PHP: 7.4
@@ -42,6 +43,10 @@ No. All JavaScript, CSS, SVG placeholders, and translation files are bundled loc
 
 = Does live search instantiate WC_Product objects? =
 No. All display fields (title, thumbnail URL, price text, short description, categories, tags, permalink, add-to-cart URL) are pre-indexed in `wp_filswc_index`.
+
+== Support / Donations ==
+
+If Fast Index Live Search for WooCommerce helps you, you can support its maintenance and future updates on [Ko-fi](https://ko-fi.com/damadev).
 
 == Changelog ==
 
