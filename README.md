@@ -1,21 +1,31 @@
 # Fast Index Live Search for WooCommerce
 
-Instant, index-based live search plugin for WooCommerce catalogs, designed for fast results and multi-language stores.
+High-performance live search for WooCommerce catalogs with 100,000+ products using a dedicated MySQL 8 InnoDB FULLTEXT index table, weighted relevance ranking, fuzzy matching, synonyms, analytics, and worldwide i18n.
 
 - **Author:** DaMa Dev (`damadev`)
-- **Status:** In development / indexing & online testing
+- **Version:** 1.3.0
+- **Requires:** WordPress 6.2+, WooCommerce 8.0+, PHP 7.4+
+- **Tested up to:** WordPress 7.0, WooCommerce 10.9
+- **License:** GPLv2 or later
 
-## Features
+## Key Features
 
-- Index-based instant live search for WooCommerce products
-- Designed to work smoothly on large catalogs
-- Multi-language ready (12 languages supported, including RTL)
+- **Dedicated MySQL 8 / InnoDB FULLTEXT Table:** Queries `wp_filswc_index` directly via `/wp-json/filswc/v1/search?q=...` without instantiating `WC_Product` objects during live typing.
+- **Configurable Field Weights, Fuzzy Matching & Synonyms:** Tune relevance weights (`Title`, `SKU`, `Tags`, `Categories`, `Short Description`), indexed prefix + Levenshtein typo-tolerance fallback, and multi-group synonym expansion.
+- **Automatic & Batch Indexing + Optional Posts/Pages:** Syncs products automatically on create, update, term assignment, trash, and delete, plus a cursor-based AJAX batch indexer and optional lightweight Posts/Pages results (max 4).
+- **Search Scope & Fields:** Toggle title, description, short description, SKU, categories, tags, WooCommerce attributes (`pa_*`), custom taxonomies, ACF / custom `postmeta` fields, prefix cleaning, priority ordering, and out-of-stock exclusion.
+- **Independent Dropdown List & Hover Details Panel:** Separate settings for image visibility, thumbnail size (`28–96 px`), `contain`/`cover` modes, dynamic auto-height Details Panel, max 5 local recent searches, quantity stepper `- / +`, and customizable action button.
+- **Design, Voice Search, Custom CSS & 12 Languages (incl. RTL):** Independent Backend & Frontend language switchers (`it_IT`, `en_US`, `es_ES`, `fr_FR`, `de_DE`, `pt_BR`, `nl_NL`, `pl_PL`, `ru_RU`, `ar` RTL, `ja`, `zh_CN`), optional Web Speech API voice search, sanitized Custom CSS, and Light/Dark presets.
+- **Quick 302 Keyword Redirects:** Map exact keywords (e.g. `mp3`, `kfn`, `midi`, `mp4`, `cdg`) to target URLs with instant `302` redirects.
+- **Built-in Search Analytics:** Tracks searches in `wp_filswc_analytics` with 30-day automatic cleanup, zero-result KPI highlighting, filtering, quick jump to Synonyms, and formula-safe CSV export.
 
 ## Installation
 
-1. Upload the `fast-index-live-search-for-woocommerce` folder to the `/wp-content/plugins/` directory, or upload the `.zip` archive via **Plugins → Add New → Upload Plugin** in WordPress.
-2. Activate the plugin through the **Plugins** menu in WordPress.
-3. Configure indexing and search settings from the plugin admin page.
+1. Upload the `fast-index-live-search-for-woocommerce` folder to `/wp-content/plugins/` or upload the ZIP via **Plugins → Add New → Upload Plugin**.
+2. Activate the plugin through the **Plugins** menu in WordPress (requires WooCommerce).
+3. Go to **WooCommerce → Fast Index Search**.
+4. Configure your search scope, design/languages, and redirects, then open **Quick Redirects & Indexing** and click **Index / Update Catalog**.
+5. Add the `[filswc_search_bar]` shortcode anywhere or enable **Replace WooCommerce search bar**.
 
 ## Support / Donations
 
