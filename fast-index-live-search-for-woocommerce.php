@@ -1,16 +1,16 @@
 <?php
 /**
  * Plugin Name:       Fast Index Live Search for WooCommerce
- * Plugin URI:        https://wordpress.org/plugins/fast-index-live-search-for-woocommerce/
+ * Plugin URI:        https://github.com/damadev-wp/fast-index-live-search-woocommerce
  * Description:       High-performance live search engine for large WooCommerce catalogs using a dedicated MySQL 8 InnoDB FULLTEXT index table, configurable scope, ACF support, Details Panel, and instant 302 keyword redirects.
- * Version:           1.2.1
+ * Version:           1.3.0
  * Requires at least: 6.2
  * Tested up to:      7.0
  * Requires PHP:      7.4
  * WC requires at least: 8.0
  * WC tested up to:   10.9
- * Author:            L4M Dev Team
- * Author URI:        https://live4music.it/
+ * Author:            Dama Dev
+ * Author URI:        https://ko-fi.com/damadev
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       fast-index-live-search-for-woocommerce
