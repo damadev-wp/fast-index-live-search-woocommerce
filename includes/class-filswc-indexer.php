@@ -65,12 +65,12 @@ class FILSWC_Indexer {
 	 * @param int $product_id Product ID.
 	 */
 	public static function queue_upsert( $product_id ) {
-		$product_id = absint( $product_id );
+		$product_id = absint($product_id );
 		if ( $product_id <= 0 ) {
 			return;
 		}
-		unset( self::$queued_deletes[ $product_id ] );
-		self::$queued_upserts[ $product_id ] = true;
+		unset( self::$queued_deletes[$product_id ] );
+		self::$queued_upserts[$product_id ] = true;
 		self::ensure_shutdown_hook();
 	}
 
@@ -80,12 +80,12 @@ class FILSWC_Indexer {
 	 * @param int $product_id Product ID.
 	 */
 	public static function queue_delete( $product_id ) {
-		$product_id = absint( $product_id );
+		$product_id = absint($product_id );
 		if ( $product_id <= 0 ) {
 			return;
 		}
-		unset( self::$queued_upserts[ $product_id ] );
-		self::$queued_deletes[ $product_id ] = true;
+		unset( self::$queued_upserts[$product_id ] );
+		self::$queued_deletes[$product_id ] = true;
 		self::ensure_shutdown_hook();
 	}
 
@@ -94,16 +94,15 @@ class FILSWC_Indexer {
 	 */
 	public static function process_queued_items() {
 		if ( ! empty( self::$queued_deletes ) ) {
-			foreach ( array_keys( self::$queued_deletes ) as $pid ) {
+			foreach ( array_keys( self::$queued_deletes ) as$pid ) {
 				self::delete_product( $pid );
 			}
 			self::$queued_deletes = array();
 		}
 
-		if ( ! empty( self::$queued_upserts ) ) {
-			$settings = filswc_get_settings();
-			foreach ( array_keys( self::$queued_upserts ) as $pid ) {
-				self::sync_product( $pid, $settings );
+		if ( ! empty( self::$queued_upserts ) ) {$settings = filswc_get_settings();
+			foreach ( array_keys( self::$queued_upserts ) as$pid ) {
+				self::sync_product( $pid,$settings );
 			}
 			self::$queued_upserts = array();
 		}
@@ -191,7 +190,7 @@ class FILSWC_Indexer {
 	public static function on_delete_post( $post_id ) {
 		if ( 'product' === get_post_type( $post_id ) ) {
 			self::delete_product( $post_id );
-			unset( self::$queued_upserts[ absint( $post_id ) ] );
+			unset( self::$queued_upserts[ absint($post_id ) ] );
 		}
 	}
 
@@ -201,8 +200,8 @@ class FILSWC_Indexer {
 	 * @param int $post_id Post ID.
 	 */
 	public static function on_untrash_post( $post_id ) {
-		$post = get_post( $post_id );
-		if ( $post && 'product' === $post->post_type && 'publish' === $post->post_status ) {
+		$post = get_post($post_id );
+		if ( $post && 'product' === $post->post_type && 'publish' ===$post->post_status ) {
 			self::queue_upsert( $post_id );
 		}
 	}
@@ -241,7 +240,12 @@ class FILSWC_Indexer {
 		}
 
 		$table_name = FILSWC_Schema::get_table_name();
-		$deleted    = $wpdb->delete(
+		if ( ! is_string( $table_name ) || '' === $table_name ) {
+			return false;
+		}
+
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- Removing deleted/unpublished product row.
+		$deleted = $wpdb->delete(
 			$table_name,
 			array( 'product_id' => $product_id ),
 			array( '%d' )
@@ -355,33 +359,33 @@ class FILSWC_Indexer {
 		$base_fields = array(
 			array(
 				'value' => 'field:title',
-				'label' => __( 'Titolo prodotto', 'fast-index-live-search-for-woocommerce' ),
+				'label' => __( 'Product title', 'fast-index-live-search-for-woocommerce' ),
 				'meta'  => 'post_title',
-				'group' => __( 'Campi Base', 'fast-index-live-search-for-woocommerce' ),
+				'group' => __( 'Base Fields', 'fast-index-live-search-for-woocommerce' ),
 			),
 			array(
 				'value' => 'field:description',
-				'label' => __( 'Descrizione completa', 'fast-index-live-search-for-woocommerce' ),
+				'label' => __( 'Full description', 'fast-index-live-search-for-woocommerce' ),
 				'meta'  => 'post_content',
-				'group' => __( 'Campi Base', 'fast-index-live-search-for-woocommerce' ),
+				'group' => __( 'Base Fields', 'fast-index-live-search-for-woocommerce' ),
 			),
 			array(
 				'value' => 'field:short_desc',
-				'label' => __( 'Descrizione breve', 'fast-index-live-search-for-woocommerce' ),
+				'label' => __( 'Short description', 'fast-index-live-search-for-woocommerce' ),
 				'meta'  => 'post_excerpt',
-				'group' => __( 'Campi Base', 'fast-index-live-search-for-woocommerce' ),
+				'group' => __( 'Base Fields', 'fast-index-live-search-for-woocommerce' ),
 			),
 			array(
 				'value' => 'field:sku',
-				'label' => __( 'Codice SKU', 'fast-index-live-search-for-woocommerce' ),
+				'label' => __( 'SKU', 'fast-index-live-search-for-woocommerce' ),
 				'meta'  => '_sku',
-				'group' => __( 'Campi Base', 'fast-index-live-search-for-woocommerce' ),
+				'group' => __( 'Base Fields', 'fast-index-live-search-for-woocommerce' ),
 			),
 			array(
 				'value' => 'field:price',
-				'label' => __( 'Prezzo', 'fast-index-live-search-for-woocommerce' ),
+				'label' => __( 'Price', 'fast-index-live-search-for-woocommerce' ),
 				'meta'  => '_price',
-				'group' => __( 'Campi Base', 'fast-index-live-search-for-woocommerce' ),
+				'group' => __( 'Base Fields', 'fast-index-live-search-for-woocommerce' ),
 			),
 		);
 
@@ -389,9 +393,9 @@ class FILSWC_Indexer {
 		$attributes = array(
 			array(
 				'value' => 'attr:__all__',
-				'label' => __( 'Tutti gli attributi (pa_*)', 'fast-index-live-search-for-woocommerce' ),
+				'label' => __( 'All attributes (pa_*)', 'fast-index-live-search-for-woocommerce' ),
 				'meta'  => 'pa_*',
-				'group' => __( 'Attributi Prodotto', 'fast-index-live-search-for-woocommerce' ),
+				'group' => __( 'Product Attributes', 'fast-index-live-search-for-woocommerce' ),
 			),
 		);
 
@@ -401,14 +405,14 @@ class FILSWC_Indexer {
 					'value' => 'attr:' . $tax['slug'],
 					'label' => $tax['label'],
 					'meta'  => $tax['slug'],
-					'group' => __( 'Attributi Prodotto', 'fast-index-live-search-for-woocommerce' ),
+					'group' => __( 'Product Attributes', 'fast-index-live-search-for-woocommerce' ),
 				);
 			} else {
 				$taxonomies[] = array(
 					'value' => 'tax:' . $tax['slug'],
 					'label' => $tax['label'],
 					'meta'  => $tax['slug'],
-					'group' => __( 'Tassonomie Prodotto', 'fast-index-live-search-for-woocommerce' ),
+					'group' => __( 'Product Taxonomies', 'fast-index-live-search-for-woocommerce' ),
 				);
 			}
 		}
@@ -416,9 +420,9 @@ class FILSWC_Indexer {
 		$meta_fields = array(
 			array(
 				'value' => 'meta:__all__',
-				'label' => __( 'Tutti i campi personalizzati selezionati', 'fast-index-live-search-for-woocommerce' ),
+				'label' => __( 'All selected custom fields', 'fast-index-live-search-for-woocommerce' ),
 				'meta'  => 'ACF / Meta',
-				'group' => __( 'Campi Meta / ACF', 'fast-index-live-search-for-woocommerce' ),
+				'group' => __( 'Meta / ACF Fields', 'fast-index-live-search-for-woocommerce' ),
 			),
 		);
 
@@ -430,12 +434,12 @@ class FILSWC_Indexer {
 				}
 				$k               = (string) $dm['key'];
 				$seen_meta[ $k ] = true;
-				$sample_str      = ! empty( $dm['sample'] ) ? ' · ' . __( 'es:', 'fast-index-live-search-for-woocommerce' ) . ' ' . (string) $dm['sample'] : '';
+				$sample_str      = ! empty( $dm['sample'] ) ? ' · ' . __( 'e.g.:', 'fast-index-live-search-for-woocommerce' ) . ' ' . (string) $dm['sample'] : '';
 				$meta_fields[]   = array(
 					'value' => 'meta:' . $k,
 					'label' => ! empty( $dm['label'] ) ? (string) $dm['label'] : $k,
 					'meta'  => $k . $sample_str,
-					'group' => __( 'Campi Meta / ACF', 'fast-index-live-search-for-woocommerce' ),
+					'group' => __( 'Meta / ACF Fields', 'fast-index-live-search-for-woocommerce' ),
 				);
 			}
 		}
@@ -455,7 +459,7 @@ class FILSWC_Indexer {
 					'value' => 'meta:' . $smk,
 					'label' => $smk,
 					'meta'  => $smk,
-					'group' => __( 'Campi Meta / ACF', 'fast-index-live-search-for-woocommerce' ),
+					'group' => __( 'Meta / ACF Fields', 'fast-index-live-search-for-woocommerce' ),
 				);
 			}
 		}
@@ -1604,35 +1608,43 @@ class FILSWC_Indexer {
 		}
 
 		// 2. Sample up to 500 recent product IDs so postmeta lookup uses the primary post_id index.
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- On-demand admin sample of latest 500 products.
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- On-demand admin sample of latest 500 products.
 		$sample_ids = $wpdb->get_col(
-			"SELECT ID
-			FROM {$wpdb->posts}
-			WHERE post_type = 'product'
-			  AND post_status = 'publish'
-			ORDER BY ID DESC
-			LIMIT 500"
+			$wpdb->prepare(
+				'SELECT ID
+				FROM %i
+				WHERE post_type = %s
+				  AND post_status = %s
+				ORDER BY ID DESC
+				LIMIT %d',
+				$wpdb->posts,
+				'product',
+				'publish',
+				500
+			)
 		);
 
 		if ( is_array( $sample_ids ) && ! empty( $sample_ids ) ) {
 			$sample_ids   = array_values( array_unique( array_filter( array_map( 'absint', $sample_ids ) ) ) );
 			$placeholders = implode( ',', array_fill( 0, count( $sample_ids ), '%d' ) );
-			$params       = array_merge( $sample_ids, array( $wpdb->esc_like( '_' ) . '%' ) );
+			$like_private = $wpdb->esc_like( '_' ) . '%';
+			$params       = array_merge( array( $wpdb->postmeta ), $sample_ids, array( $like_private, 150 ) );
 
-			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare -- Dynamic IN placeholders safely prepared.
+			// phpcs:disable WordPress.DB.PreparedSQL.InterpolatedNotPrepared,WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber,WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare -- Dynamic IN placeholders safely generated via array_fill().
 			$sql = $wpdb->prepare(
 				"SELECT meta_key, MAX(CASE WHEN meta_value != '' THEN LEFT(meta_value, 140) ELSE '' END) AS sample_val
-				FROM {$wpdb->postmeta}
+				FROM %i
 				WHERE post_id IN ({$placeholders})
 				  AND meta_key NOT LIKE %s
 				  AND meta_key != ''
 				GROUP BY meta_key
 				ORDER BY meta_key ASC
-				LIMIT 150",
+				LIMIT %d",
 				$params
 			);
+			// phpcs:enable
 
-			// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.NotPrepared -- On-demand sampled meta key discovery.
+			// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared -- On-demand batch meta sampling query prepared above with %i and %d/%s placeholders.
 			$meta_rows = $wpdb->get_results( $sql );
 
 			if ( is_array( $meta_rows ) ) {
@@ -1647,7 +1659,8 @@ class FILSWC_Indexer {
 					if ( '' !== $raw_sample ) {
 						if ( function_exists( 'is_serialized' ) && is_serialized( $raw_sample ) ) {
 							if ( false === strpos( $raw_sample, 'O:' ) && false === strpos( $raw_sample, 'C:' ) ) {
-								$unser        = @unserialize( $raw_sample, array( 'allowed_classes' => false ) ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.serialize_unserialize -- Safe primitive-only unserialize with allowed_classes=false.
+								// phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.serialize_unserialize -- Primitive-only unserialize with allowed_classes=false.
+								$unser        = @unserialize( $raw_sample, array( 'allowed_classes' => false ) );
 								$sample_clean = self::flatten_meta_value( $unser );
 							}
 						} else {
@@ -1677,6 +1690,7 @@ class FILSWC_Indexer {
 				}
 			}
 		}
+		// phpcs:enable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching
 
 		return array_values( $found );
 	}
@@ -1691,9 +1705,12 @@ class FILSWC_Indexer {
 		global $wpdb;
 
 		$table_name = FILSWC_Schema::get_table_name();
+		if ( ! is_string( $table_name ) || '' === $table_name ) {
+			return false;
+		}
 
 		$sql = $wpdb->prepare(
-			"INSERT INTO `{$table_name}`
+			'INSERT INTO %i
 				(product_id, title, description, short_desc, sku, categories, tags, tags_display, attributes, custom_fields, taxonomies_text, taxonomies_json, categories_json, tags_json, meta_values, stock_status, thumb_url, price_html, permalink, add_to_cart_url, updated_at)
 			VALUES
 				(%d, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
@@ -1717,7 +1734,8 @@ class FILSWC_Indexer {
 				price_html = VALUES(price_html),
 				permalink = VALUES(permalink),
 				add_to_cart_url = VALUES(add_to_cart_url),
-				updated_at = VALUES(updated_at)",
+				updated_at = VALUES(updated_at)',
+			$table_name,
 			$row['product_id'],
 			$row['title'],
 			$row['description'],
@@ -1741,6 +1759,7 @@ class FILSWC_Indexer {
 			$row['updated_at']
 		);
 
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared -- Prepared upsert into custom index table.
 		return false !== $wpdb->query( $sql );
 	}
 
@@ -1817,10 +1836,10 @@ class FILSWC_Indexer {
 		$recommended = max( 25, min( 500, (int) $recommended ) );
 
 		$memory_label = ( $memory_mb < 0 )
-			? __( 'Illimitata (-1)', 'fast-index-live-search-for-woocommerce' )
+			? __( 'Unlimited (-1)', 'fast-index-live-search-for-woocommerce' )
 			: $memory_mb . ' MB (' . $raw_memory . ')';
 		$time_label   = ( $max_exec_time <= 0 )
-			? __( 'Illimitato (0 s)', 'fast-index-live-search-for-woocommerce' )
+			? __( 'Unlimited (0 s)', 'fast-index-live-search-for-woocommerce' )
 			: $max_exec_time . ' s';
 
 		return array(
@@ -1858,14 +1877,19 @@ class FILSWC_Indexer {
 		$id_placeholders  = implode( ',', array_fill( 0, count( $ids ), '%d' ) );
 		$tax_placeholders = implode( ',', array_fill( 0, count( $tax_slugs ), '%s' ) );
 		$pa_like          = $wpdb->esc_like( 'pa_' ) . '%';
-		$params           = array_merge( $ids, $tax_slugs, array( $pa_like ) );
+		$params           = array_merge(
+			array( $wpdb->term_relationships, $wpdb->term_taxonomy, $wpdb->terms ),
+			$ids,
+			$tax_slugs,
+			array( $pa_like )
+		);
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare -- Dynamic IN placeholders safely prepared.
+		// phpcs:disable WordPress.DB.PreparedSQL.InterpolatedNotPrepared,WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber,WordPress.DB.PreparedSQLPlaceholders.UnfinishedPrepare -- Dynamic IN placeholders safely generated via array_fill().
 		$sql = $wpdb->prepare(
 			"SELECT tr.object_id, tt.taxonomy, t.term_id, t.name, t.slug, tt.description
-			FROM {$wpdb->term_relationships} tr
-			INNER JOIN {$wpdb->term_taxonomy} tt ON tr.term_taxonomy_id = tt.term_taxonomy_id
-			INNER JOIN {$wpdb->terms} t ON tt.term_id = t.term_id
+			FROM %i tr
+			INNER JOIN %i tt ON tr.term_taxonomy_id = tt.term_taxonomy_id
+			INNER JOIN %i t ON tt.term_id = t.term_id
 			WHERE tr.object_id IN ({$id_placeholders})
 			  AND (
 				tt.taxonomy IN ({$tax_placeholders})
@@ -1874,8 +1898,9 @@ class FILSWC_Indexer {
 			ORDER BY tr.object_id ASC, t.term_id ASC",
 			$params
 		);
+		// phpcs:enable
 
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.NotPrepared -- Bulk batch term fetch replacing per-product wp_get_object_terms().
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared -- Bulk batch term fetch replacing per-product wp_get_object_terms().
 		$rows = $wpdb->get_results( $sql );
 		$map  = array();
 
@@ -1920,15 +1945,18 @@ class FILSWC_Indexer {
 		$batch_size = max( 25, min( 500, absint( $batch_size ) ) );
 		$settings   = filswc_get_settings();
 
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Keyset batch cursor.
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- Keyset batch cursor.
 		$product_ids = $wpdb->get_col(
 			$wpdb->prepare(
-				"SELECT ID FROM {$wpdb->posts}
-				WHERE post_type = 'product'
-				  AND post_status = 'publish'
+				'SELECT ID FROM %i
+				WHERE post_type = %s
+				  AND post_status = %s
 				  AND ID > %d
 				ORDER BY ID ASC
-				LIMIT %d",
+				LIMIT %d',
+				$wpdb->posts,
+				'product',
+				'publish',
 				$last_id,
 				$batch_size
 			)
@@ -2015,12 +2043,21 @@ class FILSWC_Indexer {
 		global $wpdb;
 
 		$table_name = FILSWC_Schema::get_table_name();
+		if ( ! is_string( $table_name ) || '' === $table_name ) {
+			return 0;
+		}
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared -- Prepared orphan cleanup query.
 		$deleted = $wpdb->query(
-			"DELETE idx FROM `{$table_name}` idx
-			LEFT JOIN {$wpdb->posts} p ON idx.product_id = p.ID
-			WHERE p.ID IS NULL OR p.post_type != 'product' OR p.post_status != 'publish'"
+			$wpdb->prepare(
+				'DELETE idx FROM %i idx
+				LEFT JOIN %i p ON idx.product_id = p.ID
+				WHERE p.ID IS NULL OR p.post_type != %s OR p.post_status != %s',
+				$table_name,
+				$wpdb->posts,
+				'product',
+				'publish'
+			)
 		);
 
 		return is_numeric( $deleted ) ? (int) $deleted : 0;

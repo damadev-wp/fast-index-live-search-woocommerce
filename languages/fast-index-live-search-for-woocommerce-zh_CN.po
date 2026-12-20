@@ -1,1042 +1,1369 @@
-# Translation (zh_CN) for Fast Index Live Search for WooCommerce
+# Copyright (C) 2026 DaMa Dev
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fast-index-live-search-for-woocommerce\n"
+"POT-Creation-Date: 2026-12-19 18:10+0000\n"
+"PO-Revision-Date: 2026-12-19 18:10+0000\n"
+"Last-Translator: Fast Index Live Search for WooCommerce\n"
+"Language-Team: zh_CN\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: FILSWC i18n builder 1.3.0\n"
 "X-Domain: fast-index-live-search-for-woocommerce\n"
 
-msgid "Cerca nel catalogo prodotti..."
-msgstr "搜索产品目录..."
-
-msgid "Nessun prodotto trovato."
-msgstr "未找到产品。"
-
-msgid "Vedi tutti i risultati"
-msgstr "查看所有结果"
-
-msgid "Richiedi"
-msgstr "申请"
-
-msgid "Cerca"
-msgstr "搜索"
-
-msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+#: fast-index-live-search-for-woocommerce.php:964
+msgid "Fast Index Live Search for WooCommerce requires WooCommerce to be installed and active."
 msgstr "Fast Index Live Search for WooCommerce 需要安装并启用 WooCommerce。"
 
+#: fast-index-live-search-for-woocommerce.php:1008
+msgid "Support on Ko-fi"
+msgstr "在 Ko-fi 上支持"
+
+#: includes/class-filswc-admin.php:63
+#: includes/class-filswc-admin.php:64
 msgid "Fast Index Search"
 msgstr "Fast Index Search"
 
-msgid "Inizializzazione indicizzazione..."
+#: includes/class-filswc-admin.php:157
+msgid "Initializing indexing..."
 msgstr "正在初始化索引..."
 
-msgid "Indicizzazione in corso:"
+#: includes/class-filswc-admin.php:158
+msgid "Indexing in progress:"
 msgstr "正在建立索引："
 
-msgid "Indicizzazione completata con successo!"
+#: includes/class-filswc-admin.php:159
+msgid "Indexing completed successfully!"
 msgstr "索引建立成功！"
 
-msgid "Indicizzazione in pausa."
+#: includes/class-filswc-admin.php:160
+msgid "Indexing paused."
 msgstr "索引已暂停。"
 
-msgid "Operazione annullata."
+#: includes/class-filswc-admin.php:161
+msgid "Operation cancelled."
 msgstr "操作已取消。"
 
-msgid "Errore temporaneo sul lotto, nuovo tentativo..."
-msgstr "批次处理暂时出错，正在重试..."
-
-msgid "Errore durante la chiamata di rete."
-msgstr "网络请求出错。"
-
-msgid "Rimozione righe orfane in corso..."
-msgstr "正在清理孤立行..."
-
-msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
-msgstr "是否在重建整个目录前清空索引表？"
-
-msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
-msgstr "确定要重置所有已收集的搜索统计数据吗？"
-
-msgid "Seleziona icona o logo per il pulsante Cerca"
-msgstr "为搜索按钮选择图标或徽标"
-
-msgid "Usa immagine"
-msgstr "使用图片"
-
-msgid "Rimuovi"
-msgstr "移除"
-
-msgid "es. mp3"
-msgstr "例如 mp3"
-
-msgid "es. /categoria/elettronica/"
-msgstr "例如 /product-category/electronics/"
-
-msgid "Analisi campione prodotti in corso..."
-msgstr "正在采样分析商品..."
-
-msgid "Nessun campo personalizzato pubblico rilevato nel campione."
-msgstr "样本中未检测到公开自定义字段。"
-
-msgid "Errore durante il rilevamento dei campi personalizzati."
-msgstr "检测自定义字段时出错。"
-
-msgid "Permessi insufficienti."
-msgstr "权限不足。"
-
-msgid "Non hai i permessi per accedere a questa pagina."
-msgstr "您没有权限访问此页面。"
-
-msgid "Salvato"
-msgstr "已保存"
-
-msgid "Fast Index Live Search for WooCommerce"
-msgstr "Fast Index Live Search for WooCommerce"
-
-msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
-msgstr "专为大容量 WooCommerce 目录打造的 MySQL 8 / InnoDB FULLTEXT 专用索引表搜索引擎。"
-
-msgid "Impostazioni salvate correttamente."
-msgstr "设置保存成功。"
-
-msgid "Statistiche di ricerca azzerate correttamente."
-msgstr "搜索统计数据已重置。"
-
-msgid "1. Ricerca e Indice"
-msgstr "1. 搜索与索引"
-
-msgid "2. Tendina e Pannello Dettagli"
-msgstr "2. 下拉列表与详情面板"
-
-msgid "3. Aspetto, Lingua e Layout"
-msgstr "3. 外观、语言与布局"
-
-msgid "4. Reindirizzamenti e Indicizzazione"
-msgstr "4. 重定向与索引"
-
-msgid "5. Statistiche di Ricerca"
-msgstr "5. 搜索统计"
-
-msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
-msgstr "搜索包含的字段（FULLTEXT 索引）"
-
-msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
-msgstr "选择搜索引擎分析和检索的商品数据。"
-
-msgid "Titolo prodotto"
-msgstr "产品标题"
-
-msgid "Descrizione completa"
-msgstr "完整描述"
-
-msgid "Descrizione breve"
-msgstr "简短描述"
-
-msgid "Codice SKU"
-msgstr "SKU"
-
-msgid "Categorie prodotto"
-msgstr "产品分类"
-
-msgid "Tag prodotto"
-msgstr "产品标签"
-
-msgid "Attributi WooCommerce (pa_*)"
-msgstr "WooCommerce 属性 (pa_*)"
-
-msgid "Campi personalizzati (ACF / meta)"
-msgstr "自定义字段 (ACF / meta)"
-
-msgid "Tolleranza refusi e Sinonimi"
-msgstr "容错匹配与同义词"
-
-msgid "Ricerca approssimata (tolleranza errori)"
-msgstr "模糊匹配（容错）"
-
-msgid "Disabilitata (solo corrispondenza esatta)"
-msgstr "已禁用（仅精确匹配）"
-
-msgid "Normale (tollera 1-2 errori di battitura)"
-msgstr "中等（容忍 1–2 个拼写错误）"
-
-msgid "Forte (tollera più varianti ortografiche)"
-msgstr "强（容忍更多拼写变体）"
-
-msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
-msgstr "当精确搜索无结果时自动触发。"
-
-msgid "Sinonimi personalizzati (1 gruppo per riga)"
-msgstr "自定义同义词（每行一组）"
-
-msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
-msgstr "每行输入一组以逗号分隔的等效词。"
-
-msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
-msgstr "自定义字段 (ACF / meta) 与标签前缀"
-
-msgid "Rileva campi personalizzati (su richiesta)"
-msgstr "按需检测自定义字段"
-
-msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
-msgstr "对于超过 10 万件商品的目录，页面加载时不会扫描元字段。点击上方按钮抽样最新 500 件商品，或手动输入键名。"
-
-msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
-msgstr "尚未选择或检测到任何字段。请使用“检测自定义字段”按钮或在下方输入键名。"
-
-msgid "Chiavi meta manuali ricercabili (separate da virgola)"
-msgstr "可搜索的手动元键名（逗号分隔）"
-
-msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
-msgstr "用于搜索和优先排序的标签前缀（逗号分隔）"
-
-msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
-msgstr "同时索引完整标签与冒号后的清理值。前缀顺序还决定了标签的显示排序优先级（每组内按字母排序，其余标签排在后面）。"
-
-msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
-msgstr "从索引中排除（不索引也不可搜索）"
-
-msgid "Escludi prodotti esauriti dai risultati"
-msgstr "在结果中排除缺货商品"
-
-msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
-msgstr "从索引排除的分类（逗号分隔的 ID 或别名）"
-
-msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
-msgstr "这些分类不会保存到搜索索引中，也不会在结果中显示（页面加载无批量查询）。"
-
-msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
-msgstr "从索引排除的标签（逗号分隔的 ID 或别名）"
-
-msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
-msgstr "这些标签不会被索引或用于搜索（针对超过 10,460 个标签优化）。"
-
-msgid "Comportamento e Testi della Tendina"
-msgstr "下拉框行为与文本"
-
-msgid "Numero massimo di risultati (1–50)"
-msgstr "最大结果数（1–50）"
-
-msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
-msgstr "默认：20。同时应用于 SQL 查询限制和下拉列表显示。"
-
-msgid "Caratteri minimi per avviare la ricerca (1–5)"
-msgstr "触发搜索的最小字符数（1–5）"
-
-msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
-msgstr "向服务器发送请求前所需输入的最少字符数。"
-
-msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
-msgstr "输入防抖延迟（毫秒）"
-
-msgid "Testo suggerito nella barra di ricerca"
-msgstr "搜索栏占位提示文本"
-
-msgid "Messaggio \"Nessun risultato\""
-msgstr "“无结果”提示文本"
-
-msgid "Testo \"Vedi tutti i risultati\""
-msgstr "“查看所有结果”文本"
-
-msgid "Cronologia ricerche utente"
-msgstr "用户搜索历史"
-
-msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
-msgstr "选中搜索栏时显示浏览器保存的最近搜索记录"
-
-msgid "Composizione a Segnaposto Universali (Token)"
-msgstr "通用占位符模板组合（Tokens）"
-
-msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
-msgstr "自定义任意类型商店中每行结果与详情面板的文本格式。点击占位符即可插入当前输入框，空值周围的分隔符会自动清理。"
-
-msgid "Segnaposto disponibili"
-msgstr "可用占位符"
-
-msgid "Formato titolo risultato"
-msgstr "结果标题格式"
-
-msgid "Formato riga metadati risultato"
-msgstr "结果元数据行格式"
-
-msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
-msgstr "示例：\"{categories} · {tags}\"、\"{sku} · {categories} · {meta:brand}\"。"
-
-msgid "Formato descrizione breve risultato"
-msgstr "结果简短描述格式"
-
-msgid "Formato metadati Pannello Dettagli"
-msgstr "详情面板元数据格式"
-
-msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
-msgstr "如果使用了新的 {meta:field_name} 占位符，请在选项卡 4 中更新索引以保存数据。"
-
-msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
-msgstr "仅显示过滤（仍保留索引并可搜索）"
-
-msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
-msgstr "与选项卡 1 不同，这些选项仅在下拉列表和详情面板中隐藏前缀、分类或标签，同时保持它们可被完整搜索。"
-
-msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
-msgstr "仅在显示时隐藏标签前缀（例如显示“Vasco Rossi”而非“Artista: Vasco Rossi”）"
-
-msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
-msgstr "仅在显示时隐藏的分类（逗号分隔的 ID 或别名）"
-
-msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
-msgstr "这些分类下的商品仍可被搜索，但标签不会出现在结果行或顶部分组中。"
-
-msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
-msgstr "仅在显示时隐藏的标签（逗号分隔的 ID 或别名）"
-
-msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
-msgstr "带有这些标签的商品仍可被搜索，但标签本身在下拉列表和详情面板中隐藏。"
-
-msgid "Elementi visibili e Gruppi nella lista risultati"
-msgstr "结果列表可见元素与分组"
-
-msgid "Immagine miniatura"
-msgstr "缩略图"
-
-msgid "Categorie per prodotto"
-msgstr "产品所属分类"
-
-msgid "Tag per prodotto"
-msgstr "产品所属标签"
-
-msgid "Sezione Categorie in alto"
-msgstr "顶部分类区块"
-
-msgid "Sezione Tag in alto"
-msgstr "顶部标签区块"
-
-msgid "Prezzo"
-msgstr "价格"
-
-msgid "Pulsante azione"
-msgstr "操作按钮"
-
-msgid "Limite caratteri descrizione breve"
-msgstr "简短描述字数限制"
-
-msgid "Pannello Dettagli laterale e Pulsante Azione"
-msgstr "侧边详情面板与操作按钮"
-
-msgid "Pannello Dettagli al passaggio del mouse"
-msgstr "悬停详情面板"
-
-msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
-msgstr "鼠标悬停在结果上时显示侧边详情面板"
-
-msgid "Selettore quantità (- / +)"
-msgstr "数量选择器 (- / +)"
-
-msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
-msgstr "在详情面板的按钮旁显示数量选择器"
-
-msgid "Testo pulsante azione"
-msgstr "操作按钮文本"
-
-msgid "Comportamento pulsante azione"
-msgstr "操作按钮行为"
-
-msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
-msgstr "直接加入购物车 (?add-to-cart=ID)"
-
-msgid "Collegamento diretto alla scheda prodotto"
-msgstr "直接链接到商品页面"
-
-msgid "Lingue Bacheca e Barra Pubblica"
-msgstr "后台与前台语言"
-
-msgid "Lingua Bacheca del Plugin"
-msgstr "插件后台语言"
-
-msgid "Lingua Barra di Ricerca sul Sito"
-msgstr "网站前台搜索栏语言"
-
-msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
-msgstr "独立于管理后台选择网站下拉框和结果系统标签的语言。"
-
-msgid "Aspetto, Dispositivi Mobili e Caricamento"
-msgstr "外观、移动设备与加载"
-
-msgid "Mostra pulsante Cerca"
-msgstr "显示搜索提交按钮"
-
-msgid "Visualizza il pulsante di invio all’interno della barra"
-msgstr "在搜索栏内显示提交按钮"
-
-msgid "Larghezza massima barra (px)"
-msgstr "搜索栏最大宽度 (px)"
-
-msgid "0 = larghezza piena al 100% del contenitore."
-msgstr "0 = 占满容器 100% 宽度。"
-
-msgid "Arrotondamento bordi (px)"
-msgstr "边框圆角 (px)"
-
-msgid "Indicatore di caricamento"
-msgstr "加载指示器"
-
-msgid "Mostra rotellina animata durante il caricamento dei risultati"
-msgstr "加载结果时显示动画旋转图标"
-
-msgid "Schermo intero mobile e Sfondo oscurato"
-msgstr "移动端全屏与背景变暗"
-
-msgid "Apri ricerca a schermo intero sui dispositivi mobili"
-msgstr "在移动设备上全屏打开搜索"
-
-msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
-msgstr "搜索下拉框打开时将页面背景变暗"
-
-msgid "Soglia schermo mobile (px)"
-msgstr "移动端屏幕断点 (px)"
-
-msgid "Contenuto pulsante Cerca"
-msgstr "搜索按钮内容"
-
-msgid "Icona lente predefinita"
-msgstr "默认放大镜图标"
-
-msgid "Immagine o logo personalizzato (Libreria Media)"
-msgstr "自定义图片或徽标（媒体库）"
-
-msgid "Solo testo"
-msgstr "仅文字"
-
-msgid "Icona + Testo"
-msgstr "图标 + 文字"
-
-msgid "Testo pulsante Cerca"
-msgstr "搜索按钮文本"
-
-msgid "Logo / Icona personalizzata"
-msgstr "自定义徽标/图标"
-
-msgid "Carica / Scegli logo pulsante"
-msgstr "上传/选择按钮徽标"
-
-msgid "Animazione visiva"
-msgstr "视觉动画效果"
-
-msgid "Nessuna animazione"
-msgstr "无动画"
-
-msgid "Ingrandimento leggero al passaggio del cursore"
-msgstr "悬停时轻微放大"
-
-msgid "Riflesso luminoso al passaggio del cursore"
-msgstr "悬停时流光效果"
-
-msgid "Espansione morbida della barra alla selezione"
-msgstr "聚焦时搜索栏平滑展开"
-
-msgid "Tavolozza Colori"
-msgstr "调色板"
-
-msgid "Chiaro"
-msgstr "浅色"
-
-msgid "Scuro"
-msgstr "深色"
-
-msgid "Sfondo barra ricerca"
-msgstr "搜索栏背景"
-
-msgid "Testo digitato nella barra"
-msgstr "搜索栏输入文本颜色"
-
-msgid "Sfondo pulsante Cerca"
-msgstr "搜索按钮背景"
-
-msgid "Sfondo pulsante Cerca al passaggio"
-msgstr "搜索按钮悬停背景"
-
-msgid "Sfondo tendina risultati"
-msgstr "结果下拉列表背景"
-
-msgid "Sfondo riga al passaggio"
-msgstr "结果行悬停背景"
-
-msgid "Testo tendina risultati"
-msgstr "结果下拉列表文字"
-
-msgid "Evidenziazione parola cercata"
-msgstr "搜索关键词高亮"
-
-msgid "Colore bordi e divisori"
-msgstr "边框与分隔线颜色"
-
-msgid "Sfondo Pannello Dettagli"
-msgstr "详情面板背景"
-
-msgid "Testo Pannello Dettagli"
-msgstr "详情面板文字"
-
-msgid "Sfondo pulsante azione"
-msgstr "操作按钮背景"
-
-msgid "Sfondo pulsante azione al passaggio"
-msgstr "操作按钮悬停背景"
-
-msgid "Anteprima Live in Bacheca"
-msgstr "后台实时预览"
-
-msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
-msgstr "随颜色、边框、搜索按钮、动画和详情面板设置实时更新。"
-
-msgid "CATEGORIE:"
-msgstr "分类："
-
-msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
-msgstr "带主动降噪和便携收纳盒的录音室耳机。"
-
-msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
-msgstr "快速 302 重定向（立即执行）"
-
-msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
-msgstr "将精确关键词关联到目标网址。提交搜索时立即触发 302 重定向，同时下拉框会显示快捷链接。"
-
-msgid "Parola chiave esatta"
-msgstr "精确关键词"
-
-msgid "Indirizzo di destinazione"
-msgstr "目标网址"
-
-msgid "Azione"
-msgstr "操作"
-
-msgid "+ Aggiungi regola"
-msgstr "+ 添加规则"
-
-msgid "Shortcode e Sostituzione Barra WooCommerce"
-msgstr "短代码与 WooCommerce 搜索栏替换"
-
-msgid "Shortcode"
-msgstr "短代码"
-
-msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
-msgstr "可选属性：placeholder=\"...\" class=\"...\""
-
-msgid "Sostituisci barra WooCommerce"
-msgstr "替换 WooCommerce 搜索栏"
-
-msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
-msgstr "自动替换默认的 WooCommerce 搜索栏"
-
-msgid "Prodotti per blocco di indicizzazione (25–500)"
-msgstr "每批索引商品数（25–500）"
-
-msgid "Applica valore consigliato (%d)"
-msgstr "应用建议值 (%d)"
-
-msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
-msgstr "根据 PHP 内存上限、最大执行时间和商品数量自动计算，也可手动修改。"
-
-msgid "Risorse Server e Calibrazione Lotti"
-msgstr "服务器资源与批处理校准"
-
-msgid "Limite memoria PHP"
-msgstr "PHP 内存上限"
-
-msgid "Tempo massimo esecuzione"
-msgstr "最大执行时间"
-
-msgid "Versione PHP"
-msgstr "PHP 版本"
-
-msgid "Blocco sicuro consigliato"
-msgstr "建议安全批量"
-
-msgid "prodotti"
-msgstr "件商品"
-
-msgid "Stato Tabella Indice e Indicizzazione a Lotti"
-msgstr "索引表状态与分批索引"
-
-msgid "Prodotti Pubblicati"
-msgstr "已发布商品数"
-
-msgid "Prodotti Indicizzati"
-msgstr "已索引商品数"
-
-msgid "Dimensione Tabella"
-msgstr "索引表大小"
-
-msgid "Ultimo aggiornamento"
-msgstr "最后更新时间"
-
-msgid "Mai"
-msgstr "从未"
-
-msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
-msgstr "启动前清空整个索引（更改字段或排除规则后推荐）"
-
-msgid "Indicizza / Aggiorna catalogo"
-msgstr "索引 / 更新商品目录"
-
-msgid "Pausa"
+#: includes/class-filswc-admin.php:162
+#: includes/class-filswc-admin.php:1728
+msgid "Pause"
 msgstr "暂停"
 
-msgid "Annulla"
-msgstr "取消"
-
-msgid "Rimuovi righe orfane"
-msgstr "清理孤立行"
-
-msgid "Pronto per l’indicizzazione."
-msgstr "准备就绪，可以开始索引。"
-
-msgid "Statistiche di Ricerca e Parole Critiche"
-msgstr "搜索统计与零结果关键词"
-
-msgid "Esporta CSV"
-msgstr "导出 CSV"
-
-msgid "Azzera statistiche"
-msgstr "重置统计数据"
-
-msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
-msgstr "启用将搜索统计记录到专用表 wp_filswc_analytics"
-
-msgid "Ricerche nella tendina"
-msgstr "下拉框搜索次数"
-
-msgid "Ricerche da pagina risultati"
-msgstr "提交搜索次数"
-
-msgid "% Ricerche con risultati"
-msgstr "有结果搜索占比"
-
-msgid "Ricerche critiche senza risultati"
-msgstr "无结果的关键搜索"
-
-msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
-msgstr "返回零结果的用户搜索词，适合在选项卡 1 中补充同义词。"
-
-msgid "Nessuna ricerca critica registrata finora."
-msgstr "暂未记录到无结果的关键查询。"
-
-msgid "Parola cercata"
-msgstr "搜索关键词"
-
-msgid "Ripetizioni (0 risultati)"
-msgstr "重复次数（0结果）"
-
-msgid "Ultima ricerca"
-msgstr "最近搜索时间"
-
-msgid "Ricerche più frequenti (Tendina)"
-msgstr "热门搜索（下拉框）"
-
-msgid "Nessun dato disponibile."
-msgstr "暂无数据。"
-
-msgid "Ricerche"
-msgstr "搜索次数"
-
-msgid "Risultati"
-msgstr "结果数"
-
-msgid "Ricerche più frequenti (Invio Modulo)"
-msgstr "热门搜索（表单提交）"
-
-msgid "Salva tutte le impostazioni"
-msgstr "保存所有设置"
-
-msgid "Ripristina predefiniti"
-msgstr "恢复默认设置"
-
-msgid "Automatico (lingua del sito WordPress)"
-msgstr "自动（遵循 WordPress 站点语言）"
-
-msgid "Illimitata (-1)"
-msgstr "无限制 (-1)"
-
-msgid "Illimitato (0 s)"
-msgstr "无限制 (0 秒)"
-
-msgid "Ricerca in corso..."
-msgstr "正在搜索..."
-
-msgid "Errore temporaneo nella ricerca. Riprova."
-msgstr "搜索暂时出错，请重试。"
-
-msgid "Vai alla categoria dedicata"
-msgstr "前往专属分类"
-
-msgid "Apri collegamento"
-msgstr "打开链接"
-
-msgid "SKU:"
-msgstr "SKU:"
-
-msgid "Categorie:"
-msgstr "分类："
-
-msgid "Tag:"
-msgstr "标签："
-
-msgid "CATEGORIE"
-msgstr "分类"
-
-msgid "TAG"
-msgstr "标签"
-
-msgid "PRODOTTI"
-msgstr "商品"
-
-msgid "Ricerche recenti"
-msgstr "最近搜索"
-
-msgid "Cancella"
-msgstr "清除"
-
-msgid "Chiudi"
-msgstr "关闭"
-
-msgid "Cerca prodotti"
-msgstr "搜索商品"
-
-msgid "Pulisci ricerca"
-msgstr "清除搜索"
-
-msgid "Risultati ricerca"
-msgstr "搜索结果"
-
-msgid "Altezza massima tendina e Pannello Dettagli (px)"
-msgstr "下拉列表与详情面板最大高度 (px)"
-
-msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
-msgstr "默认值：450 px（范围 220–900 px）。控制出现内部滚动前的最大高度。"
-
-msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
-msgstr "图片适配模式（缩略图与详情面板）"
-
-msgid "Ritaglia e riempi il riquadro (cover)"
-msgstr "裁剪并填充容器 (cover)"
-
-msgid "Immagine intera senza tagli per formati rettangolari (contain)"
-msgstr "完整显示矩形图片不裁剪 (contain)"
-
-msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
-msgstr "如果您使用封面或不应被裁剪的矩形图片，请选择“contain”。"
-
-msgid "Modalità anteprima"
-msgstr "预览模式"
-
-msgid "Desktop"
-msgstr "桌面端"
-
-msgid "Mobile"
-msgstr "移动端"
-
-msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
-msgstr "随着颜色、边框圆角、下拉高度、图片适配、搜索按钮和详情面板的更改而实时更新。"
-
-msgid "Campi rilevati dal campione:"
-msgstr "从样本检测到的字段："
-
-msgid "Cerca o seleziona..."
-msgstr "搜索或选择..."
-
-msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
-msgstr "输入关键词以在所有分类法中搜索术语（最多30条结果）..."
-
-msgid "Nessuna opzione corrispondente."
-msgstr "没有匹配的选项。"
-
-msgid "Aggiungi"
-msgstr "添加"
-
-msgid "Nuovo prefisso (es. Artista:) e premi Invio"
-msgstr "输入新前缀（如 艺术家:）并按回车"
-
-msgid "Sposta prima"
-msgstr "前移"
-
-msgid "Sposta dopo"
-msgstr "后移"
-
-msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
-msgstr "搜索占位符（{title}, {tax:...}, {meta:...}）以插入当前字段..."
-
-msgid "Inserimento nel campo:"
-msgstr "正在插入字段："
-
-msgid "Aggiungi chiave meta:"
-msgstr "添加自定义字段键："
-
-msgid "Elementi Risultato"
-msgstr "结果项元素"
-
-msgid "Sezioni in Alto (Gruppi)"
-msgstr "顶部分组区块"
-
-msgid "Tassonomie e Attributi nei Metadati"
-msgstr "元数据中的分类法与属性"
-
-msgid "Sezione %s in alto"
-msgstr "顶部 %s 分组"
-
-msgid "Campi Base"
-msgstr "基础字段"
-
-msgid "Tassonomie Prodotto"
-msgstr "商品分类法"
-
-msgid "Attributi Prodotto"
-msgstr "商品属性"
-
-msgid "Campi Meta / ACF"
-msgstr "自定义字段 / ACF"
-
-msgid "Campo Meta / ACF personalizzato"
-msgstr "自定义 Meta / ACF 字段"
-
-msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
-msgstr "选择纳入 FULLTEXT 全文索引的基础字段、商品分类法、pa_* 属性及自定义字段。点击输入框并输入即可筛选添加。"
-
-msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
-msgstr "对于超过 100,000 件商品的目录，页面加载时不会扫描自定义字段。请点击上方按钮采样最近 500 件商品（含示例值），或直接输入自定义键名。"
-
-msgid "Prefissi tag per ricerca e ordine di priorità"
-msgstr "用于搜索和显示优先级的标签前缀"
-
-msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
-msgstr "同时索引完整标签及冒号后的清理值。使用标签块上的箭头调整屏幕显示优先级（每组内按字母排序，其余标签排在最后）。"
-
-msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
-msgstr "搜索并将分类、标签、品牌、分类法、字段或属性从索引中排除。每次最多查询 30 条术语，即使超过 10,460 个标签也瞬间响应。"
-
-msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
-msgstr "自定义每行结果和详情面板的文本格式，适用于任何类型商店。先点击下方 4 个输入框之一，再从可搜索下拉菜单中选择占位符插入到光标处。"
-
-msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
-msgstr "示例：\"{categories} · {tags}\"、\"{sku} · {tax:product_brand} · {meta:brand}\"。"
-
-msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
-msgstr "如果新增了 {meta:field_name}、{tax:...} 或 {attr:...} 占位符，请在选项卡 4 中更新索引以保存数据。"
-
-msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
-msgstr "与选项卡 1 不同，这些选项仅在下拉列表和详情面板中隐藏前缀、分类法、分类、标签或字段的显示，仍保留其完整搜索功能。"
-
-msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
-msgstr "选择每个商品显示的元素，以及在下拉框顶部显示哪些分组区块（分类、标签、品牌或其他分类法）。"
-
-msgid "Tutti gli attributi (pa_*)"
-msgstr "所有属性 (pa_*)"
-
-msgid "Tutti i campi personalizzati selezionati"
-msgstr "所有已选自定义字段"
-
-msgid "Riprendi"
+#: includes/class-filswc-admin.php:163
+msgid "Resume"
 msgstr "继续"
 
-msgid "Righe orfane rimosse:"
+#: includes/class-filswc-admin.php:164
+msgid "Orphan rows removed:"
 msgstr "已删除孤立行："
 
-msgid "Opzioni"
+#: includes/class-filswc-admin.php:165
+msgid "Temporary batch error, retrying..."
+msgstr "批次处理暂时出错，正在重试..."
+
+#: includes/class-filswc-admin.php:166
+msgid "Network error during request."
+msgstr "请求期间发生网络错误。"
+
+#: includes/class-filswc-admin.php:167
+msgid "Removing orphan rows..."
+msgstr "正在清理孤立行..."
+
+#: includes/class-filswc-admin.php:168
+msgid "Truncate the index table before rebuilding the entire catalog?"
+msgstr "重建整个目录前是否清空索引表？"
+
+#: includes/class-filswc-admin.php:169
+msgid "Reset all collected search analytics?"
+msgstr "是否重置所有已收集的搜索分析数据？"
+
+#: includes/class-filswc-admin.php:170
+msgid "Select icon or logo for the Search button"
+msgstr "为搜索按钮选择图标或徽标"
+
+#: includes/class-filswc-admin.php:171
+msgid "Use image"
+msgstr "使用图片"
+
+#: includes/class-filswc-admin.php:172
+#: includes/class-filswc-admin.php:1421
+#: includes/class-filswc-admin.php:1604
+msgid "Remove"
+msgstr "移除"
+
+#: includes/class-filswc-admin.php:173
+#: includes/class-filswc-admin.php:1598
+msgid "e.g. sale"
+msgstr "例如 促销"
+
+#: includes/class-filswc-admin.php:174
+#: includes/class-filswc-admin.php:1601
+msgid "e.g. /category/electronics/"
+msgstr "例如 /category/electronics/"
+
+#: includes/class-filswc-admin.php:175
+msgid "Sampling products..."
+msgstr "正在抽样产品..."
+
+#: includes/class-filswc-admin.php:176
+msgid "No public custom fields found in the sample."
+msgstr "样本中未找到公开的自定义字段。"
+
+#: includes/class-filswc-admin.php:177
+msgid "Error while detecting custom fields."
+msgstr "检测自定义字段时出错。"
+
+#: includes/class-filswc-admin.php:178
+msgid "Fields detected from sample:"
+msgstr "从样本检测到的字段："
+
+#: includes/class-filswc-admin.php:179
+#: includes/class-filswc-admin.php:1712
+msgid "Never"
+msgstr "从未"
+
+#: includes/class-filswc-admin.php:180
+msgid "Search or select..."
+msgstr "搜索或选择..."
+
+#: includes/class-filswc-admin.php:181
+msgid "Type to search terms across all taxonomies (max 30 results)..."
+msgstr "输入关键词以在所有分类法中搜索术语（最多30条结果）..."
+
+#: includes/class-filswc-admin.php:182
+#: includes/class-filswc-shortcode.php:160
+msgid "Searching..."
+msgstr "正在搜索..."
+
+#: includes/class-filswc-admin.php:183
+msgid "No matching options."
+msgstr "没有匹配的选项。"
+
+#: includes/class-filswc-admin.php:184
+msgid "Add"
+msgstr "添加"
+
+#: includes/class-filswc-admin.php:185
+msgid "New prefix (e.g. Brand:) and press Enter"
+msgstr "新前缀（例如 品牌:）并按 Enter"
+
+#: includes/class-filswc-admin.php:186
+msgid "Move before"
+msgstr "前移"
+
+#: includes/class-filswc-admin.php:187
+msgid "Move after"
+msgstr "后移"
+
+#: includes/class-filswc-admin.php:188
+msgid "Search placeholders ({title}, {tax:...}, {meta:...}) to insert into the active field..."
+msgstr "搜索要插入当前字段的占位符（{title}, {tax:...}, {meta:...}）..."
+
+#: includes/class-filswc-admin.php:189
+msgid "Inserting into field:"
+msgstr "正在插入字段："
+
+#: includes/class-filswc-admin.php:190
+msgid "Add meta key:"
+msgstr "添加自定义字段键："
+
+#: includes/class-filswc-admin.php:191
+msgid "Options"
 msgstr "选项"
 
-msgid "Personalizzato"
+#: includes/class-filswc-admin.php:192
+msgid "Custom"
 msgstr "自定义"
 
-msgid "Segnaposto"
+#: includes/class-filswc-admin.php:193
+msgid "Placeholders"
 msgstr "占位符"
 
+#: includes/class-filswc-admin.php:194
+#: includes/class-filswc-admin.php:815
+#: includes/class-filswc-admin.php:823
+#: includes/class-filswc-indexer.php:425
+#: includes/class-filswc-indexer.php:442
+#: includes/class-filswc-indexer.php:462
+msgid "Meta / ACF Fields"
+msgstr "自定义字段 / ACF"
+
+#: includes/class-filswc-admin.php:195
+#: includes/class-filswc-admin.php:636
+#: includes/class-filswc-indexer.php:1685
 msgid "Post Meta"
 msgstr "文章元数据"
 
-msgid "es:"
+#: includes/class-filswc-admin.php:196
+#: includes/class-filswc-admin.php:631
+#: includes/class-filswc-indexer.php:437
+msgid "e.g.:"
 msgstr "例如："
 
-msgid "Testi predefiniti della lingua applicati ai campi."
+#: includes/class-filswc-admin.php:200
+msgid "Language default texts applied to fields."
 msgstr "已将所选语言的默认文本应用到字段。"
 
-msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+#: includes/class-filswc-admin.php:201
+#: includes/class-filswc-admin.php:1827
+msgid "All"
+msgstr "全部"
+
+#: includes/class-filswc-admin.php:202
+#: includes/class-filswc-admin.php:1830
+msgid "Zero results only"
+msgstr "仅显示0结果"
+
+#: includes/class-filswc-admin.php:203
+#: includes/class-filswc-admin.php:1865
+#: includes/class-filswc-admin.php:1899
+msgid "No zero-result searches in this table."
+msgstr "此表中没有零结果搜索。"
+
+#: includes/class-filswc-admin.php:214
+#: includes/class-filswc-admin.php:252
+#: includes/class-filswc-admin.php:278
+#: includes/class-filswc-admin.php:319
+#: includes/class-filswc-admin.php:339
+#: includes/class-filswc-admin.php:359
+#: includes/class-filswc-analytics.php:278
+#: includes/class-filswc-analytics.php:352
+msgid "Insufficient permissions."
+msgstr "权限不足。"
+
+#: includes/class-filswc-admin.php:652
+msgid "Saved"
+msgstr "已保存"
+
+#: includes/class-filswc-admin.php:686
+msgid "Result Elements"
+msgstr "结果项元素"
+
+#: includes/class-filswc-admin.php:687
+msgid "Top Sections (Groups)"
+msgstr "顶部分组区块"
+
+#: includes/class-filswc-admin.php:688
+msgid "Taxonomies & Attributes in Metadata"
+msgstr "元数据中的分类法与属性"
+
+#: includes/class-filswc-admin.php:691
+msgid "Thumbnail image"
+msgstr "缩略图"
+
+#: includes/class-filswc-admin.php:692
+msgid "Categories per product"
+msgstr "产品所属分类"
+
+#: includes/class-filswc-admin.php:693
+msgid "Tags per product"
+msgstr "产品所属标签"
+
+#: includes/class-filswc-admin.php:694
+#: includes/class-filswc-admin.php:749
+#: includes/class-filswc-admin.php:768
+#: includes/class-filswc-indexer.php:374
+msgid "Short description"
+msgstr "简短描述"
+
+#: includes/class-filswc-admin.php:695
+#: includes/class-filswc-admin.php:747
+#: includes/class-filswc-admin.php:767
+#: includes/class-filswc-indexer.php:386
+msgid "Price"
+msgstr "价格"
+
+#: includes/class-filswc-admin.php:696
+#: includes/class-filswc-admin.php:748
+#: includes/class-filswc-admin.php:766
+#: includes/class-filswc-indexer.php:380
+msgid "SKU"
+msgstr "SKU"
+
+#: includes/class-filswc-admin.php:697
+#: includes/class-filswc-admin.php:752
+msgid "Action button"
+msgstr "操作按钮"
+
+#: includes/class-filswc-admin.php:698
+msgid "Top Categories section"
+msgstr "顶部分类区块"
+
+#: includes/class-filswc-admin.php:699
+msgid "Top Tags section"
+msgstr "顶部标签区块"
+
+#. translators: %s: taxonomy label
+#: includes/class-filswc-admin.php:708
+#, php-format
+msgid "Top %s section"
+msgstr "顶部 %s 分组"
+
+#: includes/class-filswc-admin.php:744
+msgid "Details Panel Elements"
+msgstr "详情面板元素"
+
+#: includes/class-filswc-admin.php:746
+msgid "Product image"
+msgstr "商品图片"
+
+#: includes/class-filswc-admin.php:750
+msgid "Categories"
+msgstr "分类"
+
+#: includes/class-filswc-admin.php:751
+msgid "Tags"
+msgstr "标签"
+
+#: includes/class-filswc-admin.php:753
+msgid "Quantity selector (- / +)"
+msgstr "数量选择器 (- / +)"
+
+#: includes/class-filswc-admin.php:765
+#: includes/class-filswc-indexer.php:362
+msgid "Product title"
+msgstr "产品标题"
+
+#: includes/class-filswc-admin.php:765
+#: includes/class-filswc-admin.php:766
+#: includes/class-filswc-admin.php:767
+#: includes/class-filswc-admin.php:768
+#: includes/class-filswc-indexer.php:364
+#: includes/class-filswc-indexer.php:370
+#: includes/class-filswc-indexer.php:376
+#: includes/class-filswc-indexer.php:382
+#: includes/class-filswc-indexer.php:388
+msgid "Base Fields"
+msgstr "基本字段"
+
+#: includes/class-filswc-admin.php:769
+msgid "Product categories"
+msgstr "产品分类"
+
+#: includes/class-filswc-admin.php:769
+#: includes/class-filswc-admin.php:770
+#: includes/class-filswc-admin.php:801
+#: includes/class-filswc-indexer.php:415
+msgid "Product Taxonomies"
+msgstr "商品分类法"
+
+#: includes/class-filswc-admin.php:770
+msgid "Product tags"
+msgstr "产品标签"
+
+#: includes/class-filswc-admin.php:789
+#: includes/class-filswc-indexer.php:398
+#: includes/class-filswc-indexer.php:408
+msgid "Product Attributes"
+msgstr "商品属性"
+
+#: includes/class-filswc-admin.php:822
+msgid "Custom Meta / ACF field"
+msgstr "自定义 Meta / ACF 字段"
+
+#: includes/class-filswc-admin.php:850
+msgid "You do not have permission to access this page."
+msgstr "您没有权限访问此页面。"
+
+#: includes/class-filswc-admin.php:894
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+#: includes/class-filswc-admin.php:896
+msgid "MySQL 8 / InnoDB FULLTEXT search engine with a dedicated index table for high-volume WooCommerce catalogs."
+msgstr "专为大容量 WooCommerce 目录打造的 MySQL 8 / InnoDB FULLTEXT 专用索引表搜索引擎。"
+
+#: includes/class-filswc-admin.php:901
+msgid "Settings saved."
+msgstr "设置已保存。"
+
+#: includes/class-filswc-admin.php:907
+msgid "Search analytics reset."
+msgstr "搜索分析已重置。"
+
+#: includes/class-filswc-admin.php:913
+msgid "1. Search & Index"
+msgstr "1. 搜索与索引"
+
+#: includes/class-filswc-admin.php:916
+msgid "2. Dropdown & Details Panel"
+msgstr "2. 下拉列表与详情面板"
+
+#: includes/class-filswc-admin.php:919
+msgid "3. Appearance, Language & Layout"
+msgstr "3. 外观、语言与布局"
+
+#: includes/class-filswc-admin.php:922
+msgid "4. Redirects & Indexing"
+msgstr "4. 重定向与索引"
+
+#: includes/class-filswc-admin.php:925
+msgid "5. Search Analytics"
+msgstr "5. 搜索统计"
+
+#: includes/class-filswc-admin.php:937
+msgid "Fields included in search (FULLTEXT index)"
+msgstr "搜索包含的字段（FULLTEXT 索引）"
+
+#: includes/class-filswc-admin.php:939
+msgid "Choose base fields, product taxonomies, pa_* attributes, and custom fields included in FULLTEXT search. Click inside the box and type to filter and add."
+msgstr "选择要包含在 FULLTEXT 搜索中的基本字段、产品分类法、pa_* 属性和自定义字段。点击输入框并输入即可筛选添加。"
+
+#: includes/class-filswc-admin.php:946
+msgid "Typo tolerance & Synonyms"
+msgstr "容错匹配与同义词"
+
+#: includes/class-filswc-admin.php:949
+msgid "Fuzzy matching (error tolerance)"
+msgstr "模糊匹配（容错）"
+
+#: includes/class-filswc-admin.php:952
+msgid "Disabled (exact match only)"
+msgstr "已禁用（仅精确匹配）"
+
+#: includes/class-filswc-admin.php:953
+msgid "Moderate (tolerates 1-2 typos)"
+msgstr "中等（允许 1–2 个拼写错误）"
+
+#: includes/class-filswc-admin.php:954
+msgid "High (tolerates more spelling variants)"
+msgstr "高（允许更多拼写变体）"
+
+#: includes/class-filswc-admin.php:956
+msgid "Automatically kicks in when an exact search returns no results."
+msgstr "当精确搜索无结果时自动启用。"
+
+#: includes/class-filswc-admin.php:960
+msgid "Custom synonyms (1 group per line)"
+msgstr "自定义同义词（每行一组）"
+
+#: includes/class-filswc-admin.php:962
+msgid "headphones, earbuds, headset\nshoes, sneakers, footwear\nphone, smartphone, mobile"
+msgstr "耳机, 入耳式耳机, 头戴式耳机\n鞋子, 运动鞋, 鞋类\n手机, 智能手机, 移动电话"
+
+#: includes/class-filswc-admin.php:963
+msgid "Enter equivalent terms separated by commas, one group per line."
+msgstr "输入以逗号分隔的同义词，每行一组。"
+
+#: includes/class-filswc-admin.php:970
+msgid "Field Relevance Weights (Weighted search)"
+msgstr "字段相关性权重（加权搜索）"
+
+#: includes/class-filswc-admin.php:972
+msgid "Assign a weight from 0 to 50 to prioritize results matching higher-value fields (e.g., Title or SKU before short description)."
+msgstr "分配 0 到 50 的权重，以优先显示匹配高价值字段的结果（例如标题或 SKU 优先于简短描述）。"
+
+#: includes/class-filswc-admin.php:976
+msgid "Product title weight"
+msgstr "商品标题权重"
+
+#: includes/class-filswc-admin.php:980
+msgid "SKU weight"
+msgstr "SKU 权重"
+
+#: includes/class-filswc-admin.php:984
+msgid "Tags & taxonomies weight"
+msgstr "标签与分类法权重"
+
+#: includes/class-filswc-admin.php:988
+msgid "Categories weight"
+msgstr "分类权重"
+
+#: includes/class-filswc-admin.php:992
+msgid "Short description weight"
+msgstr "简短描述权重"
+
+#: includes/class-filswc-admin.php:996
+msgid "Full description weight"
+msgstr "完整描述权重"
+
+#: includes/class-filswc-admin.php:1000
+msgid "Meta fields / attributes weight"
+msgstr "元字段 / 属性权重"
+
+#: includes/class-filswc-admin.php:1007
+msgid "Additional WordPress content (optional)"
+msgstr "附加 WordPress 内容（可选）"
+
+#: includes/class-filswc-admin.php:1009
+msgid "Show published posts and pages at the bottom of the dropdown via a separate lightweight query (up to 4 per section), without bloating the product index table."
+msgstr "通过独立的轻量查询在下拉列表底部显示已发布的文章和页面（每部分最多 4 条），不会增加产品索引表体积。"
+
+#: includes/class-filswc-admin.php:1014
+msgid "Show blog posts in results"
+msgstr "在结果中显示博客文章"
+
+#: includes/class-filswc-admin.php:1018
+msgid "Show informational pages in results"
+msgstr "在结果中显示信息页面"
+
+#: includes/class-filswc-admin.php:1025
+msgid "Custom fields (ACF / meta) & Universal prefixes"
 msgstr "自定义字段 (ACF / meta) 与通用前缀"
 
-msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
-msgstr "用于搜索和显示优先级的通用前缀（所有分类法、属性和元数据）"
+#: includes/class-filswc-admin.php:1027
+msgid "Detect custom fields (on demand)"
+msgstr "按需检测自定义字段"
 
-msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
-msgstr "适用于分类、标签、自定义分类法、pa_* 属性以及 meta/ACF 字段：同时索引完整值和冒号后的清理值，并决定显示排序优先级（每组内按字母顺序）。"
+#: includes/class-filswc-admin.php:1031
+msgid "For catalogs with 100,000+ products, meta fields are not scanned on page load. Click the button above to sample the latest 500 products (with sample values) or type a custom key."
+msgstr "对于超过 100,000 件商品的目录，页面加载时不会扫描元字段。点击上方按钮抽样最新 500 件商品（含示例值），或手动输入自定义键。"
 
-msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
-msgstr "仅在显示时隐藏标签、分类、分类法、属性和元数据中的前缀（例如显示“Vasco Rossi”而非“Artist: Vasco Rossi”）"
+#: includes/class-filswc-admin.php:1040
+msgid "Manual searchable meta keys (comma-separated)"
+msgstr "可搜索的手动元键名（逗号分隔）"
 
-msgid "Applica testi predefiniti della lingua"
+#: includes/class-filswc-admin.php:1043
+msgid "e.g. ean_code, manufacturer_brand, shade"
+msgstr "例如 ean_code, manufacturer_brand, shade"
+
+#: includes/class-filswc-admin.php:1048
+msgid "Universal prefixes for search & priority order (all taxonomies, attributes, and meta)"
+msgstr "搜索和优先顺序通用前缀（所有分类法、属性和元字段）"
+
+#: includes/class-filswc-admin.php:1054
+msgid "Applied to categories, tags, custom taxonomies, pa_* attributes, and meta/ACF fields: indexes both the full value and the cleaned portion after the colon, and defines display priority order (alphabetically within each group)."
+msgstr "适用于分类、标签、自定义分类法、pa_* 属性和 meta/ACF 字段：同时索引完整值和冒号后的清理部分，并定义显示优先级（组内按字母排序）。"
+
+#: includes/class-filswc-admin.php:1062
+msgid "Excluded from index (not indexed or searchable)"
+msgstr "从索引中排除（不索引也不可搜索）"
+
+#: includes/class-filswc-admin.php:1066
+msgid "Exclude out-of-stock products from results"
+msgstr "在结果中排除缺货商品"
+
+#: includes/class-filswc-admin.php:1070
+msgid "Search and exclude categories, tags, brands, taxonomies, fields, or attributes from indexing. Queries up to 30 terms at a time to stay instant on catalogs with 10,460+ tags."
+msgstr "搜索并从索引中排除分类、标签、品牌、分类法、字段或属性。每次最多查询 30 个术语，在 10,460+ 标签下仍保持即时响应。"
+
+#: includes/class-filswc-admin.php:1080
+msgid "Dropdown Behavior & Texts"
+msgstr "下拉框行为与文本"
+
+#: includes/class-filswc-admin.php:1083
+msgid "Maximum results (1–50)"
+msgstr "最大结果数（1–50）"
+
+#: includes/class-filswc-admin.php:1086
+msgid "Default: 20. Applied to both the SQL query limit and the visual dropdown."
+msgstr "默认值：20。同时应用于 SQL 查询限制和下拉列表显示。"
+
+#: includes/class-filswc-admin.php:1090
+msgid "Max dropdown & Details Panel height (px)"
+msgstr "下拉列表与详情面板最大高度 (px)"
+
+#: includes/class-filswc-admin.php:1093
+msgid "Default: 450 px (range 220–900 px). Controls the maximum height before internal scrolling."
+msgstr "默认值：450 px（范围 220–900 px）。控制出现内部滚动前的最大高度。"
+
+#: includes/class-filswc-admin.php:1097
+msgid "Minimum characters to trigger search (1–5)"
+msgstr "触发搜索的最少字符数 (1–5)"
+
+#: includes/class-filswc-admin.php:1100
+msgid "Minimum number of characters typed before sending a request to the server."
+msgstr "向服务器发送请求前需输入的最少字符数。"
+
+#: includes/class-filswc-admin.php:1104
+msgid "Typing debounce in ms (delay before search)"
+msgstr "输入防抖时间（毫秒，搜索前延迟）"
+
+#: includes/class-filswc-admin.php:1107
+msgid "Recommended: 120–150 ms (0 ms = instant search). Values below 100 ms increase server requests on large catalogs."
+msgstr "建议：120–150 毫秒（0 毫秒 = 即时搜索）。低于 100 毫秒的值会增加大型目录的服务器请求次数。"
+
+#: includes/class-filswc-admin.php:1111
+msgid "Search bar placeholder text"
+msgstr "搜索栏占位提示文本"
+
+#: includes/class-filswc-admin.php:1113
+msgid "Search the product catalog..."
+msgstr "搜索产品目录..."
+
+#: includes/class-filswc-admin.php:1117
+msgid "\"No results\" message"
+msgstr "“无结果”提示文本"
+
+#: includes/class-filswc-admin.php:1123
+msgid "\"View all results\" text"
+msgstr "“查看所有结果”文本"
+
+#: includes/class-filswc-admin.php:1129
+msgid "User search history"
+msgstr "用户搜索历史"
+
+#: includes/class-filswc-admin.php:1133
+msgid "Show recent searches saved in the browser when the bar is focused"
+msgstr "聚焦搜索栏时显示浏览器中保存的最近搜索"
+
+#: includes/class-filswc-admin.php:1141
+msgid "Universal Token Composition"
+msgstr "通用占位符组合"
+
+#: includes/class-filswc-admin.php:1143
+msgid "Customize exactly how text is composed in each row and in the Details Panel for any store type. Select one of the 4 fields below first, then pick a token from the searchable dropdown to insert it at the cursor."
+msgstr "为任意商店精确自定义每行及详情面板的文本组成。请先选择下方 4 个字段之一，再从可搜索下拉列表中选择占位符插入光标处。"
+
+#: includes/class-filswc-admin.php:1148
+#: includes/class-filswc-admin.php:1150
+msgid "Result title format"
+msgstr "结果标题格式"
+
+#: includes/class-filswc-admin.php:1154
+#: includes/class-filswc-admin.php:1156
+msgid "Result metadata row format"
+msgstr "结果元数据行格式"
+
+#: includes/class-filswc-admin.php:1157
+msgid "Examples: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
+msgstr "示例：\"{categories} · {tags}\"、\"{sku} · {tax:product_brand} · {meta:brand}\"。"
+
+#: includes/class-filswc-admin.php:1161
+#: includes/class-filswc-admin.php:1163
+msgid "Result short description format"
+msgstr "结果简短描述格式"
+
+#: includes/class-filswc-admin.php:1167
+#: includes/class-filswc-admin.php:1169
+msgid "Details Panel metadata format"
+msgstr "详情面板元数据格式"
+
+#: includes/class-filswc-admin.php:1170
+msgid "If you use new {meta:field_name}, {tax:...}, or {attr:...} tokens, rebuild the index in Tab 4 to store them in the table."
+msgstr "如果使用新的 {meta:field_name}、{tax:...} 或 {attr:...} 占位符，请在选项卡 4 中重建索引以存入数据表。"
+
+#: includes/class-filswc-admin.php:1177
+msgid "Visual-only filters (remain indexed and searchable)"
+msgstr "仅视觉筛选（仍保留索引并可搜索）"
+
+#: includes/class-filswc-admin.php:1179
+msgid "Unlike Tab 1, these options hide prefixes, taxonomies, categories, tags, or fields only visually in the dropdown and Details Panel, keeping them fully active in search."
+msgstr "与选项卡 1 不同，这些选项仅在下拉列表和详情面板中隐藏前缀、分类法、分类、标签或字段，在搜索中仍完全有效。"
+
+#: includes/class-filswc-admin.php:1184
+msgid "Hide prefixes visually only on tags, categories, taxonomies, attributes, and meta (e.g., show \"Acme\" instead of \"Brand: Acme\")"
+msgstr "仅在视觉上隐藏标签、分类、分类法、属性和元字段的前缀（例如显示“Acme”而非“品牌: Acme”）"
+
+#: includes/class-filswc-admin.php:1192
+msgid "Main Dropdown (Results List)"
+msgstr "主下拉列表（结果列表）"
+
+#: includes/class-filswc-admin.php:1194
+msgid "Independently configure visible elements, top sections, and thumbnail appearance in the results list on the left."
+msgstr "独立配置左侧结果列表中的可见元素、顶部区块和缩略图外观。"
+
+#: includes/class-filswc-admin.php:1200
+msgid "List thumbnail fit"
+msgstr "列表缩略图填充方式"
+
+#: includes/class-filswc-admin.php:1204
+#: includes/class-filswc-admin.php:1258
+msgid "Crop and fill box (cover)"
+msgstr "裁剪并填满框 (cover)"
+
+#: includes/class-filswc-admin.php:1207
+#: includes/class-filswc-admin.php:1255
+msgid "Full image without cropping (contain)"
+msgstr "完整显示不裁剪 (contain)"
+
+#: includes/class-filswc-admin.php:1213
+msgid "List thumbnail size (px)"
+msgstr "列表缩略图尺寸（px）"
+
+#: includes/class-filswc-admin.php:1216
+msgid "Default: 48 px (range 28–96 px)."
+msgstr "默认：48 px（范围 28–96 px）。"
+
+#: includes/class-filswc-admin.php:1220
+msgid "Short description character limit"
+msgstr "简短描述字数限制"
+
+#: includes/class-filswc-admin.php:1229
+msgid "Side Details Panel (Desktop Hover)"
+msgstr "侧边详情面板（桌面悬停）"
+
+#: includes/class-filswc-admin.php:1231
+msgid "The Details Panel is completely independent from the main dropdown: it adapts automatically in height to its content and does not crop portrait/landscape images when using \"contain\"."
+msgstr "详情面板完全独立于主下拉列表：高度随内容自动适配，使用“contain”时不会裁剪竖图或横图。"
+
+#: includes/class-filswc-admin.php:1235
+msgid "Details Panel on hover"
+msgstr "悬停详情面板"
+
+#: includes/class-filswc-admin.php:1239
+msgid "Show the side Details Panel when hovering over a result"
+msgstr "悬停结果时显示侧边详情面板"
+
+#: includes/class-filswc-admin.php:1244
+msgid "Elements shown in Details Panel"
+msgstr "详情面板中显示的元素"
+
+#: includes/class-filswc-admin.php:1251
+msgid "Details Panel image fit"
+msgstr "详情面板图片填充模式"
+
+#: includes/class-filswc-admin.php:1261
+msgid "With \"contain\", the image keeps its real aspect ratio without side or top cropping."
+msgstr "使用“contain”时，图片保持真实比例，不会裁剪上下或左右边缘。"
+
+#: includes/class-filswc-admin.php:1265
+msgid "Details Panel max image height (px)"
+msgstr "详情面板图片最大高度（px）"
+
+#: includes/class-filswc-admin.php:1268
+msgid "Default: 220 px (range 100–400 px)."
+msgstr "默认：220 px（范围 100–400 px）。"
+
+#: includes/class-filswc-admin.php:1272
+#: includes/class-filswc-admin.php:1463
+msgid "Action button text"
+msgstr "操作按钮文字"
+
+#: includes/class-filswc-admin.php:1278
+msgid "Action button behavior"
+msgstr "操作按钮行为"
+
+#: includes/class-filswc-admin.php:1282
+msgid "Direct add to cart (?add-to-cart=ID)"
+msgstr "直接加入购物车 (?add-to-cart=ID)"
+
+#: includes/class-filswc-admin.php:1285
+msgid "Direct link to product page"
+msgstr "直接链接到商品页面"
+
+#: includes/class-filswc-admin.php:1299
+msgid "Admin & Frontend Languages"
+msgstr "后台与前台语言"
+
+#: includes/class-filswc-admin.php:1302
+msgid "Plugin Admin Language"
+msgstr "插件后台语言"
+
+#: includes/class-filswc-admin.php:1314
+msgid "Frontend Search Bar Language"
+msgstr "前台搜索栏语言"
+
+#: includes/class-filswc-admin.php:1323
+msgid "Choose the language for dropdown and results system labels on the site, independently from the admin area."
+msgstr "独立于后台选择前台下拉列表和结果系统标签的语言。"
+
+#: includes/class-filswc-admin.php:1326
+msgid "Apply language default texts"
 msgstr "应用该语言的默认文本"
 
+#: includes/class-filswc-admin.php:1336
+msgid "Appearance, Mobile Devices & Loading"
+msgstr "外观、移动设备与加载"
+
+#: includes/class-filswc-admin.php:1339
+msgid "Show Search button"
+msgstr "显示搜索按钮"
+
+#: includes/class-filswc-admin.php:1343
+msgid "Display the submit button inside the search bar"
+msgstr "在搜索栏内显示提交按钮"
+
+#: includes/class-filswc-admin.php:1348
+msgid "Voice search (microphone)"
+msgstr "语音搜索（麦克风）"
+
+#: includes/class-filswc-admin.php:1352
+msgid "Show microphone icon for voice input (automatically hidden if unsupported by the browser)"
+msgstr "显示语音输入麦克风图标（浏览器不支持时自动隐藏）"
+
+#: includes/class-filswc-admin.php:1357
+msgid "Max search bar width (px)"
+msgstr "搜索栏最大宽度 (px)"
+
+#: includes/class-filswc-admin.php:1360
+msgid "0 = 100% full width of the container."
+msgstr "0 = 占满容器 100% 宽度。"
+
+#: includes/class-filswc-admin.php:1364
+msgid "Border radius (px)"
+msgstr "边框圆角 (px)"
+
+#: includes/class-filswc-admin.php:1370
+msgid "Loading indicator"
+msgstr "加载指示器"
+
+#: includes/class-filswc-admin.php:1374
+msgid "Show animated spinner while loading results"
+msgstr "加载结果时显示动画旋转图标"
+
+#: includes/class-filswc-admin.php:1379
+msgid "Mobile fullscreen & Darkened backdrop"
+msgstr "移动端全屏与背景变暗"
+
+#: includes/class-filswc-admin.php:1383
+msgid "Open fullscreen search on mobile devices"
+msgstr "在移动设备上全屏打开搜索"
+
+#: includes/class-filswc-admin.php:1387
+msgid "Darken the page background when the dropdown is open"
+msgstr "下拉列表打开时压暗页面背景"
+
+#: includes/class-filswc-admin.php:1392
+msgid "Mobile breakpoint (px)"
+msgstr "移动端断点 (px)"
+
+#: includes/class-filswc-admin.php:1398
+msgid "Search button content"
+msgstr "搜索按钮内容"
+
+#: includes/class-filswc-admin.php:1401
+msgid "Default magnifying glass icon"
+msgstr "默认放大镜图标"
+
+#: includes/class-filswc-admin.php:1402
+msgid "Custom image or logo (Media Library)"
+msgstr "自定义图片或徽标（媒体库）"
+
+#: includes/class-filswc-admin.php:1403
+msgid "Text only"
+msgstr "仅文字"
+
+#: includes/class-filswc-admin.php:1404
+msgid "Icon + Text"
+msgstr "图标 + 文字"
+
+#: includes/class-filswc-admin.php:1409
+#: includes/class-filswc-admin.php:1453
+msgid "Search button text"
+msgstr "搜索按钮文本"
+
+#: includes/class-filswc-admin.php:1415
+msgid "Custom logo / icon"
+msgstr "自定义徽标/图标"
+
+#: includes/class-filswc-admin.php:1420
+msgid "Upload / Choose button logo"
+msgstr "上传/选择按钮徽标"
+
+#: includes/class-filswc-admin.php:1426
+msgid "Visual animation"
+msgstr "视觉动画效果"
+
+#: includes/class-filswc-admin.php:1429
+msgid "No animation"
+msgstr "无动画"
+
+#: includes/class-filswc-admin.php:1430
+msgid "Subtle zoom on hover"
+msgstr "悬停时轻微放大"
+
+#: includes/class-filswc-admin.php:1431
+msgid "Shine effect on hover"
+msgstr "悬停光泽效果"
+
+#: includes/class-filswc-admin.php:1432
+msgid "Smooth bar expansion on focus"
+msgstr "聚焦时平滑展开搜索栏"
+
+#: includes/class-filswc-admin.php:1441
+msgid "Color Palette"
+msgstr "调色板"
+
+#: includes/class-filswc-admin.php:1443
+msgid "Light"
+msgstr "浅色"
+
+#: includes/class-filswc-admin.php:1444
+msgid "Dark"
+msgstr "深色"
+
+#: includes/class-filswc-admin.php:1450
+msgid "Search bar background"
+msgstr "搜索栏背景"
+
+#: includes/class-filswc-admin.php:1451
+msgid "Typed text in search bar"
+msgstr "搜索栏输入文字"
+
+#: includes/class-filswc-admin.php:1452
+msgid "Search button background"
+msgstr "搜索按钮背景"
+
+#: includes/class-filswc-admin.php:1454
+msgid "Search button hover background"
+msgstr "搜索按钮悬停背景"
+
+#: includes/class-filswc-admin.php:1455
+msgid "Dropdown background"
+msgstr "下拉列表背景"
+
+#: includes/class-filswc-admin.php:1456
+msgid "Row hover background"
+msgstr "行悬停背景"
+
+#: includes/class-filswc-admin.php:1457
+msgid "Dropdown text"
+msgstr "下拉列表文字"
+
+#: includes/class-filswc-admin.php:1458
+msgid "Search term highlight"
+msgstr "搜索词高亮"
+
+#: includes/class-filswc-admin.php:1459
+msgid "Borders & dividers"
+msgstr "边框与分隔线"
+
+#: includes/class-filswc-admin.php:1460
+msgid "Details Panel background"
+msgstr "详情面板背景"
+
+#: includes/class-filswc-admin.php:1461
+msgid "Details Panel text"
+msgstr "详情面板文字"
+
+#: includes/class-filswc-admin.php:1462
+msgid "Action button background"
+msgstr "操作按钮背景"
+
+#: includes/class-filswc-admin.php:1464
+msgid "Action button hover background"
+msgstr "操作按钮悬停背景"
+
+#. translators: %s: color control label
+#: includes/class-filswc-admin.php:1470
+#, php-format
+msgid "%s HEX"
+msgstr "%s HEX"
+
+#: includes/class-filswc-admin.php:1486
+msgid "Custom CSS"
+msgstr "自定义 CSS"
+
+#: includes/class-filswc-admin.php:1488
+msgid "Enter custom CSS rules (e.g., .filswc-row { padding: 12px; }). Loaded only on pages displaying the search bar."
+msgstr "输入自定义 CSS 规则（例如 .filswc-row { padding: 12px; }）。仅在显示搜索栏的页面加载。"
+
+#: includes/class-filswc-admin.php:1498
+msgid "Live Admin Preview"
+msgstr "后台实时预览"
+
+#: includes/class-filswc-admin.php:1499
+msgid "Preview mode"
+msgstr "预览模式"
+
+#: includes/class-filswc-admin.php:1501
+msgid "Desktop"
+msgstr "桌面端"
+
+#: includes/class-filswc-admin.php:1504
+msgid "Mobile"
+msgstr "移动端"
+
+#: includes/class-filswc-admin.php:1508
+msgid "Updates in real time as you change colors, borders, dropdown height, image fit, Search button, and Details Panel."
+msgstr "修改颜色、边框、下拉高度、图片填充、搜索按钮和详情面板时实时更新。"
+
+#: includes/class-filswc-admin.php:1512
+#: includes/class-filswc-admin.php:1527
 msgid "Studio Pro"
 msgstr "Studio Pro"
 
-msgid "Elettronica, Audio"
+#: includes/class-filswc-admin.php:1513
+#: includes/class-filswc-shortcode.php:179
+#: includes/class-filswc-shortcode.php:287
+msgid "Voice search"
+msgstr "语音搜索"
+
+#: includes/class-filswc-admin.php:1522
+msgid "CATEGORIES:"
+msgstr "分类："
+
+#: includes/class-filswc-admin.php:1522
+msgid "Electronics, Audio"
 msgstr "电子产品、音频"
 
-msgid "Cuffie Wireless"
+#: includes/class-filswc-admin.php:1527
+msgid "Wireless Headphones"
 msgstr "无线耳机"
 
+#: includes/class-filswc-admin.php:1528
+#: includes/class-filswc-admin.php:1560
 msgid "Audio · Bluetooth, Hi-Fi"
 msgstr "音频 · 蓝牙，Hi-Fi"
 
-msgid "Microfono Condenser USB"
+#: includes/class-filswc-admin.php:1535
+msgid "USB Condenser Microphone"
 msgstr "USB 电容麦克风"
 
-msgid "Elettronica · Podcast"
+#: includes/class-filswc-admin.php:1536
+msgid "Electronics · Podcast"
 msgstr "电子 · 播客"
 
-msgid "Interfaccia Audio 2x2"
+#: includes/class-filswc-admin.php:1543
+msgid "2x2 Audio Interface"
 msgstr "2x2 音频接口"
 
+#: includes/class-filswc-admin.php:1544
 msgid "Audio · Studio"
 msgstr "音频 · 工作室"
 
-msgid "Cuffie Wireless Studio Pro"
+#: includes/class-filswc-admin.php:1554
+msgid "Studio Pro Wireless Headphones"
 msgstr "Studio Pro 无线耳机"
 
-msgid "Tutte"
-msgstr "全部"
+#: includes/class-filswc-admin.php:1559
+msgid "Studio headphones with active noise cancellation and travel case."
+msgstr "带主动降噪和便携收纳盒的录音室耳机。"
 
-msgid "Solo 0 risultati"
-msgstr "仅显示0结果"
+#: includes/class-filswc-admin.php:1576
+msgid "Quick 302 Redirects (immediate execution)"
+msgstr "快速 302 重定向（立即执行）"
 
-msgid "Nessuna ricerca a 0 risultati in questa tabella."
-msgstr "此表中没有零结果搜索。"
+#: includes/class-filswc-admin.php:1578
+msgid "Map exact keywords to a destination URL. When a user submits a search, an immediate 302 redirect happens; the quick link also appears right away in the dropdown."
+msgstr "将精确关键词映射到目标 URL。提交搜索时立即执行 302 重定向，同时下拉列表中也会即时显示快捷链接。"
 
-msgid "Pesi Rilevanza Campi (Ricerca pesata)"
-msgstr "字段相关性权重（加权搜索）"
+#: includes/class-filswc-admin.php:1584
+msgid "Exact keyword"
+msgstr "精确关键词"
 
-msgid "Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve)."
-msgstr "设置 0 到 50 的权重，使标题或 SKU 等重要字段的匹配结果优先于简短描述。"
+#: includes/class-filswc-admin.php:1585
+msgid "Destination URL"
+msgstr "目标网址"
 
-msgid "Peso Titolo prodotto"
-msgstr "商品标题权重"
+#: includes/class-filswc-admin.php:1586
+msgid "Action"
+msgstr "操作"
 
-msgid "Peso Codice SKU"
-msgstr "SKU 编码权重"
+#: includes/class-filswc-admin.php:1612
+msgid "+ Add rule"
+msgstr "+ 添加规则"
 
-msgid "Peso Tag e Tassonomie"
-msgstr "标签与分类法权重"
+#: includes/class-filswc-admin.php:1618
+msgid "Shortcode & WooCommerce Search Bar Replacement"
+msgstr "短代码与 WooCommerce 搜索栏替换"
 
-msgid "Peso Categorie"
-msgstr "分类权重"
+#: includes/class-filswc-admin.php:1621
+msgid "Shortcode"
+msgstr "短代码"
 
-msgid "Peso Descrizione breve"
-msgstr "简短描述权重"
+#: includes/class-filswc-admin.php:1624
+msgid "Optional attributes: placeholder=\"...\" class=\"...\""
+msgstr "可选属性：placeholder=\"...\" class=\"...\""
 
-msgid "Contenuti WordPress aggiuntivi (opzionale)"
-msgstr "附加 WordPress 内容（可选）"
+#: includes/class-filswc-admin.php:1628
+msgid "Replace WooCommerce search bar"
+msgstr "替换 WooCommerce 搜索栏"
 
-msgid "Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti."
-msgstr "通过独立轻量查询在下拉列表底部显示已发布的文章和页面（每类最多 4 条），不增加商品索引表负担。"
+#: includes/class-filswc-admin.php:1632
+msgid "Automatically replace the default WooCommerce search bar"
+msgstr "自动替换默认的 WooCommerce 搜索栏"
 
-msgid "Mostra Articoli del blog nei risultati"
-msgstr "在结果中显示博客文章"
+#: includes/class-filswc-admin.php:1637
+msgid "Products per indexing batch (25–500)"
+msgstr "每批索引商品数（25–500）"
 
-msgid "Mostra Pagine informative nei risultati"
-msgstr "在结果中显示页面"
+#. translators: %d: recommended batch size
+#: includes/class-filswc-admin.php:1646
+#, php-format
+msgid "Apply recommended value (%d)"
+msgstr "应用建议值 (%d)"
 
-msgid "Tendina Principale (Lista Risultati)"
-msgstr "主下拉列表（结果列表）"
+#: includes/class-filswc-admin.php:1654
+msgid "Calculated automatically from PHP memory limit, max execution time, and product count, while remaining manually editable."
+msgstr "根据 PHP 内存限制、最大执行时间和商品数量自动计算，同时仍可手动修改。"
 
-msgid "Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra."
-msgstr "独立配置左侧结果列表的可见元素、顶部区块与缩略图外观。"
+#: includes/class-filswc-admin.php:1662
+msgid "Server Resources & Batch Calibration"
+msgstr "服务器资源与批处理校准"
 
-msgid "Adattamento miniatura nella lista"
-msgstr "列表缩略图填充模式"
+#: includes/class-filswc-admin.php:1665
+msgid "PHP memory limit"
+msgstr "PHP 内存上限"
 
-msgid "Immagine intera senza tagli (contain)"
-msgstr "完整图像不裁剪（contain）"
+#: includes/class-filswc-admin.php:1669
+msgid "Max execution time"
+msgstr "最大执行时间"
 
-msgid "Dimensione miniatura lista (px)"
-msgstr "列表缩略图尺寸（px）"
+#: includes/class-filswc-admin.php:1673
+msgid "PHP version"
+msgstr "PHP 版本"
 
-msgid "Predefinito: 48 px (intervallo 28–96 px)."
-msgstr "默认：48 px（范围 28–96 px）。"
+#: includes/class-filswc-admin.php:1677
+msgid "Recommended safe batch"
+msgstr "建议安全批量"
 
-msgid "Pannello Dettagli Laterale (Hover Desktop)"
-msgstr "侧边详情面板（桌面悬停）"
+#. translators: %d: number of products
+#: includes/class-filswc-admin.php:1684
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] "%d 件商品"
 
-msgid "Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi \"contain\"."
-msgstr "详情面板完全独立于主下拉列表：高度自动贴合内容，使用 “contain” 时不会裁剪竖图或横图。"
+#: includes/class-filswc-admin.php:1695
+msgid "Index Table Status & Batch Indexing"
+msgstr "索引表状态与分批索引"
 
-msgid "Elementi mostrati nel Pannello Dettagli"
-msgstr "详情面板中显示的元素"
+#: includes/class-filswc-admin.php:1699
+msgid "Published Products"
+msgstr "已发布商品数"
 
-msgid "Immagine prodotto"
-msgstr "商品图片"
+#: includes/class-filswc-admin.php:1703
+msgid "Indexed Products"
+msgstr "已索引商品数"
 
-msgid "Categorie"
-msgstr "分类"
+#: includes/class-filswc-admin.php:1707
+msgid "Table Size"
+msgstr "索引表大小"
 
-msgid "Tag"
-msgstr "标签"
+#: includes/class-filswc-admin.php:1711
+msgid "Last updated"
+msgstr "最后更新时间"
 
-msgid "Adattamento immagine Pannello Dettagli"
-msgstr "详情面板图片填充模式"
+#: includes/class-filswc-admin.php:1719
+msgid "Truncate the index completely before starting (recommended after changing fields or exclusions)"
+msgstr "启动前完全清空索引（更改字段或排除项后推荐）"
 
-msgid "Con \"contain\" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori."
-msgstr "使用 “contain” 时图像将保持真实比例，不会裁剪边缘。"
+#: includes/class-filswc-admin.php:1725
+msgid "Index / Update catalog"
+msgstr "索引 / 更新商品目录"
 
-msgid "Altezza massima immagine Pannello Dettagli (px)"
-msgstr "详情面板图片最大高度（px）"
+#: includes/class-filswc-admin.php:1731
+msgid "Cancel"
+msgstr "取消"
 
-msgid "Predefinito: 220 px (intervallo 100–400 px)."
-msgstr "默认：220 px（范围 100–400 px）。"
+#: includes/class-filswc-admin.php:1734
+msgid "Remove orphan rows"
+msgstr "删除孤立行"
 
-msgid "Ricerca vocale (microfono)"
-msgstr "语音搜索（麦克风）"
+#: includes/class-filswc-admin.php:1743
+msgid "Ready to index."
+msgstr "准备就绪，可以开始索引。"
 
-msgid "Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)"
-msgstr "显示语音输入麦克风图标（浏览器不支持时自动隐藏）"
+#: includes/class-filswc-admin.php:1754
+msgid "Search Analytics & Critical Queries"
+msgstr "搜索分析与关键查询"
 
-msgid "CSS Personalizzato"
-msgstr "自定义 CSS"
+#: includes/class-filswc-admin.php:1757
+msgid "Export CSV"
+msgstr "导出 CSV"
 
-msgid "Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca."
-msgstr "输入自定义 CSS 规则（例如 .filswc-row { padding: 12px; }）。仅在显示搜索栏的页面加载。"
+#: includes/class-filswc-admin.php:1760
+msgid "Reset analytics"
+msgstr "重置统计数据"
 
-msgid "Ricerca vocale"
-msgstr "语音搜索"
+#: includes/class-filswc-admin.php:1768
+msgid "Enable search analytics tracking in the dedicated wp_filswc_analytics table"
+msgstr "启用专用表 wp_filswc_analytics 中的搜索分析追踪"
 
-msgid "Ricerche a 0 risultati"
+#: includes/class-filswc-admin.php:1774
+msgid "Dropdown searches"
+msgstr "下拉框搜索次数"
+
+#: includes/class-filswc-admin.php:1778
+msgid "Results page searches"
+msgstr "结果页搜索"
+
+#: includes/class-filswc-admin.php:1782
+msgid "% Searches with results"
+msgstr "有结果搜索占比"
+
+#: includes/class-filswc-admin.php:1786
+msgid "Zero-result searches"
 msgstr "零结果搜索"
 
-msgid "Aggiungi sinonimi (Scheda 1)"
+#: includes/class-filswc-admin.php:1794
+msgid "Critical zero-result searches"
+msgstr "零结果关键搜索"
+
+#: includes/class-filswc-admin.php:1796
+msgid "Add synonyms (Tab 1)"
 msgstr "添加同义词（选项卡1）"
 
-msgid "Filtra tabelle ricerche"
+#: includes/class-filswc-admin.php:1799
+msgid "Terms searched by users that returned zero products. Useful for adding synonyms in Tab 1."
+msgstr "用户搜索后返回零个商品的词条。适合在选项卡 1 中添加同义词。"
+
+#: includes/class-filswc-admin.php:1801
+msgid "No critical searches recorded yet."
+msgstr "暂未记录到无结果的关键查询。"
+
+#: includes/class-filswc-admin.php:1806
+#: includes/class-filswc-admin.php:1843
+#: includes/class-filswc-admin.php:1877
+msgid "Search query"
+msgstr "搜索词"
+
+#: includes/class-filswc-admin.php:1807
+msgid "Repetitions (0 results)"
+msgstr "重复次数（0结果）"
+
+#: includes/class-filswc-admin.php:1808
+msgid "Last search"
+msgstr "最后搜索"
+
+#: includes/class-filswc-admin.php:1824
+msgid "Filter search tables"
 msgstr "筛选搜索表格"
 
-msgid "Filtra tabelle:"
+#: includes/class-filswc-admin.php:1825
+msgid "Filter tables:"
 msgstr "筛选表格："
 
-msgid "0 risultati"
+#: includes/class-filswc-admin.php:1836
+msgid "Top searches (Dropdown)"
+msgstr "热门搜索（下拉框）"
+
+#: includes/class-filswc-admin.php:1838
+#: includes/class-filswc-admin.php:1872
+msgid "No data available."
+msgstr "暂无数据。"
+
+#: includes/class-filswc-admin.php:1844
+#: includes/class-filswc-admin.php:1878
+msgid "Searches"
+msgstr "搜索次数"
+
+#: includes/class-filswc-admin.php:1845
+#: includes/class-filswc-admin.php:1879
+msgid "Results"
+msgstr "结果数"
+
+#: includes/class-filswc-admin.php:1856
+#: includes/class-filswc-admin.php:1890
+msgid "0 results"
 msgstr "0 个结果"
 
-msgid "ARTICOLI"
+#: includes/class-filswc-admin.php:1870
+msgid "Top searches (Form Submit)"
+msgstr "热门搜索（表单提交）"
+
+#: includes/class-filswc-admin.php:1907
+msgid "Save all settings"
+msgstr "保存所有设置"
+
+#: includes/class-filswc-admin.php:1910
+msgid "Reset to defaults"
+msgstr "恢复默认设置"
+
+#: includes/class-filswc-analytics.php:285
+msgid "Analytics table unavailable."
+msgstr "分析表不可用。"
+
+#: includes/class-filswc-i18n.php:48
+msgid "Automatic (WordPress site language)"
+msgstr "自动（遵循 WordPress 站点语言）"
+
+#: includes/class-filswc-indexer.php:368
+msgid "Full description"
+msgstr "完整描述"
+
+#: includes/class-filswc-indexer.php:396
+msgid "All attributes (pa_*)"
+msgstr "所有属性 (pa_*)"
+
+#: includes/class-filswc-indexer.php:423
+msgid "All selected custom fields"
+msgstr "所有已选自定义字段"
+
+#: includes/class-filswc-indexer.php:1838
+msgid "Unlimited (-1)"
+msgstr "无限制 (-1)"
+
+#: includes/class-filswc-indexer.php:1841
+msgid "Unlimited (0 s)"
+msgstr "无限制 (0 秒)"
+
+#: includes/class-filswc-shortcode.php:72
+msgid "Search products catalog..."
+msgstr "搜索产品目录..."
+
+#: includes/class-filswc-shortcode.php:161
+msgid "No products found."
+msgstr "未找到产品。"
+
+#: includes/class-filswc-shortcode.php:162
+msgid "View all results"
+msgstr "查看所有结果"
+
+#: includes/class-filswc-shortcode.php:163
+msgid "Temporary search error. Please try again."
+msgstr "搜索暂时出错，请重试。"
+
+#: includes/class-filswc-shortcode.php:164
+msgid "Go to dedicated category"
+msgstr "前往专属分类"
+
+#: includes/class-filswc-shortcode.php:165
+msgid "Open link"
+msgstr "打开链接"
+
+#: includes/class-filswc-shortcode.php:168
+msgid "SKU:"
+msgstr "SKU:"
+
+#: includes/class-filswc-shortcode.php:169
+msgid "Categories:"
+msgstr "分类："
+
+#: includes/class-filswc-shortcode.php:170
+msgid "Tags:"
+msgstr "标签："
+
+#: includes/class-filswc-shortcode.php:171
+msgid "CATEGORIES"
+msgstr "分类"
+
+#: includes/class-filswc-shortcode.php:172
+msgid "TAGS"
+msgstr "标签"
+
+#: includes/class-filswc-shortcode.php:173
+msgid "PRODUCTS"
+msgstr "商品"
+
+#: includes/class-filswc-shortcode.php:174
+msgid "POSTS"
 msgstr "文章"
 
-msgid "PAGINE"
+#: includes/class-filswc-shortcode.php:175
+msgid "PAGES"
 msgstr "页面"
 
-msgid "In ascolto..."
+#: includes/class-filswc-shortcode.php:176
+msgid "Recent searches"
+msgstr "最近搜索"
+
+#: includes/class-filswc-shortcode.php:177
+msgid "Clear"
+msgstr "清除"
+
+#: includes/class-filswc-shortcode.php:178
+#: includes/class-filswc-shortcode.php:266
+msgid "Close"
+msgstr "关闭"
+
+#: includes/class-filswc-shortcode.php:180
+msgid "Listening..."
 msgstr "正在聆听..."
 
-msgid "Elementi Pannello Dettagli"
-msgstr "详情面板元素"
+#: includes/class-filswc-shortcode.php:181
+msgid "View"
+msgstr "查看"
 
-msgid "Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi."
-msgstr "建议：120–150 毫秒（0 毫秒 = 即时搜索）。低于 100 毫秒的值会增加大型目录的服务器请求次数。"
+#: includes/class-filswc-shortcode.php:234
+msgid "Search"
+msgstr "搜索"
 
-msgid "Peso Descrizione estesa"
-msgstr "完整描述权重"
+#: includes/class-filswc-shortcode.php:263
+msgid "Search products"
+msgstr "搜索商品"
 
-msgid "Peso Campi Meta / Attributi"
-msgstr "元字段 / 属性权重"
+#: includes/class-filswc-shortcode.php:284
+msgid "Clear search"
+msgstr "清除搜索"
+
+#: includes/class-filswc-shortcode.php:316
+msgid "Search results"
+msgstr "搜索结果"

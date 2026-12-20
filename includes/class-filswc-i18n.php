@@ -3,9 +3,9 @@
  * Multi-language manager for Fast Index Live Search for WooCommerce.
  *
  * Supports independent Backend (wp-admin) and Frontend (search bar) language
- * overrides across 10 major world languages using WordPress plugin text-domain
- * scoping and bundled .l10n.php translation arrays (fully compatible with PHP 7.4
- * and WordPress 6.2-6.4 where native .l10n.php loading is unavailable).
+ * overrides across supported world languages using WordPress plugin text-domain
+ * scoping and bundled .l10n.php translation arrays (compatible with PHP 7.4
+ * and older WordPress versions where native .l10n.php loading is unavailable).
  *
  * @package Fast_Index_Live_Search_For_WooCommerce
  */
@@ -45,8 +45,8 @@ class FILSWC_I18n {
 	 */
 	public static function get_supported_languages( $translate = true ) {
 		$auto_label = ( $translate && did_action( 'init' ) )
-			? __( 'Automatico (lingua del sito WordPress)', 'fast-index-live-search-for-woocommerce' )
-			: 'Automatico (lingua del sito WordPress)';
+			? __( 'Automatic (WordPress site language)', 'fast-index-live-search-for-woocommerce' )
+			: 'Automatic (WordPress site language)';
 
 		return array(
 			'auto'  => $auto_label,
@@ -225,7 +225,7 @@ class FILSWC_I18n {
 	}
 
 	/**
-	 * Returns canonical default UI strings for all 12 supported locales.
+	 * Returns canonical default UI strings for all supported locales.
 	 * Used to switch untouched UI texts cleanly when frontend language changes.
 	 *
 	 * @return array<string, array<string, string>>
@@ -404,8 +404,8 @@ class FILSWC_I18n {
 				self::$is_filtering = false;
 				return $translation;
 			}
-			$resolved_locale = self::resolve_locale( 'auto' );
-			$table           = self::get_locale_table( $resolved_locale );
+			$resolved_locale    = self::resolve_locale( 'auto' );
+			$table              = self::get_locale_table( $resolved_locale );
 			self::$is_filtering = false;
 			if ( isset( $table[ $text ] ) && '' !== $table[ $text ] ) {
 				return $table[ $text ];
@@ -413,16 +413,16 @@ class FILSWC_I18n {
 			return $translation;
 		}
 
-		$resolved_choice = self::resolve_locale( $choice );
-		$table           = self::get_locale_table( $resolved_choice );
+		$resolved_choice    = self::resolve_locale( $choice );
+		$table              = self::get_locale_table( $resolved_choice );
 		self::$is_filtering = false;
 
 		if ( isset( $table[ $text ] ) && '' !== $table[ $text ] ) {
 			return $table[ $text ];
 		}
 
-		// When an explicit language is active and equals source Italian, return source string even if WP loaded another .mo.
-		if ( 'it_IT' === $resolved_choice ) {
+		// When English (source locale) is explicitly selected, return the source string.
+		if ( 'en_US' === $resolved_choice ) {
 			return $text;
 		}
 
@@ -462,8 +462,12 @@ class FILSWC_I18n {
 
 		$canonical  = self::resolve_locale( $locale );
 		$candidates = array_values( array_unique( array( $locale, $canonical ) ) );
+		$allowed    = array_keys( self::get_supported_languages( false ) );
 
 		foreach ( $candidates as $cand ) {
+			if ( 'auto' === $cand || ! in_array( $cand, $allowed, true ) ) {
+				continue;
+			}
 			$file = FILSWC_DIR . 'languages/' . FILSWC_TEXT_DOMAIN . '-' . $cand . '.l10n.php';
 			if ( file_exists( $file ) && is_readable( $file ) ) {
 				$data = include $file;

@@ -5,11 +5,10 @@
  * Description:       High-performance live search engine for large WooCommerce catalogs using a dedicated MySQL 8 InnoDB FULLTEXT index table, configurable scope, ACF support, Details Panel, and instant 302 keyword redirects.
  * Version:           1.3.0
  * Requires at least: 6.2
- * Tested up to:      7.0
  * Requires PHP:      7.4
  * WC requires at least: 8.0
  * WC tested up to:   10.9
- * Author:            Dama Dev
+ * Author:            DaMa Dev
  * Author URI:        https://ko-fi.com/damadev
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -23,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FILSWC_VERSION', '1.2.1' );
+define( 'FILSWC_VERSION', '1.3.0' );
 define( 'FILSWC_DB_VERSION', '1.3.0' );
 define( 'FILSWC_FILE', __FILE__ );
 define( 'FILSWC_DIR', plugin_dir_path( __FILE__ ) );
@@ -68,7 +67,7 @@ function filswc_get_default_settings() {
 		),
 		'acf_meta_keys'           => array(),
 		'custom_meta_keys_raw'    => '',
-		'tag_prefixes_to_clean'   => 'Artista:, Sincronizzatore: by, Sincronizzatore:, Tipologia base:, Tipologia Basi:',
+		'tag_prefixes_to_clean'   => '',
 		'fuzzy_matching'          => 'moderate',
 		'synonyms_raw'            => '',
 		'exclude_out_of_stock'    => 0,
@@ -87,14 +86,14 @@ function filswc_get_default_settings() {
 		'weight_content'          => 1,
 		'weight_meta'             => 2,
 
-		// Tab 2: Tendina e Pannello Dettagli (pannelli indipendenti).
+		// Tab 2: Dropdown & Details Panel (independent panels).
 		'max_results'                   => 20,
 		'dropdown_max_height'           => 450,
 		'min_chars'                     => 2,
 		'debounce_ms'                   => 150,
-		'search_placeholder'            => 'Cerca nel catalogo prodotti...',
-		'text_no_results'               => 'Nessun prodotto trovato.',
-		'text_view_all'                 => 'Vedi tutti i risultati',
+		'search_placeholder'            => 'Search products catalog...',
+		'text_no_results'               => 'No products found.',
+		'text_view_all'                 => 'View all results',
 		'template_row_title'            => '{title}',
 		'template_row_meta'             => '{categories} · {tags}',
 		'template_row_desc'             => '{short_desc}',
@@ -144,7 +143,7 @@ function filswc_get_default_settings() {
 		'enable_details_panel'          => 1,
 		'show_details_qty'              => 1,
 		'enable_search_history'         => 1,
-		'action_btn_text'               => 'Richiedi',
+		'action_btn_text'               => 'View',
 		'action_btn_behavior'           => 'ajax_add_to_cart',
 
 		// Tab 3: Design, Layout, Languages & Animations.
@@ -153,7 +152,7 @@ function filswc_get_default_settings() {
 		'show_submit_btn'         => 1,
 		'enable_voice_search'     => 0,
 		'search_btn_mode'         => 'icon',
-		'search_btn_text'         => 'Cerca',
+		'search_btn_text'         => 'Search',
 		'search_btn_icon_id'      => 0,
 		'max_form_width'          => 0,
 		'border_radius'           => 10,
@@ -180,28 +179,7 @@ function filswc_get_default_settings() {
 		'color_action_hover'      => '#0369a1',
 
 		// Tab 4: Quick Redirects, Batch Indexing & Integration.
-		'keyword_redirects'       => array(
-			array(
-				'keyword' => 'mp3',
-				'url'     => '/categoria-basi/basi/mp3/',
-			),
-			array(
-				'keyword' => 'kfn',
-				'url'     => '/categoria-basi/basi/kfn/',
-			),
-			array(
-				'keyword' => 'midi',
-				'url'     => '/categoria-basi/basi/midi/',
-			),
-			array(
-				'keyword' => 'mp4',
-				'url'     => '/categoria-basi/basi/mp4/',
-			),
-			array(
-				'keyword' => 'cdg',
-				'url'     => '/categoria-basi/basi/cdg/',
-			),
-		),
+		'keyword_redirects'       => array(),
 		'batch_size'              => 200,
 		'replace_wc_search'       => 0,
 
@@ -664,7 +642,7 @@ function filswc_sanitize_settings( $input ) {
 	foreach ( array( 'search_placeholder', 'text_no_results', 'text_view_all', 'action_btn_text', 'search_btn_text' ) as $ui_key ) {
 		$raw_ui_val = isset( $input[ $ui_key ] ) ? sanitize_text_field( (string) $input[ $ui_key ] ) : '';
 		if ( $apply_lang_defaults || '' === trim( $raw_ui_val ) || FILSWC_I18n::is_known_default_text( $ui_key, $raw_ui_val ) ) {
-			$clean[ $ui_key ] = $front_target_defaults[ $ui_key ];
+			$clean[ $ui_key ] = isset( $front_target_defaults[ $ui_key ] ) ? (string) $front_target_defaults[ $ui_key ] : (string) $defaults[ $ui_key ];
 		} else {
 			$clean[ $ui_key ] = $raw_ui_val;
 		}
@@ -726,13 +704,14 @@ function filswc_sanitize_settings( $input ) {
 			if ( ! is_array( $pair ) ) {
 				continue;
 			}
-			$kw  = isset( $pair['keyword'] ) ? strtolower( trim( sanitize_text_field( (string) $pair['keyword'] ) ) ) : '';
-			$url = isset( $pair['url'] ) ? trim( (string) $pair['url'] ) : '';
+			$raw_kw = isset( $pair['keyword'] ) ? trim( sanitize_text_field( (string) $pair['keyword'] ) ) : '';
+			$kw     = function_exists( 'mb_strtolower' ) ? mb_strtolower( $raw_kw, 'UTF-8' ) : strtolower( $raw_kw );
+			$url    = isset( $pair['url'] ) ? trim( (string) $pair['url'] ) : '';
 			if ( '' === $kw || '' === $url ) {
 				continue;
 			}
-			// Allow relative paths starting with "/" or valid http/https URLs.
-			if ( 0 === strpos( $url, '/' ) ) {
+			// Allow relative paths starting with "/" (excluding protocol-relative "//") or valid http/https URLs.
+			if ( 0 === strpos( $url, '/' ) && 0 !== strpos( $url, '//' ) ) {
 				$safe_url = '/' . ltrim( wp_sanitize_redirect( $url ), '/' );
 			} else {
 				$safe_url = esc_url_raw( $url );
@@ -818,7 +797,8 @@ function filswc_sanitize_selector_items( $raw_items ) {
  * @return array{keyword: string, url: string}|null
  */
 function filswc_match_keyword_redirect( $query ) {
-	$normalized = strtolower( trim( (string) preg_replace( '/\s+/u', ' ', (string) $query ) ) );
+	$trimmed    = trim( (string) preg_replace( '/\s+/u', ' ', (string) $query ) );
+	$normalized = function_exists( 'mb_strtolower' ) ? mb_strtolower( $trimmed, 'UTF-8' ) : strtolower( $trimmed );
 	if ( '' === $normalized ) {
 		return null;
 	}
@@ -832,9 +812,11 @@ function filswc_match_keyword_redirect( $query ) {
 		if ( empty( $rule['keyword'] ) || empty( $rule['url'] ) ) {
 			continue;
 		}
-		if ( strtolower( trim( (string) $rule['keyword'] ) ) === $normalized ) {
+		$rule_kw_raw = trim( (string) $rule['keyword'] );
+		$rule_kw     = function_exists( 'mb_strtolower' ) ? mb_strtolower( $rule_kw_raw, 'UTF-8' ) : strtolower( $rule_kw_raw );
+		if ( $rule_kw === $normalized ) {
 			$raw_url    = (string) $rule['url'];
-			$target_url = ( 0 === strpos( $raw_url, '/' ) ) ? home_url( $raw_url ) : $raw_url;
+			$target_url = ( 0 === strpos( $raw_url, '/' ) && 0 !== strpos( $raw_url, '//' ) ) ? home_url( $raw_url ) : $raw_url;
 			return array(
 				'keyword' => (string) $rule['keyword'],
 				'url'     => esc_url_raw( $target_url ),
@@ -877,20 +859,17 @@ final class FILSWC_Plugin {
 		add_action( 'init', array( $this, 'load_textdomain' ), 2 );
 		add_action( 'init', array( $this, 'early_keyword_redirect' ), 5 );
 		add_action( 'init', array( $this, 'init_frontend_filters' ), 10 );
-		add_action( 'plugins_loaded', array( $this, 'init_modules' ), 20 );
 		add_action( 'template_redirect', array( $this, 'track_full_search_submit' ), 20 );
 		add_action( 'before_woocommerce_init', array( $this, 'declare_hpos_compatibility' ) );
+		add_action( 'plugins_loaded', array( $this, 'init_modules' ), 20 );
 	}
 
 	/**
-	 * Loads translation files inside init after FILSWC_I18n::init().
+	 * Translations are loaded automatically by WordPress.org when hosted there.
+	 * Keep this hook only if you maintain a custom local fallback loader.
 	 */
 	public function load_textdomain() {
-		load_plugin_textdomain(
-			FILSWC_TEXT_DOMAIN,
-			false,
-			dirname( plugin_basename( FILSWC_FILE ) ) . '/languages'
-		);
+		// Intentionally left empty for WordPress.org compliance.
 	}
 
 	/**
@@ -909,7 +888,7 @@ final class FILSWC_Plugin {
 	}
 
 	/**
-	 * Executes instant 302 redirect on init (priority 1) before main WordPress queries run.
+	 * Executes instant 302 redirect on init (priority 5) before main WordPress queries run.
 	 */
 	public function early_keyword_redirect() {
 		if ( is_admin() || wp_doing_ajax() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
@@ -982,7 +961,7 @@ final class FILSWC_Plugin {
 			return;
 		}
 		echo '<div class="notice notice-error"><p>';
-		echo esc_html__( 'Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo.', 'fast-index-live-search-for-woocommerce' );
+		echo esc_html__( 'Fast Index Live Search for WooCommerce requires WooCommerce to be installed and active.', 'fast-index-live-search-for-woocommerce' );
 		echo '</p></div>';
 	}
 
@@ -1018,15 +997,19 @@ register_deactivation_hook( __FILE__, 'filswc_deactivate_plugin' );
 
 FILSWC_Plugin::instance();
 
+add_filter(
+	'plugin_row_meta',
+	function ( $links, $file ) {
+		if ( plugin_basename( __FILE__ ) !== $file || ! is_array( $links ) ) {
+			return $links;
+		}
 
-add_filter( 'plugin_row_meta', function ( $links, $file ) {
-	if ( plugin_basename( __FILE__ ) !== $file ) {
+		$links[] = '<a href="https://ko-fi.com/damadev" target="_blank" rel="noopener noreferrer">'
+			. esc_html__( 'Support on Ko-fi', 'fast-index-live-search-for-woocommerce' )
+			. '</a>';
+
 		return $links;
-	}
-
-	$links[] = '<a href="https://ko-fi.com/damadev" target="_blank" rel="noopener noreferrer">'
-		. esc_html__( 'Support on Ko-fi', 'fast-index-live-search-for-woocommerce' )
-		. '</a>';
-
-	return $links;
-}, 10, 2 );
+	},
+	10,
+	2
+);

@@ -14,9 +14,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 class FILSWC_Analytics {
 
-	const CRON_HOOK         = 'filswc_analytics_cleanup_cron';
-	const PURGE_TRANSIENT   = 'filswc_analytics_last_purge';
-	const RETENTION_DAYS    = 30;
+	const CRON_HOOK       = 'filswc_analytics_cleanup_cron';
+	const PURGE_TRANSIENT = 'filswc_analytics_last_purge';
+	const RETENTION_DAYS  = 30;
 
 	/**
 	 * Registers admin-post actions and daily 30-day retention cron hook.
@@ -54,6 +54,26 @@ class FILSWC_Analytics {
 	}
 
 	/**
+	 * Checks whether the custom analytics table exists.
+	 *
+	 * @param string $table_name Table name.
+	 * @return bool
+	 */
+	private static function table_exists( $table_name ) {
+		global $wpdb;
+
+		if ( ! is_string( $table_name ) || '' === $table_name ) {
+			return false;
+		}
+
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- Checking custom analytics table existence.
+		$found = $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_name ) );
+		// phpcs:enable
+
+		return $found === $table_name;
+	}
+
+	/**
 	 * Deletes analytics rows older than 30 days.
 	 *
 	 * @return int Number of deleted rows.
@@ -61,22 +81,23 @@ class FILSWC_Analytics {
 	public static function purge_old_records() {
 		global $wpdb;
 
-		$table_name   = FILSWC_Schema::get_analytics_table_name();
-		$table_exists = ( $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_name ) ) === $table_name );
-		if ( ! $table_exists ) {
+		$table_name = FILSWC_Schema::get_analytics_table_name();
+		if ( ! self::table_exists( $table_name ) ) {
 			return 0;
 		}
 
 		$cutoff = gmdate( 'Y-m-d H:i:s', time() - ( self::RETENTION_DAYS * DAY_IN_SECONDS ) );
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
-		$sql = $wpdb->prepare(
-			"DELETE FROM `{$table_name}` WHERE last_searched_at < %s",
-			$cutoff
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Parameterized cleanup over custom analytics table.
+		$deleted = $wpdb->query(
+			$wpdb->prepare(
+				'DELETE FROM %i WHERE last_searched_at < %s',
+				$table_name,
+				$cutoff
+			)
 		);
+		// phpcs:enable
 
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.NotPrepared -- Parameterized cleanup query.
-		$deleted = $wpdb->query( $sql );
 		return is_numeric( $deleted ) ? (int) $deleted : 0;
 	}
 
@@ -126,30 +147,34 @@ class FILSWC_Analytics {
 		$results_count = max( 0, min( 500, absint( $results_count ) ) );
 		$zero_hit      = ( 0 === $results_count ) ? 1 : 0;
 		$table_name    = FILSWC_Schema::get_analytics_table_name();
-		$now           = current_time( 'mysql', true );
+		if ( ! is_string( $table_name ) || '' === $table_name ) {
+			return;
+		}
+		$now = current_time( 'mysql', true );
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
-		$sql = $wpdb->prepare(
-			"INSERT INTO `{$table_name}`
-				(query_text, normalized_query, search_type, results_count, hits, zero_results_hits, last_searched_at)
-			VALUES
-				(%s, %s, %s, %d, 1, %d, %s)
-			ON DUPLICATE KEY UPDATE
-				query_text = VALUES(query_text),
-				results_count = VALUES(results_count),
-				hits = hits + 1,
-				zero_results_hits = zero_results_hits + VALUES(zero_results_hits),
-				last_searched_at = VALUES(last_searched_at)",
-			$clean_query,
-			$normalized,
-			$search_type,
-			$results_count,
-			$zero_hit,
-			$now
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Parameterized upsert over custom analytics table.
+		$wpdb->query(
+			$wpdb->prepare(
+				'INSERT INTO %i
+					(query_text, normalized_query, search_type, results_count, hits, zero_results_hits, last_searched_at)
+				VALUES
+					(%s, %s, %s, %d, 1, %d, %s)
+				ON DUPLICATE KEY UPDATE
+					query_text = VALUES(query_text),
+					results_count = VALUES(results_count),
+					hits = hits + 1,
+					zero_results_hits = zero_results_hits + VALUES(zero_results_hits),
+					last_searched_at = VALUES(last_searched_at)',
+				$table_name,
+				$clean_query,
+				$normalized,
+				$search_type,
+				$results_count,
+				$zero_hit,
+				$now
+			)
 		);
-
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.NotPrepared -- Parameterized upsert query.
-		$wpdb->query( $sql );
+		// phpcs:enable
 	}
 
 	/**
@@ -162,10 +187,8 @@ class FILSWC_Analytics {
 
 		self::maybe_purge_old_records();
 
-		$table_name   = FILSWC_Schema::get_analytics_table_name();
-		$table_exists = ( $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_name ) ) === $table_name );
-
-		if ( ! $table_exists ) {
+		$table_name = FILSWC_Schema::get_analytics_table_name();
+		if ( ! self::table_exists( $table_name ) ) {
 			return array(
 				'total_autocomplete' => 0,
 				'total_submit'       => 0,
@@ -177,14 +200,17 @@ class FILSWC_Analytics {
 			);
 		}
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Reporting queries over custom analytics table.
 		$summary = $wpdb->get_row(
-			"SELECT
-				COALESCE(SUM(CASE WHEN search_type = 'autocomplete' THEN hits ELSE 0 END), 0) AS total_autocomplete,
-				COALESCE(SUM(CASE WHEN search_type = 'submit' THEN hits ELSE 0 END), 0) AS total_submit,
-				COALESCE(SUM(hits), 0) AS total_hits,
-				COALESCE(SUM(zero_results_hits), 0) AS total_zero
-			FROM `{$table_name}`",
+			$wpdb->prepare(
+				"SELECT
+					COALESCE(SUM(CASE WHEN search_type = 'autocomplete' THEN hits ELSE 0 END), 0) AS total_autocomplete,
+					COALESCE(SUM(CASE WHEN search_type = 'submit' THEN hits ELSE 0 END), 0) AS total_submit,
+					COALESCE(SUM(hits), 0) AS total_hits,
+					COALESCE(SUM(zero_results_hits), 0) AS total_zero
+				FROM %i",
+				$table_name
+			),
 			ARRAY_A
 		);
 
@@ -192,36 +218,46 @@ class FILSWC_Analytics {
 		$total_zero = (int) ( isset( $summary['total_zero'] ) ? $summary['total_zero'] : 0 );
 		$success    = $total_hits > 0 ? (int) round( ( ( $total_hits - $total_zero ) / $total_hits ) * 100 ) : 100;
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
 		$critical = $wpdb->get_results(
-			"SELECT query_text, SUM(zero_results_hits) AS repetitions, MAX(last_searched_at) AS last_seen
-			FROM `{$table_name}`
-			WHERE zero_results_hits > 0 AND results_count = 0
-			GROUP BY normalized_query, query_text
-			ORDER BY repetitions DESC, last_seen DESC
-			LIMIT 25",
+			$wpdb->prepare(
+				'SELECT query_text, SUM(zero_results_hits) AS repetitions, MAX(last_searched_at) AS last_seen
+				FROM %i
+				WHERE zero_results_hits > 0 AND results_count = 0
+				GROUP BY normalized_query, query_text
+				ORDER BY repetitions DESC, last_seen DESC
+				LIMIT %d',
+				$table_name,
+				25
+			),
 			ARRAY_A
 		);
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
 		$top_autocomplete = $wpdb->get_results(
-			"SELECT query_text, hits, results_count
-			FROM `{$table_name}`
-			WHERE search_type = 'autocomplete'
-			ORDER BY hits DESC, last_searched_at DESC
-			LIMIT 25",
+			$wpdb->prepare(
+				"SELECT query_text, hits, results_count
+				FROM %i
+				WHERE search_type = 'autocomplete'
+				ORDER BY hits DESC, last_searched_at DESC
+				LIMIT %d",
+				$table_name,
+				25
+			),
 			ARRAY_A
 		);
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
 		$top_submit = $wpdb->get_results(
-			"SELECT query_text, hits, results_count
-			FROM `{$table_name}`
-			WHERE search_type = 'submit'
-			ORDER BY hits DESC, last_searched_at DESC
-			LIMIT 25",
+			$wpdb->prepare(
+				"SELECT query_text, hits, results_count
+				FROM %i
+				WHERE search_type = 'submit'
+				ORDER BY hits DESC, last_searched_at DESC
+				LIMIT %d",
+				$table_name,
+				25
+			),
 			ARRAY_A
 		);
+		// phpcs:enable
 
 		return array(
 			'total_autocomplete' => (int) ( isset( $summary['total_autocomplete'] ) ? $summary['total_autocomplete'] : 0 ),
@@ -239,28 +275,38 @@ class FILSWC_Analytics {
 	 */
 	public static function handle_export_csv() {
 		if ( ! current_user_can( 'manage_woocommerce' ) ) {
-			wp_die( esc_html__( 'Permessi insufficienti.', 'fast-index-live-search-for-woocommerce' ), 403 );
+			wp_die( esc_html__( 'Insufficient permissions.', 'fast-index-live-search-for-woocommerce' ), 403 );
 		}
 		check_admin_referer( 'filswc_analytics_action' );
 
 		global $wpdb;
 		$table_name = FILSWC_Schema::get_analytics_table_name();
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
+		if ( ! is_string( $table_name ) || '' === $table_name ) {
+			wp_die( esc_html__( 'Analytics table unavailable.', 'fast-index-live-search-for-woocommerce' ), 500 );
+		}
+
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- CSV export reads custom analytics table on demand.
 		$rows = $wpdb->get_results(
-			"SELECT query_text, search_type, hits, results_count, zero_results_hits, last_searched_at
-			FROM `{$table_name}`
-			ORDER BY hits DESC
-			LIMIT 2000",
+			$wpdb->prepare(
+				'SELECT query_text, search_type, hits, results_count, zero_results_hits, last_searched_at
+				FROM %i
+				ORDER BY hits DESC
+				LIMIT %d',
+				$table_name,
+				2000
+			),
 			ARRAY_A
 		);
+		// phpcs:enable
 
 		nocache_headers();
 		header( 'Content-Type: text/csv; charset=utf-8' );
 		header( 'Content-Disposition: attachment; filename="filswc-search-analytics-' . gmdate( 'Y-m-d' ) . '.csv"' );
 
+		// phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fopen -- Streaming CSV directly to php://output.
 		$out = fopen( 'php://output', 'w' );
 		if ( $out ) {
-			fputcsv( $out, array( 'Query', 'Type', 'Hits', 'Last Results Count', 'Zero Result Hits', 'Last Searched At' ) );
+			fputcsv( $out, array( 'Query', 'Type', 'Hits', 'Last Results Count', 'Zero Result Hits', 'Last Searched At' ), ',', '"', '\\' );
 			if ( is_array( $rows ) ) {
 				foreach ( $rows as $row ) {
 					fputcsv(
@@ -272,10 +318,14 @@ class FILSWC_Analytics {
 							(int) $row['results_count'],
 							(int) $row['zero_results_hits'],
 							(string) $row['last_searched_at'],
-						)
+						),
+						',',
+						'"',
+						'\\'
 					);
 				}
 			}
+			// phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fclose -- Closing php://output stream.
 			fclose( $out );
 		}
 		exit;
@@ -299,14 +349,24 @@ class FILSWC_Analytics {
 	 */
 	public static function handle_reset() {
 		if ( ! current_user_can( 'manage_woocommerce' ) ) {
-			wp_die( esc_html__( 'Permessi insufficienti.', 'fast-index-live-search-for-woocommerce' ), 403 );
+			wp_die( esc_html__( 'Insufficient permissions.', 'fast-index-live-search-for-woocommerce' ), 403 );
 		}
 		check_admin_referer( 'filswc_analytics_action' );
 
 		global $wpdb;
 		$table_name = FILSWC_Schema::get_analytics_table_name();
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
-		$wpdb->query( "TRUNCATE TABLE `{$table_name}`" );
+		if ( ! is_string( $table_name ) || '' === $table_name ) {
+			return;
+		}
+
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Truncating internal analytics table.
+		$wpdb->query(
+			$wpdb->prepare(
+				'TRUNCATE TABLE %i',
+				$table_name
+			)
+		);
+		// phpcs:enable
 
 		$redirect_url = add_query_arg(
 			array(
@@ -316,7 +376,7 @@ class FILSWC_Analytics {
 			),
 			admin_url( 'admin.php' )
 		);
-		wp_safe_redirect( esc_url_raw( $redirect_url ) );
+		wp_safe_redirect( $redirect_url );
 		exit;
 	}
 }

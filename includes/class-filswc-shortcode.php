@@ -69,7 +69,7 @@ class FILSWC_Shortcode {
 
 		$default_placeholder = ! empty( $settings['search_placeholder'] )
 			? (string) $settings['search_placeholder']
-			: __( 'Cerca nel catalogo prodotti...', 'fast-index-live-search-for-woocommerce' );
+			: __( 'Search products catalog...', 'fast-index-live-search-for-woocommerce' );
 
 		$atts = shortcode_atts(
 			array(
@@ -85,9 +85,9 @@ class FILSWC_Shortcode {
 
 		if ( ! self::$custom_css_enqueued && ! empty( $settings['custom_css'] ) ) {
 			self::$custom_css_enqueued = true;
-			$safe_css = wp_strip_all_tags( (string) $settings['custom_css'] );
-			$safe_css = str_ireplace( array( '</style', '<script', '</script' ), '', $safe_css );
-			$safe_css = trim( $safe_css );
+			$safe_css                  = wp_strip_all_tags( (string) $settings['custom_css'] );
+			$safe_css                  = str_ireplace( array( '</style', '<script', '</script' ), '', $safe_css );
+			$safe_css                  = trim( $safe_css );
 			if ( '' !== $safe_css ) {
 				wp_add_inline_style( 'filswc-live-search', $safe_css );
 			}
@@ -96,6 +96,7 @@ class FILSWC_Shortcode {
 		$is_rtl       = FILSWC_I18n::is_frontend_rtl();
 		$front_locale = FILSWC_I18n::get_frontend_locale();
 		$voice_lang   = str_replace( '_', '-', $front_locale );
+		$locale_texts = FILSWC_I18n::get_default_texts_for_locale( (string) ( $settings['frontend_language'] ?? '' ) );
 
 		wp_localize_script(
 			'filswc-live-search',
@@ -105,11 +106,11 @@ class FILSWC_Shortcode {
 				'analyticsUrl'      => esc_url_raw( rest_url( FILSWC_REST::REST_NAMESPACE . FILSWC_REST::ANALYTICS_ROUTE ) ),
 				'placeholderImg'    => esc_url_raw( FILSWC_URL . 'assets/img/placeholder.svg' ),
 				'isRtl'             => $is_rtl,
-				'debounceMs'        => (int) $settings['debounce_ms'],
-				'maxResults'        => (int) $settings['max_results'],
+				'debounceMs'        => (int) ( $settings['debounce_ms'] ?? 200 ),
+				'maxResults'        => (int) ( $settings['max_results'] ?? 10 ),
 				'minChars'          => max( 1, min( 5, (int) ( $settings['min_chars'] ?? 2 ) ) ),
-				'actionBtnText'     => (string) $settings['action_btn_text'],
-				'actionBtnBehavior' => (string) $settings['action_btn_behavior'],
+				'actionBtnText'     => (string) ( $settings['action_btn_text'] ?? '' ),
+				'actionBtnBehavior' => (string) ( $settings['action_btn_behavior'] ?? 'product' ),
 				'showPreloader'     => ! empty( $settings['show_preloader'] ),
 				'mobileOverlay'     => ! empty( $settings['mobile_overlay'] ),
 				'mobileBreakpoint'  => max( 360, min( 1280, (int) ( $settings['mobile_breakpoint'] ?? 768 ) ) ),
@@ -156,56 +157,68 @@ class FILSWC_Shortcode {
 					'hasCustomRowDesc' => '{short_desc}' !== trim( (string) ( $settings['template_row_desc'] ?? '{short_desc}' ) ),
 				),
 				'i18n'              => array(
-					'searching'       => __( 'Ricerca in corso...', 'fast-index-live-search-for-woocommerce' ),
-					'noResults'       => (string) $settings['text_no_results'],
-					'viewAll'         => (string) $settings['text_view_all'],
-					'error'           => __( 'Errore temporaneo nella ricerca. Riprova.', 'fast-index-live-search-for-woocommerce' ),
-					'redirectBanner'  => __( 'Vai alla categoria dedicata', 'fast-index-live-search-for-woocommerce' ),
-					'redirectCta'     => __( 'Apri collegamento', 'fast-index-live-search-for-woocommerce' ),
-					'requesting'      => '...',
-					'requested'       => '✓',
-					'skuLabel'        => __( 'SKU:', 'fast-index-live-search-for-woocommerce' ),
-					'catsLabel'       => __( 'Categorie:', 'fast-index-live-search-for-woocommerce' ),
-					'tagsLabel'       => __( 'Tag:', 'fast-index-live-search-for-woocommerce' ),
-					'groupCats'       => __( 'CATEGORIE', 'fast-index-live-search-for-woocommerce' ),
-					'groupTags'       => __( 'TAG', 'fast-index-live-search-for-woocommerce' ),
-					'groupProducts'   => __( 'PRODOTTI', 'fast-index-live-search-for-woocommerce' ),
-					'groupPosts'      => __( 'ARTICOLI', 'fast-index-live-search-for-woocommerce' ),
-					'groupPages'      => __( 'PAGINE', 'fast-index-live-search-for-woocommerce' ),
-					'recentSearches'  => __( 'Ricerche recenti', 'fast-index-live-search-for-woocommerce' ),
-					'clearHistory'    => __( 'Cancella', 'fast-index-live-search-for-woocommerce' ),
-					'closeOverlay'    => __( 'Chiudi', 'fast-index-live-search-for-woocommerce' ),
-					'voiceStart'      => __( 'Ricerca vocale', 'fast-index-live-search-for-woocommerce' ),
-					'voiceListening'  => __( 'In ascolto...', 'fast-index-live-search-for-woocommerce' ),
-					'actionBtnLabel'  => FILSWC_I18n::get_default_texts_for_locale( $settings['frontend_language'] )['action_btn_text'],
+					'searching'      => __( 'Searching...', 'fast-index-live-search-for-woocommerce' ),
+					'noResults'      => (string) ( $settings['text_no_results'] ?? __( 'No products found.', 'fast-index-live-search-for-woocommerce' ) ),
+					'viewAll'        => (string) ( $settings['text_view_all'] ?? __( 'View all results', 'fast-index-live-search-for-woocommerce' ) ),
+					'error'          => __( 'Temporary search error. Please try again.', 'fast-index-live-search-for-woocommerce' ),
+					'redirectBanner' => __( 'Go to dedicated category', 'fast-index-live-search-for-woocommerce' ),
+					'redirectCta'    => __( 'Open link', 'fast-index-live-search-for-woocommerce' ),
+					'requesting'     => '...',
+					'requested'      => '✓',
+					'skuLabel'       => __( 'SKU:', 'fast-index-live-search-for-woocommerce' ),
+					'catsLabel'      => __( 'Categories:', 'fast-index-live-search-for-woocommerce' ),
+					'tagsLabel'      => __( 'Tags:', 'fast-index-live-search-for-woocommerce' ),
+					'groupCats'      => __( 'CATEGORIES', 'fast-index-live-search-for-woocommerce' ),
+					'groupTags'      => __( 'TAGS', 'fast-index-live-search-for-woocommerce' ),
+					'groupProducts'  => __( 'PRODUCTS', 'fast-index-live-search-for-woocommerce' ),
+					'groupPosts'     => __( 'POSTS', 'fast-index-live-search-for-woocommerce' ),
+					'groupPages'     => __( 'PAGES', 'fast-index-live-search-for-woocommerce' ),
+					'recentSearches' => __( 'Recent searches', 'fast-index-live-search-for-woocommerce' ),
+					'clearHistory'   => __( 'Clear', 'fast-index-live-search-for-woocommerce' ),
+					'closeOverlay'   => __( 'Close', 'fast-index-live-search-for-woocommerce' ),
+					'voiceStart'     => __( 'Voice search', 'fast-index-live-search-for-woocommerce' ),
+					'voiceListening' => __( 'Listening...', 'fast-index-live-search-for-woocommerce' ),
+					'actionBtnLabel' => isset( $locale_texts['action_btn_text'] ) ? (string) $locale_texts['action_btn_text'] : __( 'View', 'fast-index-live-search-for-woocommerce' ),
 				),
 			)
 		);
 
-		$max_width               = absint( $settings['max_form_width'] ?? 0 );
-		$border_radius           = max( 0, min( 30, absint( $settings['border_radius'] ?? 10 ) ) );
-		$dropdown_max_height     = max( 220, min( 900, absint( $settings['dropdown_max_height'] ?? 450 ) ) );
-		$list_image_fit          = ( isset( $settings['list_image_fit'] ) && 'contain' === $settings['list_image_fit'] ) ? 'contain' : 'cover';
-		$list_image_size         = max( 28, min( 96, absint( $settings['list_image_size'] ?? 48 ) ) );
-		$details_image_fit       = ( isset( $settings['details_image_fit'] ) && 'cover' === $settings['details_image_fit'] ) ? 'cover' : 'contain';
-		$details_img_max_height  = max( 100, min( 400, absint( $settings['details_image_max_height'] ?? 220 ) ) );
+		$max_width              = absint( $settings['max_form_width'] ?? 0 );
+		$border_radius          = max( 0, min( 30, absint( $settings['border_radius'] ?? 10 ) ) );
+		$dropdown_max_height    = max( 220, min( 900, absint( $settings['dropdown_max_height'] ?? 450 ) ) );
+		$list_image_fit         = ( isset( $settings['list_image_fit'] ) && 'contain' === $settings['list_image_fit'] ) ? 'contain' : 'cover';
+		$list_image_size        = max( 28, min( 96, absint( $settings['list_image_size'] ?? 48 ) ) );
+		$details_image_fit      = ( isset( $settings['details_image_fit'] ) && 'cover' === $settings['details_image_fit'] ) ? 'cover' : 'contain';
+		$details_img_max_height = max( 100, min( 400, absint( $settings['details_image_max_height'] ?? 220 ) ) );
+
+		$sanitize_color = static function ( $val, $fallback ) {
+			$val = trim( (string) $val );
+			$hex = sanitize_hex_color( $val );
+			if ( $hex ) {
+				return $hex;
+			}
+			if ( preg_match( '/^rgba?\(\s*[\d.\s,%]+\s*\)$/i', $val ) ) {
+				return $val;
+			}
+			return $fallback;
+		};
 
 		$css_vars = array(
-			'--filswc-bar-bg:' . $settings['color_bar_bg'],
-			'--filswc-bar-text:' . $settings['color_bar_text'],
-			'--filswc-search-btn-bg:' . $settings['color_search_btn_bg'],
-			'--filswc-search-btn-text:' . $settings['color_search_btn_text'],
-			'--filswc-search-btn-hover:' . $settings['color_search_btn_hover'],
-			'--filswc-dropdown-bg:' . $settings['color_dropdown_bg'],
-			'--filswc-row-hover-bg:' . $settings['color_row_hover_bg'],
-			'--filswc-dropdown-text:' . $settings['color_dropdown_text'],
-			'--filswc-highlight-text:' . $settings['color_highlight_text'],
-			'--filswc-border:' . $settings['color_border'],
-			'--filswc-details-bg:' . $settings['color_details_bg'],
-			'--filswc-details-text:' . $settings['color_details_text'],
-			'--filswc-action-bg:' . $settings['color_action_bg'],
-			'--filswc-action-text:' . $settings['color_action_text'],
-			'--filswc-action-hover:' . $settings['color_action_hover'],
+			'--filswc-bar-bg:' . $sanitize_color( $settings['color_bar_bg'] ?? '', '#ffffff' ),
+			'--filswc-bar-text:' . $sanitize_color( $settings['color_bar_text'] ?? '', '#111827' ),
+			'--filswc-search-btn-bg:' . $sanitize_color( $settings['color_search_btn_bg'] ?? '', '#111827' ),
+			'--filswc-search-btn-text:' . $sanitize_color( $settings['color_search_btn_text'] ?? '', '#ffffff' ),
+			'--filswc-search-btn-hover:' . $sanitize_color( $settings['color_search_btn_hover'] ?? '', '#374151' ),
+			'--filswc-dropdown-bg:' . $sanitize_color( $settings['color_dropdown_bg'] ?? '', '#ffffff' ),
+			'--filswc-row-hover-bg:' . $sanitize_color( $settings['color_row_hover_bg'] ?? '', '#f3f4f6' ),
+			'--filswc-dropdown-text:' . $sanitize_color( $settings['color_dropdown_text'] ?? '', '#111827' ),
+			'--filswc-highlight-text:' . $sanitize_color( $settings['color_highlight_text'] ?? '', '#2563eb' ),
+			'--filswc-border:' . $sanitize_color( $settings['color_border'] ?? '', '#e5e7eb' ),
+			'--filswc-details-bg:' . $sanitize_color( $settings['color_details_bg'] ?? '', '#f9fafb' ),
+			'--filswc-details-text:' . $sanitize_color( $settings['color_details_text'] ?? '', '#111827' ),
+			'--filswc-action-bg:' . $sanitize_color( $settings['color_action_bg'] ?? '', '#111827' ),
+			'--filswc-action-text:' . $sanitize_color( $settings['color_action_text'] ?? '', '#ffffff' ),
+			'--filswc-action-hover:' . $sanitize_color( $settings['color_action_hover'] ?? '', '#374151' ),
 			'--filswc-radius:' . $border_radius . 'px',
 			'--filswc-max-width:' . ( $max_width > 0 ? $max_width . 'px' : '100%' ),
 			'--filswc-dropdown-max-height:' . $dropdown_max_height . 'px',
@@ -217,8 +230,8 @@ class FILSWC_Shortcode {
 		);
 
 		$show_submit = ! empty( $settings['show_submit_btn'] );
-		$btn_mode    = (string) $settings['search_btn_mode'];
-		$btn_text    = (string) $settings['search_btn_text'];
+		$btn_mode    = (string) ( $settings['search_btn_mode'] ?? 'icon' );
+		$btn_text    = (string) ( $settings['search_btn_text'] ?? __( 'Search', 'fast-index-live-search-for-woocommerce' ) );
 		$custom_img  = '';
 		if ( 'custom_image' === $btn_mode && ! empty( $settings['search_btn_icon_id'] ) ) {
 			$img_url = wp_get_attachment_image_url( (int) $settings['search_btn_icon_id'], 'thumbnail' );
@@ -230,7 +243,7 @@ class FILSWC_Shortcode {
 		$extra_class = sanitize_html_class( $atts['class'] );
 		$input_id    = $uid . '-input';
 		$listbox_id  = $uid . '-listbox';
-		$anim_style  = sanitize_key( (string) $settings['animation_style'] );
+		$anim_style  = sanitize_key( (string) ( $settings['animation_style'] ?? 'fade' ) );
 
 		ob_start();
 		?>
@@ -247,10 +260,10 @@ class FILSWC_Shortcode {
 			<form class="filswc-form" role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>">
 				<input type="hidden" name="post_type" value="product" />
 				<label class="filswc-sr-only" for="<?php echo esc_attr( $input_id ); ?>">
-					<?php esc_html_e( 'Cerca prodotti', 'fast-index-live-search-for-woocommerce' ); ?>
+					<?php esc_html_e( 'Search products', 'fast-index-live-search-for-woocommerce' ); ?>
 				</label>
 				<div class="filswc-input-group">
-					<button type="button" class="filswc-overlay-close" hidden data-filswc-overlay-close aria-label="<?php esc_attr_e( 'Chiudi', 'fast-index-live-search-for-woocommerce' ); ?>">
+					<button type="button" class="filswc-overlay-close" hidden data-filswc-overlay-close aria-label="<?php esc_attr_e( 'Close', 'fast-index-live-search-for-woocommerce' ); ?>">
 						<?php echo $is_rtl ? '&rarr;' : '&larr;'; ?>
 					</button>
 					<input
@@ -268,10 +281,10 @@ class FILSWC_Shortcode {
 						data-filswc-input
 					/>
 					<span class="filswc-spinner" hidden aria-hidden="true" data-filswc-spinner></span>
-					<button type="button" class="filswc-clear-btn" aria-label="<?php esc_attr_e( 'Pulisci ricerca', 'fast-index-live-search-for-woocommerce' ); ?>" hidden data-filswc-clear>
+					<button type="button" class="filswc-clear-btn" aria-label="<?php esc_attr_e( 'Clear search', 'fast-index-live-search-for-woocommerce' ); ?>" hidden data-filswc-clear>
 						&times;
 					</button>
-					<button type="button" class="filswc-voice-btn" aria-label="<?php esc_attr_e( 'Ricerca vocale', 'fast-index-live-search-for-woocommerce' ); ?>" hidden data-filswc-voice>
+					<button type="button" class="filswc-voice-btn" aria-label="<?php esc_attr_e( 'Voice search', 'fast-index-live-search-for-woocommerce' ); ?>" hidden data-filswc-voice>
 						<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
 					</button>
 					<?php if ( $show_submit ) : ?>
@@ -300,7 +313,7 @@ class FILSWC_Shortcode {
 				hidden
 				data-filswc-popover
 			>
-				<div class="filswc-results-col" role="listbox" aria-label="<?php esc_attr_e( 'Risultati ricerca', 'fast-index-live-search-for-woocommerce' ); ?>" data-filswc-results></div>
+				<div class="filswc-results-col" role="listbox" aria-label="<?php esc_attr_e( 'Search results', 'fast-index-live-search-for-woocommerce' ); ?>" data-filswc-results></div>
 				<div class="filswc-details-panel" hidden data-filswc-details></div>
 			</div>
 		</div>

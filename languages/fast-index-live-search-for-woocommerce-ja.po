@@ -1,1042 +1,1369 @@
-# Translation (ja) for Fast Index Live Search for WooCommerce
+# Copyright (C) 2026 DaMa Dev
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fast-index-live-search-for-woocommerce\n"
+"POT-Creation-Date: 2026-12-19 18:10+0000\n"
+"PO-Revision-Date: 2026-12-19 18:10+0000\n"
+"Last-Translator: Fast Index Live Search for WooCommerce\n"
+"Language-Team: ja\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: FILSWC i18n builder 1.3.0\n"
 "X-Domain: fast-index-live-search-for-woocommerce\n"
 
-msgid "Cerca nel catalogo prodotti..."
-msgstr "商品カタログを検索..."
-
-msgid "Nessun prodotto trovato."
-msgstr "商品が見つかりませんでした。"
-
-msgid "Vedi tutti i risultati"
-msgstr "すべての結果を見る"
-
-msgid "Richiedi"
-msgstr "リクエスト"
-
-msgid "Cerca"
-msgstr "検索"
-
-msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+#: fast-index-live-search-for-woocommerce.php:964
+msgid "Fast Index Live Search for WooCommerce requires WooCommerce to be installed and active."
 msgstr "Fast Index Live Search for WooCommerce を使用するには WooCommerce のインストールと有効化が必要です。"
 
+#: fast-index-live-search-for-woocommerce.php:1008
+msgid "Support on Ko-fi"
+msgstr "Ko-fiでサポート"
+
+#: includes/class-filswc-admin.php:63
+#: includes/class-filswc-admin.php:64
 msgid "Fast Index Search"
 msgstr "Fast Index Search"
 
-msgid "Inizializzazione indicizzazione..."
+#: includes/class-filswc-admin.php:157
+msgid "Initializing indexing..."
 msgstr "インデックスを初期化中..."
 
-msgid "Indicizzazione in corso:"
+#: includes/class-filswc-admin.php:158
+msgid "Indexing in progress:"
 msgstr "インデックス作成中:"
 
-msgid "Indicizzazione completata con successo!"
+#: includes/class-filswc-admin.php:159
+msgid "Indexing completed successfully!"
 msgstr "インデックスの作成が完了しました！"
 
-msgid "Indicizzazione in pausa."
+#: includes/class-filswc-admin.php:160
+msgid "Indexing paused."
 msgstr "インデックス作成を一時停止しました。"
 
-msgid "Operazione annullata."
+#: includes/class-filswc-admin.php:161
+msgid "Operation cancelled."
 msgstr "操作がキャンセルされました。"
 
-msgid "Errore temporaneo sul lotto, nuovo tentativo..."
-msgstr "バッチ処理の一時エラーです。再試行しています..."
-
-msgid "Errore durante la chiamata di rete."
-msgstr "ネットワーク通信エラーが発生しました。"
-
-msgid "Rimozione righe orfane in corso..."
-msgstr "孤立行を削除中..."
-
-msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
-msgstr "カタログ全体を再構築する前にインデックステーブルを空にしますか？"
-
-msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
-msgstr "収集した検索アナリティクスをすべてリセットしますか？"
-
-msgid "Seleziona icona o logo per il pulsante Cerca"
-msgstr "検索ボタンのアイコンまたはロゴを選択"
-
-msgid "Usa immagine"
-msgstr "画像を使用"
-
-msgid "Rimuovi"
-msgstr "削除"
-
-msgid "es. mp3"
-msgstr "例: mp3"
-
-msgid "es. /categoria/elettronica/"
-msgstr "例: /product-category/electronics/"
-
-msgid "Analisi campione prodotti in corso..."
-msgstr "商品サンプルを分析中..."
-
-msgid "Nessun campo personalizzato pubblico rilevato nel campione."
-msgstr "サンプル内に公開カスタムフィールドが見つかりませんでした。"
-
-msgid "Errore durante il rilevamento dei campi personalizzati."
-msgstr "カスタムフィールドの検出中にエラーが発生しました。"
-
-msgid "Permessi insufficienti."
-msgstr "権限が不足しています。"
-
-msgid "Non hai i permessi per accedere a questa pagina."
-msgstr "このページにアクセスする権限がありません。"
-
-msgid "Salvato"
-msgstr "保存済み"
-
-msgid "Fast Index Live Search for WooCommerce"
-msgstr "Fast Index Live Search for WooCommerce"
-
-msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
-msgstr "大容量のWooCommerceカタログ向けの専用インデックステーブルを備えたMySQL 8 / InnoDB FULLTEXT検索エンジン。"
-
-msgid "Impostazioni salvate correttamente."
-msgstr "設定を保存しました。"
-
-msgid "Statistiche di ricerca azzerate correttamente."
-msgstr "検索アナリティクスをリセットしました。"
-
-msgid "1. Ricerca e Indice"
-msgstr "1. 検索とインデックス"
-
-msgid "2. Tendina e Pannello Dettagli"
-msgstr "2. ドロップダウンと詳細パネル"
-
-msgid "3. Aspetto, Lingua e Layout"
-msgstr "3. デザイン・言語・レイアウト"
-
-msgid "4. Reindirizzamenti e Indicizzazione"
-msgstr "4. リダイレクトとインデックス"
-
-msgid "5. Statistiche di Ricerca"
-msgstr "5. 検索統計"
-
-msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
-msgstr "検索対象フィールド（FULLTEXT インデックス）"
-
-msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
-msgstr "検索エンジンが解析・検索する商品データを選択します。"
-
-msgid "Titolo prodotto"
-msgstr "商品名"
-
-msgid "Descrizione completa"
-msgstr "詳細説明"
-
-msgid "Descrizione breve"
-msgstr "簡潔な説明"
-
-msgid "Codice SKU"
-msgstr "SKU"
-
-msgid "Categorie prodotto"
-msgstr "商品カテゴリー"
-
-msgid "Tag prodotto"
-msgstr "商品タグ"
-
-msgid "Attributi WooCommerce (pa_*)"
-msgstr "WooCommerce 属性 (pa_*)"
-
-msgid "Campi personalizzati (ACF / meta)"
-msgstr "カスタムフィールド (ACF / meta)"
-
-msgid "Tolleranza refusi e Sinonimi"
-msgstr "スペルミス許容と類義語"
-
-msgid "Ricerca approssimata (tolleranza errori)"
-msgstr "あいまい検索（誤字許容）"
-
-msgid "Disabilitata (solo corrispondenza esatta)"
-msgstr "無効（完全一致のみ）"
-
-msgid "Normale (tollera 1-2 errori di battitura)"
-msgstr "標準（1〜2文字の誤入力を許容）"
-
-msgid "Forte (tollera più varianti ortografiche)"
-msgstr "高（より多くの表記ゆれを許容）"
-
-msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
-msgstr "完全一致で結果が0件の場合に自動的に作動します。"
-
-msgid "Sinonimi personalizzati (1 gruppo per riga)"
-msgstr "カスタム類義語（1行につき1グループ）"
-
-msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
-msgstr "同義語をカンマ区切りで1行に1グループずつ入力してください。"
-
-msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
-msgstr "カスタムフィールド (ACF / meta) とタグ接頭辞"
-
-msgid "Rileva campi personalizzati (su richiesta)"
-msgstr "カスタムフィールドを検出（オンデマンド）"
-
-msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
-msgstr "10万件以上の商品があるカタログでは読み込み時にメタスキャンを行いません。上のボタンで最新500件をサンプリングするか手動でキーを入力してください。"
-
-msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
-msgstr "フィールドがまだ選択または検出されていません。「カスタムフィールドを検出」を使うか下にキーを入力してください。"
-
-msgid "Chiavi meta manuali ricercabili (separate da virgola)"
-msgstr "検索可能な手動メタキー（カンマ区切り）"
-
-msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
-msgstr "検索および表示優先順のタグ接頭辞（カンマ区切り）"
-
-msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
-msgstr "完全なタグ名とコロン以降の値をインデックスします。接頭辞の順番は画面表示時の優先順位にもなります（各グループ内はアルファベット順、その後に他のタグ）。"
-
-msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
-msgstr "インデックスから除外（検索対象外）"
-
-msgid "Escludi prodotti esauriti dai risultati"
-msgstr "在庫切れ商品を検索結果から除外"
-
-msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
-msgstr "インデックスから除外するカテゴリー（カンマ区切りの ID またはスラッグ）"
-
-msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
-msgstr "これらのカテゴリーは検索インデックスに保存されず結果にも表示されません（ページ読み込み時の負荷なし）。"
-
-msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
-msgstr "インデックスから除外するタグ（カンマ区切りの ID またはスラッグ）"
-
-msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
-msgstr "これらのタグはインデックスや検索に使用されません（10,460件超のタグ向けに最適化）。"
-
-msgid "Comportamento e Testi della Tendina"
-msgstr "ドロップダウンの動作とテキスト"
-
-msgid "Numero massimo di risultati (1–50)"
-msgstr "最大表示件数（1〜50）"
-
-msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
-msgstr "既定: 20。SQLクエリの上限とドロップダウンの両方に適用されます。"
-
-msgid "Caratteri minimi per avviare la ricerca (1–5)"
-msgstr "検索を開始する最小文字数（1〜5）"
-
-msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
-msgstr "サーバーへリクエストを送信する前の最小入力文字数。"
-
-msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
-msgstr "入力デバウンス遅延（ミリ秒）"
-
-msgid "Testo suggerito nella barra di ricerca"
-msgstr "検索バーのプレースホルダー文言"
-
-msgid "Messaggio \"Nessun risultato\""
-msgstr "「結果なし」メッセージ"
-
-msgid "Testo \"Vedi tutti i risultati\""
-msgstr "「すべての結果を見る」テキスト"
-
-msgid "Cronologia ricerche utente"
-msgstr "ユーザーの検索履歴"
-
-msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
-msgstr "検索バー選択時にブラウザの最近の検索履歴を表示"
-
-msgid "Composizione a Segnaposto Universali (Token)"
-msgstr "汎用プレースホルダー構成（トークン）"
-
-msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
-msgstr "あらゆるショップ向けに各行や詳細パネルの表示構成をカスタマイズします。トークンをクリックして挿入でき、空の値の周囲の区切り文字は自動整理されます。"
-
-msgid "Segnaposto disponibili"
-msgstr "利用可能なトークン"
-
-msgid "Formato titolo risultato"
-msgstr "結果タイトルの形式"
-
-msgid "Formato riga metadati risultato"
-msgstr "結果メタデータ行の形式"
-
-msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
-msgstr "例: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:brand}\""
-
-msgid "Formato descrizione breve risultato"
-msgstr "結果の簡潔な説明の形式"
-
-msgid "Formato metadati Pannello Dettagli"
-msgstr "詳細パネルのメタデータ形式"
-
-msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
-msgstr "新しい {meta:field_name} トークンを使う場合は、タブ4でインデックスを更新してください。"
-
-msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
-msgstr "表示のみのフィルター（インデックスと検索は維持）"
-
-msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
-msgstr "タブ1とは異なり、これらの設定は検索対象から外さず、ドロップダウンと詳細パネル上の表示のみを非表示にします。"
-
-msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
-msgstr "表示時のみタグ接頭辞を非表示（例:「Artista: Vasco Rossi」を「Vasco Rossi」として表示）"
-
-msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
-msgstr "表示のみ非表示にするカテゴリー（カンマ区切りの ID またはスラッグ）"
-
-msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
-msgstr "これらのカテゴリーの商品は検索可能なままですが、ラベルは結果行や上部のグループには表示されません。"
-
-msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
-msgstr "表示のみ非表示にするタグ（カンマ区切りの ID またはスラッグ）"
-
-msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
-msgstr "これらのタグを持つ商品は検索可能なままですが、タグ自体はドロップダウンと詳細パネルに表示されません。"
-
-msgid "Elementi visibili e Gruppi nella lista risultati"
-msgstr "表示要素と検索結果グループ"
-
-msgid "Immagine miniatura"
-msgstr "サムネイル画像"
-
-msgid "Categorie per prodotto"
-msgstr "商品ごとのカテゴリー"
-
-msgid "Tag per prodotto"
-msgstr "商品ごとのタグ"
-
-msgid "Sezione Categorie in alto"
-msgstr "上部のカテゴリーセクション"
-
-msgid "Sezione Tag in alto"
-msgstr "上部のタグセクション"
-
-msgid "Prezzo"
-msgstr "価格"
-
-msgid "Pulsante azione"
-msgstr "アクションボタン"
-
-msgid "Limite caratteri descrizione breve"
-msgstr "簡潔な説明の文字数上限"
-
-msgid "Pannello Dettagli laterale e Pulsante Azione"
-msgstr "サイド詳細パネルとアクションボタン"
-
-msgid "Pannello Dettagli al passaggio del mouse"
-msgstr "ホバー時の詳細パネル"
-
-msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
-msgstr "結果にカーソルを合わせたときにサイド詳細パネルを表示"
-
-msgid "Selettore quantità (- / +)"
-msgstr "数量ステッパー (- / +)"
-
-msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
-msgstr "詳細パネルのボタン横に数量ステッパーを表示"
-
-msgid "Testo pulsante azione"
-msgstr "アクションボタンのテキスト"
-
-msgid "Comportamento pulsante azione"
-msgstr "アクションボタンの動作"
-
-msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
-msgstr "カートへ直接追加 (?add-to-cart=ID)"
-
-msgid "Collegamento diretto alla scheda prodotto"
-msgstr "商品ページへの直接リンク"
-
-msgid "Lingue Bacheca e Barra Pubblica"
-msgstr "管理画面とフロントエンドの言語"
-
-msgid "Lingua Bacheca del Plugin"
-msgstr "プラグイン管理画面の言語"
-
-msgid "Lingua Barra di Ricerca sul Sito"
-msgstr "サイト上の検索バーの言語"
-
-msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
-msgstr "管理画面とは独立して、サイト上のドロップダウンと結果ラベルの言語を選択します。"
-
-msgid "Aspetto, Dispositivi Mobili e Caricamento"
-msgstr "デザイン・モバイル・読み込み"
-
-msgid "Mostra pulsante Cerca"
-msgstr "検索ボタンを表示する"
-
-msgid "Visualizza il pulsante di invio all’interno della barra"
-msgstr "検索バー内に送信ボタンを表示します"
-
-msgid "Larghezza massima barra (px)"
-msgstr "検索バーの最大幅 (px)"
-
-msgid "0 = larghezza piena al 100% del contenitore."
-msgstr "0 = コンテナ幅100%。"
-
-msgid "Arrotondamento bordi (px)"
-msgstr "角丸の半径 (px)"
-
-msgid "Indicatore di caricamento"
-msgstr "読み込みインジケーター"
-
-msgid "Mostra rotellina animata durante il caricamento dei risultati"
-msgstr "結果の読み込み中にアニメーションスピナーを表示"
-
-msgid "Schermo intero mobile e Sfondo oscurato"
-msgstr "モバイル全画面表示と背景の暗転"
-
-msgid "Apri ricerca a schermo intero sui dispositivi mobili"
-msgstr "モバイル端末で検索を全画面表示"
-
-msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
-msgstr "検索ドロップダウンが開いている間、ページ背景を暗くする"
-
-msgid "Soglia schermo mobile (px)"
-msgstr "モバイル画面ブレークポイント (px)"
-
-msgid "Contenuto pulsante Cerca"
-msgstr "検索ボタンの表示内容"
-
-msgid "Icona lente predefinita"
-msgstr "既定の虫眼鏡アイコン"
-
-msgid "Immagine o logo personalizzato (Libreria Media)"
-msgstr "カスタム画像またはロゴ（メディアライブラリ）"
-
-msgid "Solo testo"
-msgstr "テキストのみ"
-
-msgid "Icona + Testo"
-msgstr "アイコン + テキスト"
-
-msgid "Testo pulsante Cerca"
-msgstr "検索ボタンのテキスト"
-
-msgid "Logo / Icona personalizzata"
-msgstr "カスタムロゴ・アイコン"
-
-msgid "Carica / Scegli logo pulsante"
-msgstr "ボタンロゴをアップロード / 選択"
-
-msgid "Animazione visiva"
-msgstr "ビジュアルアニメーション"
-
-msgid "Nessuna animazione"
-msgstr "アニメーションなし"
-
-msgid "Ingrandimento leggero al passaggio del cursore"
-msgstr "ホバー時に軽く拡大"
-
-msgid "Riflesso luminoso al passaggio del cursore"
-msgstr "ホバー時に光沢アニメーション"
-
-msgid "Espansione morbida della barra alla selezione"
-msgstr "フォーカス時に検索バーを滑らかに拡張"
-
-msgid "Tavolozza Colori"
-msgstr "カラーパレット"
-
-msgid "Chiaro"
-msgstr "ライト"
-
-msgid "Scuro"
-msgstr "ダーク"
-
-msgid "Sfondo barra ricerca"
-msgstr "検索バー背景色"
-
-msgid "Testo digitato nella barra"
-msgstr "検索バー内の入力文字色"
-
-msgid "Sfondo pulsante Cerca"
-msgstr "検索ボタンの背景"
-
-msgid "Sfondo pulsante Cerca al passaggio"
-msgstr "ホバー時の検索ボタン背景"
-
-msgid "Sfondo tendina risultati"
-msgstr "結果ドロップダウンの背景"
-
-msgid "Sfondo riga al passaggio"
-msgstr "行ホバー時の背景"
-
-msgid "Testo tendina risultati"
-msgstr "結果ドロップダウンの文字色"
-
-msgid "Evidenziazione parola cercata"
-msgstr "検索キーワードのハイライト"
-
-msgid "Colore bordi e divisori"
-msgstr "枠線と区切り線の色"
-
-msgid "Sfondo Pannello Dettagli"
-msgstr "詳細パネルの背景"
-
-msgid "Testo Pannello Dettagli"
-msgstr "詳細パネルの文字色"
-
-msgid "Sfondo pulsante azione"
-msgstr "アクションボタン背景色"
-
-msgid "Sfondo pulsante azione al passaggio"
-msgstr "ホバー時のアクションボタン背景"
-
-msgid "Anteprima Live in Bacheca"
-msgstr "管理画面ライブプレビュー"
-
-msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
-msgstr "色、枠線、検索ボタン、アニメーション、詳細パネルの変更に合わせてリアルタイムに更新されます。"
-
-msgid "CATEGORIE:"
-msgstr "カテゴリー:"
-
-msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
-msgstr "アクティブノイズキャンセリングとトラベルケース付きスタジオヘッドホン。"
-
-msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
-msgstr "クイック 302 リダイレクト（即時実行）"
-
-msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
-msgstr "完全一致キーワードに転送先URLを設定します。検索送信時に即座に302リダイレクトし、ドロップダウンにもクイックリンクが表示されます。"
-
-msgid "Parola chiave esatta"
-msgstr "完全一致キーワード"
-
-msgid "Indirizzo di destinazione"
-msgstr "転送先 URL"
-
-msgid "Azione"
-msgstr "操作"
-
-msgid "+ Aggiungi regola"
-msgstr "+ ルールを追加"
-
-msgid "Shortcode e Sostituzione Barra WooCommerce"
-msgstr "ショートコードと WooCommerce 検索バー置換"
-
-msgid "Shortcode"
-msgstr "ショートコード"
-
-msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
-msgstr "オプション属性: placeholder=\"...\" class=\"...\""
-
-msgid "Sostituisci barra WooCommerce"
-msgstr "WooCommerce 検索バーを置換"
-
-msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
-msgstr "WooCommerce 標準の検索バーを自動的に置き換える"
-
-msgid "Prodotti per blocco di indicizzazione (25–500)"
-msgstr "インデックス処理のバッチ件数（25〜500）"
-
-msgid "Applica valore consigliato (%d)"
-msgstr "推奨値を適用 (%d)"
-
-msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
-msgstr "PHP メモリ上限、最大実行時間、商品数から自動算出されますが、手動で変更できます。"
-
-msgid "Risorse Server e Calibrazione Lotti"
-msgstr "サーバーリソースとバッチ最適化"
-
-msgid "Limite memoria PHP"
-msgstr "PHP メモリ上限"
-
-msgid "Tempo massimo esecuzione"
-msgstr "最大実行時間"
-
-msgid "Versione PHP"
-msgstr "PHP バージョン"
-
-msgid "Blocco sicuro consigliato"
-msgstr "推奨安全バッチサイズ"
-
-msgid "prodotti"
-msgstr "件"
-
-msgid "Stato Tabella Indice e Indicizzazione a Lotti"
-msgstr "インデックステーブル状況とバッチ処理"
-
-msgid "Prodotti Pubblicati"
-msgstr "公開済み商品数"
-
-msgid "Prodotti Indicizzati"
-msgstr "インデックス済み商品数"
-
-msgid "Dimensione Tabella"
-msgstr "テーブルサイズ"
-
-msgid "Ultimo aggiornamento"
-msgstr "最終更新日時"
-
-msgid "Mai"
-msgstr "未実行"
-
-msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
-msgstr "開始前にインデックスを完全に空にする（フィールドや除外設定の変更後に推奨）"
-
-msgid "Indicizza / Aggiorna catalogo"
-msgstr "カタログをインデックス / 更新"
-
-msgid "Pausa"
+#: includes/class-filswc-admin.php:162
+#: includes/class-filswc-admin.php:1728
+msgid "Pause"
 msgstr "一時停止"
 
-msgid "Annulla"
-msgstr "キャンセル"
-
-msgid "Rimuovi righe orfane"
-msgstr "孤立行をクリーンアップ"
-
-msgid "Pronto per l’indicizzazione."
-msgstr "インデックス作成の準備完了。"
-
-msgid "Statistiche di Ricerca e Parole Critiche"
-msgstr "検索統計とヒット0件のキーワード"
-
-msgid "Esporta CSV"
-msgstr "CSV エクスポート"
-
-msgid "Azzera statistiche"
-msgstr "統計をリセット"
-
-msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
-msgstr "専用テーブル wp_filswc_analytics への検索統計記録を有効化"
-
-msgid "Ricerche nella tendina"
-msgstr "ドロップダウン検索数"
-
-msgid "Ricerche da pagina risultati"
-msgstr "検索送信数"
-
-msgid "% Ricerche con risultati"
-msgstr "ヒット率 (%)"
-
-msgid "Ricerche critiche senza risultati"
-msgstr "結果0件の重要クエリ"
-
-msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
-msgstr "商品が0件だった検索語句。タブ1で類義語を追加するのに役立ちます。"
-
-msgid "Nessuna ricerca critica registrata finora."
-msgstr "ヒット0件のクエリはまだ記録されていません。"
-
-msgid "Parola cercata"
-msgstr "検索キーワード"
-
-msgid "Ripetizioni (0 risultati)"
-msgstr "回数（0件）"
-
-msgid "Ultima ricerca"
-msgstr "最終検索日時"
-
-msgid "Ricerche più frequenti (Tendina)"
-msgstr "人気検索ワード（ドロップダウン）"
-
-msgid "Nessun dato disponibile."
-msgstr "データはまだありません。"
-
-msgid "Ricerche"
-msgstr "検索数"
-
-msgid "Risultati"
-msgstr "結果数"
-
-msgid "Ricerche più frequenti (Invio Modulo)"
-msgstr "人気検索ワード（送信）"
-
-msgid "Salva tutte le impostazioni"
-msgstr "すべての設定を保存"
-
-msgid "Ripristina predefiniti"
-msgstr "初期設定に戻す"
-
-msgid "Automatico (lingua del sito WordPress)"
-msgstr "自動（WordPress のサイト言語）"
-
-msgid "Illimitata (-1)"
-msgstr "無制限 (-1)"
-
-msgid "Illimitato (0 s)"
-msgstr "無制限 (0 秒)"
-
-msgid "Ricerca in corso..."
-msgstr "検索中..."
-
-msgid "Errore temporaneo nella ricerca. Riprova."
-msgstr "一時的な検索エラーが発生しました。再試行してください。"
-
-msgid "Vai alla categoria dedicata"
-msgstr "専用カテゴリーへ移動"
-
-msgid "Apri collegamento"
-msgstr "リンクを開く"
-
-msgid "SKU:"
-msgstr "SKU:"
-
-msgid "Categorie:"
-msgstr "カテゴリー:"
-
-msgid "Tag:"
-msgstr "タグ:"
-
-msgid "CATEGORIE"
-msgstr "カテゴリー"
-
-msgid "TAG"
-msgstr "タグ"
-
-msgid "PRODOTTI"
-msgstr "商品"
-
-msgid "Ricerche recenti"
-msgstr "最近の検索"
-
-msgid "Cancella"
-msgstr "クリア"
-
-msgid "Chiudi"
-msgstr "閉じる"
-
-msgid "Cerca prodotti"
-msgstr "商品を検索"
-
-msgid "Pulisci ricerca"
-msgstr "検索をクリア"
-
-msgid "Risultati ricerca"
-msgstr "検索結果"
-
-msgid "Altezza massima tendina e Pannello Dettagli (px)"
-msgstr "ドロップダウンと詳細パネルの最大高さ (px)"
-
-msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
-msgstr "既定値: 450 px（範囲 220〜900 px）。内部スクロールが始まるまでの最大高さを設定します。"
-
-msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
-msgstr "画像のフィット方法（サムネイル・詳細パネル）"
-
-msgid "Ritaglia e riempi il riquadro (cover)"
-msgstr "枠に合わせてトリミングして埋める (cover)"
-
-msgid "Immagine intera senza tagli per formati rettangolari (contain)"
-msgstr "長方形画像向けに切り抜きなしで全体を表示 (contain)"
-
-msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
-msgstr "ジャケット画像や長方形の画像を切り抜かずに表示したい場合は「contain」を選択してください。"
-
-msgid "Modalità anteprima"
-msgstr "プレビュー表示"
-
-msgid "Desktop"
-msgstr "デスクトップ"
-
-msgid "Mobile"
-msgstr "モバイル"
-
-msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
-msgstr "色、角丸、ドロップダウンの高さ、画像フォーマット、検索ボタン、詳細パネルの変更に応じてリアルタイムで更新されます。"
-
-msgid "Campi rilevati dal campione:"
-msgstr "サンプルから検出されたフィールド:"
-
-msgid "Cerca o seleziona..."
-msgstr "検索または選択..."
-
-msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
-msgstr "全タクソノミーから用語を検索するには入力してください（最大30件）..."
-
-msgid "Nessuna opzione corrispondente."
-msgstr "一致するオプションがありません。"
-
-msgid "Aggiungi"
-msgstr "追加"
-
-msgid "Nuovo prefisso (es. Artista:) e premi Invio"
-msgstr "新しい接頭辞（例: アーティスト:）を入力してEnter"
-
-msgid "Sposta prima"
-msgstr "前へ移動"
-
-msgid "Sposta dopo"
-msgstr "後ろへ移動"
-
-msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
-msgstr "プレースホルダー（{title}, {tax:...}, {meta:...}）を検索して選択中の項目に挿入..."
-
-msgid "Inserimento nel campo:"
-msgstr "挿入先フィールド:"
-
-msgid "Aggiungi chiave meta:"
-msgstr "メタキーを追加:"
-
-msgid "Elementi Risultato"
-msgstr "検索結果の要素"
-
-msgid "Sezioni in Alto (Gruppi)"
-msgstr "上部グループセクション"
-
-msgid "Tassonomie e Attributi nei Metadati"
-msgstr "メタデータ内のタクソノミーと属性"
-
-msgid "Sezione %s in alto"
-msgstr "上部の %s セクション"
-
-msgid "Campi Base"
-msgstr "基本フィールド"
-
-msgid "Tassonomie Prodotto"
-msgstr "商品タクソノミー"
-
-msgid "Attributi Prodotto"
-msgstr "商品属性"
-
-msgid "Campi Meta / ACF"
-msgstr "メタ / ACF フィールド"
-
-msgid "Campo Meta / ACF personalizzato"
-msgstr "カスタムメタ / ACF フィールド"
-
-msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
-msgstr "FULLTEXT検索に含める基本フィールド、商品タクソノミー、pa_*属性、カスタムフィールドを選択します。ボックス内をクリックして入力すると絞り込み追加できます。"
-
-msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
-msgstr "10万点以上のカタログではページ読込時にメタキーをスキャンしません。上のボタンで最新500件をサンプリングするか、カスタムキーを入力してください。"
-
-msgid "Prefissi tag per ricerca e ordine di priorità"
-msgstr "検索および表示優先順位用のタグ接頭辞"
-
-msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
-msgstr "完全なタグとコロン以降の整形済み値の両方をインデックス化します。チップの矢印で表示優先順（各グループ内はアルファベット順）を設定できます。"
-
-msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
-msgstr "カテゴリー、タグ、ブランド、タクソノミー、フィールド、属性を検索してインデックスから除外します（最大30件/回で1万以上のタグでも高速動作）。"
-
-msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
-msgstr "各行と詳細パネルのテキスト構成を自由にカスタマイズできます。下の4つのフィールドから1つを選び、検索可能なドロップダウンからプレースホルダーをカーソル位置に挿入します。"
-
-msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
-msgstr "例: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
-
-msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
-msgstr "新しい {meta:field_name}、{tax:...}、{attr:...} プレースホルダーを使用する場合は、タブ4でインデックスを更新してください。"
-
-msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
-msgstr "タブ1とは異なり、これらの設定は検索対象から外さずにドロップダウンと詳細パネルでの表示のみを非表示にします。"
-
-msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
-msgstr "各商品に表示する要素と、ドロップダウン上部に表示するグループセクション（カテゴリー、タグ、ブランド、その他タクソノミー）を選択します。"
-
-msgid "Tutti gli attributi (pa_*)"
-msgstr "すべての属性 (pa_*)"
-
-msgid "Tutti i campi personalizzati selezionati"
-msgstr "選択されたすべてのカスタムフィールド"
-
-msgid "Riprendi"
+#: includes/class-filswc-admin.php:163
+msgid "Resume"
 msgstr "再開"
 
-msgid "Righe orfane rimosse:"
+#: includes/class-filswc-admin.php:164
+msgid "Orphan rows removed:"
 msgstr "削除された孤立行:"
 
-msgid "Opzioni"
+#: includes/class-filswc-admin.php:165
+msgid "Temporary batch error, retrying..."
+msgstr "バッチ処理の一時エラーです。再試行しています..."
+
+#: includes/class-filswc-admin.php:166
+msgid "Network error during request."
+msgstr "リクエスト中にネットワークエラーが発生しました。"
+
+#: includes/class-filswc-admin.php:167
+msgid "Removing orphan rows..."
+msgstr "孤立行を削除中..."
+
+#: includes/class-filswc-admin.php:168
+msgid "Truncate the index table before rebuilding the entire catalog?"
+msgstr "カタログ全体を再構築する前にインデックステーブルを空にしますか？"
+
+#: includes/class-filswc-admin.php:169
+msgid "Reset all collected search analytics?"
+msgstr "収集されたすべての検索アナリティクスをリセットしますか？"
+
+#: includes/class-filswc-admin.php:170
+msgid "Select icon or logo for the Search button"
+msgstr "検索ボタンのアイコンまたはロゴを選択"
+
+#: includes/class-filswc-admin.php:171
+msgid "Use image"
+msgstr "画像を使用"
+
+#: includes/class-filswc-admin.php:172
+#: includes/class-filswc-admin.php:1421
+#: includes/class-filswc-admin.php:1604
+msgid "Remove"
+msgstr "削除"
+
+#: includes/class-filswc-admin.php:173
+#: includes/class-filswc-admin.php:1598
+msgid "e.g. sale"
+msgstr "例: セール"
+
+#: includes/class-filswc-admin.php:174
+#: includes/class-filswc-admin.php:1601
+msgid "e.g. /category/electronics/"
+msgstr "例: /category/electronics/"
+
+#: includes/class-filswc-admin.php:175
+msgid "Sampling products..."
+msgstr "商品をサンプリング中..."
+
+#: includes/class-filswc-admin.php:176
+msgid "No public custom fields found in the sample."
+msgstr "サンプルに公開カスタムフィールドが見つかりませんでした。"
+
+#: includes/class-filswc-admin.php:177
+msgid "Error while detecting custom fields."
+msgstr "カスタムフィールドの検出中にエラーが発生しました。"
+
+#: includes/class-filswc-admin.php:178
+msgid "Fields detected from sample:"
+msgstr "サンプルから検出されたフィールド:"
+
+#: includes/class-filswc-admin.php:179
+#: includes/class-filswc-admin.php:1712
+msgid "Never"
+msgstr "未実行"
+
+#: includes/class-filswc-admin.php:180
+msgid "Search or select..."
+msgstr "検索または選択..."
+
+#: includes/class-filswc-admin.php:181
+msgid "Type to search terms across all taxonomies (max 30 results)..."
+msgstr "全タクソノミーから用語を検索するには入力してください（最大30件）..."
+
+#: includes/class-filswc-admin.php:182
+#: includes/class-filswc-shortcode.php:160
+msgid "Searching..."
+msgstr "検索中..."
+
+#: includes/class-filswc-admin.php:183
+msgid "No matching options."
+msgstr "一致するオプションがありません。"
+
+#: includes/class-filswc-admin.php:184
+msgid "Add"
+msgstr "追加"
+
+#: includes/class-filswc-admin.php:185
+msgid "New prefix (e.g. Brand:) and press Enter"
+msgstr "新しい接頭辞（例：ブランド:）を入力して Enter を押す"
+
+#: includes/class-filswc-admin.php:186
+msgid "Move before"
+msgstr "前に移動"
+
+#: includes/class-filswc-admin.php:187
+msgid "Move after"
+msgstr "後に移動"
+
+#: includes/class-filswc-admin.php:188
+msgid "Search placeholders ({title}, {tax:...}, {meta:...}) to insert into the active field..."
+msgstr "アクティブなフィールドに挿入するプレースホルダー ({title}, {tax:...}, {meta:...}) を検索..."
+
+#: includes/class-filswc-admin.php:189
+msgid "Inserting into field:"
+msgstr "挿入先フィールド:"
+
+#: includes/class-filswc-admin.php:190
+msgid "Add meta key:"
+msgstr "メタキーを追加:"
+
+#: includes/class-filswc-admin.php:191
+msgid "Options"
 msgstr "オプション"
 
-msgid "Personalizzato"
+#: includes/class-filswc-admin.php:192
+msgid "Custom"
 msgstr "カスタム"
 
-msgid "Segnaposto"
+#: includes/class-filswc-admin.php:193
+msgid "Placeholders"
 msgstr "プレースホルダー"
 
+#: includes/class-filswc-admin.php:194
+#: includes/class-filswc-admin.php:815
+#: includes/class-filswc-admin.php:823
+#: includes/class-filswc-indexer.php:425
+#: includes/class-filswc-indexer.php:442
+#: includes/class-filswc-indexer.php:462
+msgid "Meta / ACF Fields"
+msgstr "メタ / ACF フィールド"
+
+#: includes/class-filswc-admin.php:195
+#: includes/class-filswc-admin.php:636
+#: includes/class-filswc-indexer.php:1685
 msgid "Post Meta"
 msgstr "投稿メタ"
 
-msgid "es:"
+#: includes/class-filswc-admin.php:196
+#: includes/class-filswc-admin.php:631
+#: includes/class-filswc-indexer.php:437
+msgid "e.g.:"
 msgstr "例:"
 
-msgid "Testi predefiniti della lingua applicati ai campi."
+#: includes/class-filswc-admin.php:200
+msgid "Language default texts applied to fields."
 msgstr "選択した言語のデフォルトテキストをフィールドに適用しました。"
 
-msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+#: includes/class-filswc-admin.php:201
+#: includes/class-filswc-admin.php:1827
+msgid "All"
+msgstr "すべて"
+
+#: includes/class-filswc-admin.php:202
+#: includes/class-filswc-admin.php:1830
+msgid "Zero results only"
+msgstr "0件の結果のみ"
+
+#: includes/class-filswc-admin.php:203
+#: includes/class-filswc-admin.php:1865
+#: includes/class-filswc-admin.php:1899
+msgid "No zero-result searches in this table."
+msgstr "このテーブルには0件の結果の検索はありません。"
+
+#: includes/class-filswc-admin.php:214
+#: includes/class-filswc-admin.php:252
+#: includes/class-filswc-admin.php:278
+#: includes/class-filswc-admin.php:319
+#: includes/class-filswc-admin.php:339
+#: includes/class-filswc-admin.php:359
+#: includes/class-filswc-analytics.php:278
+#: includes/class-filswc-analytics.php:352
+msgid "Insufficient permissions."
+msgstr "権限が不足しています。"
+
+#: includes/class-filswc-admin.php:652
+msgid "Saved"
+msgstr "保存済み"
+
+#: includes/class-filswc-admin.php:686
+msgid "Result Elements"
+msgstr "検索結果の要素"
+
+#: includes/class-filswc-admin.php:687
+msgid "Top Sections (Groups)"
+msgstr "上部グループセクション"
+
+#: includes/class-filswc-admin.php:688
+msgid "Taxonomies & Attributes in Metadata"
+msgstr "メタデータ内のタクソノミーと属性"
+
+#: includes/class-filswc-admin.php:691
+msgid "Thumbnail image"
+msgstr "サムネイル画像"
+
+#: includes/class-filswc-admin.php:692
+msgid "Categories per product"
+msgstr "商品ごとのカテゴリー"
+
+#: includes/class-filswc-admin.php:693
+msgid "Tags per product"
+msgstr "商品ごとのタグ"
+
+#: includes/class-filswc-admin.php:694
+#: includes/class-filswc-admin.php:749
+#: includes/class-filswc-admin.php:768
+#: includes/class-filswc-indexer.php:374
+msgid "Short description"
+msgstr "簡潔な説明"
+
+#: includes/class-filswc-admin.php:695
+#: includes/class-filswc-admin.php:747
+#: includes/class-filswc-admin.php:767
+#: includes/class-filswc-indexer.php:386
+msgid "Price"
+msgstr "価格"
+
+#: includes/class-filswc-admin.php:696
+#: includes/class-filswc-admin.php:748
+#: includes/class-filswc-admin.php:766
+#: includes/class-filswc-indexer.php:380
+msgid "SKU"
+msgstr "SKU"
+
+#: includes/class-filswc-admin.php:697
+#: includes/class-filswc-admin.php:752
+msgid "Action button"
+msgstr "アクションボタン"
+
+#: includes/class-filswc-admin.php:698
+msgid "Top Categories section"
+msgstr "上部のカテゴリーセクション"
+
+#: includes/class-filswc-admin.php:699
+msgid "Top Tags section"
+msgstr "上部のタグセクション"
+
+#. translators: %s: taxonomy label
+#: includes/class-filswc-admin.php:708
+#, php-format
+msgid "Top %s section"
+msgstr "上部の %s セクション"
+
+#: includes/class-filswc-admin.php:744
+msgid "Details Panel Elements"
+msgstr "詳細パネルの要素"
+
+#: includes/class-filswc-admin.php:746
+msgid "Product image"
+msgstr "商品画像"
+
+#: includes/class-filswc-admin.php:750
+msgid "Categories"
+msgstr "カテゴリー"
+
+#: includes/class-filswc-admin.php:751
+msgid "Tags"
+msgstr "タグ"
+
+#: includes/class-filswc-admin.php:753
+msgid "Quantity selector (- / +)"
+msgstr "数量セレクター (- / +)"
+
+#: includes/class-filswc-admin.php:765
+#: includes/class-filswc-indexer.php:362
+msgid "Product title"
+msgstr "商品名"
+
+#: includes/class-filswc-admin.php:765
+#: includes/class-filswc-admin.php:766
+#: includes/class-filswc-admin.php:767
+#: includes/class-filswc-admin.php:768
+#: includes/class-filswc-indexer.php:364
+#: includes/class-filswc-indexer.php:370
+#: includes/class-filswc-indexer.php:376
+#: includes/class-filswc-indexer.php:382
+#: includes/class-filswc-indexer.php:388
+msgid "Base Fields"
+msgstr "基本フィールド"
+
+#: includes/class-filswc-admin.php:769
+msgid "Product categories"
+msgstr "商品カテゴリー"
+
+#: includes/class-filswc-admin.php:769
+#: includes/class-filswc-admin.php:770
+#: includes/class-filswc-admin.php:801
+#: includes/class-filswc-indexer.php:415
+msgid "Product Taxonomies"
+msgstr "商品タクソノミー"
+
+#: includes/class-filswc-admin.php:770
+msgid "Product tags"
+msgstr "商品タグ"
+
+#: includes/class-filswc-admin.php:789
+#: includes/class-filswc-indexer.php:398
+#: includes/class-filswc-indexer.php:408
+msgid "Product Attributes"
+msgstr "商品属性"
+
+#: includes/class-filswc-admin.php:822
+msgid "Custom Meta / ACF field"
+msgstr "カスタムメタ / ACF フィールド"
+
+#: includes/class-filswc-admin.php:850
+msgid "You do not have permission to access this page."
+msgstr "このページにアクセスする権限がありません。"
+
+#: includes/class-filswc-admin.php:894
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+#: includes/class-filswc-admin.php:896
+msgid "MySQL 8 / InnoDB FULLTEXT search engine with a dedicated index table for high-volume WooCommerce catalogs."
+msgstr "大容量のWooCommerceカタログ向けの専用インデックステーブルを備えたMySQL 8 / InnoDB FULLTEXT検索エンジン。"
+
+#: includes/class-filswc-admin.php:901
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+#: includes/class-filswc-admin.php:907
+msgid "Search analytics reset."
+msgstr "検索アナリティクスをリセットしました。"
+
+#: includes/class-filswc-admin.php:913
+msgid "1. Search & Index"
+msgstr "1. 検索とインデックス"
+
+#: includes/class-filswc-admin.php:916
+msgid "2. Dropdown & Details Panel"
+msgstr "2. ドロップダウンと詳細パネル"
+
+#: includes/class-filswc-admin.php:919
+msgid "3. Appearance, Language & Layout"
+msgstr "3. 外観・言語・レイアウト"
+
+#: includes/class-filswc-admin.php:922
+msgid "4. Redirects & Indexing"
+msgstr "4. リダイレクトとインデックス"
+
+#: includes/class-filswc-admin.php:925
+msgid "5. Search Analytics"
+msgstr "5. 検索統計"
+
+#: includes/class-filswc-admin.php:937
+msgid "Fields included in search (FULLTEXT index)"
+msgstr "検索対象フィールド（FULLTEXT インデックス）"
+
+#: includes/class-filswc-admin.php:939
+msgid "Choose base fields, product taxonomies, pa_* attributes, and custom fields included in FULLTEXT search. Click inside the box and type to filter and add."
+msgstr "FULLTEXT検索に含める基本フィールド、商品タクソノミー、pa_*属性、カスタムフィールドを選択します。ボックスをクリックして入力し、絞り込んで追加してください。"
+
+#: includes/class-filswc-admin.php:946
+msgid "Typo tolerance & Synonyms"
+msgstr "スペルミス許容と類義語"
+
+#: includes/class-filswc-admin.php:949
+msgid "Fuzzy matching (error tolerance)"
+msgstr "あいまい検索（入力ミス許容）"
+
+#: includes/class-filswc-admin.php:952
+msgid "Disabled (exact match only)"
+msgstr "無効（完全一致のみ）"
+
+#: includes/class-filswc-admin.php:953
+msgid "Moderate (tolerates 1-2 typos)"
+msgstr "中程度（1〜2文字の誤入力を許容）"
+
+#: includes/class-filswc-admin.php:954
+msgid "High (tolerates more spelling variants)"
+msgstr "高（より多くの表記揺れを許容）"
+
+#: includes/class-filswc-admin.php:956
+msgid "Automatically kicks in when an exact search returns no results."
+msgstr "完全一致検索で結果が見つからない場合に自動的に有効になります。"
+
+#: includes/class-filswc-admin.php:960
+msgid "Custom synonyms (1 group per line)"
+msgstr "カスタム類義語（1行につき1グループ）"
+
+#: includes/class-filswc-admin.php:962
+msgid "headphones, earbuds, headset\nshoes, sneakers, footwear\nphone, smartphone, mobile"
+msgstr "ヘッドホン, イヤホン, ヘッドセット\n靴, スニーカー, シューズ\n電話, スマートフォン, スマホ"
+
+#: includes/class-filswc-admin.php:963
+msgid "Enter equivalent terms separated by commas, one group per line."
+msgstr "同義語をカンマ区切りで1行につき1グループ入力してください。"
+
+#: includes/class-filswc-admin.php:970
+msgid "Field Relevance Weights (Weighted search)"
+msgstr "フィールド関連度ウェイト（重み付け検索）"
+
+#: includes/class-filswc-admin.php:972
+msgid "Assign a weight from 0 to 50 to prioritize results matching higher-value fields (e.g., Title or SKU before short description)."
+msgstr "0〜50の重みを割り当てて、重要度の高いフィールド（例：短い説明よりタイトルやSKU）に一致する結果を優先します。"
+
+#: includes/class-filswc-admin.php:976
+msgid "Product title weight"
+msgstr "商品タイトルの重み"
+
+#: includes/class-filswc-admin.php:980
+msgid "SKU weight"
+msgstr "SKUの重み"
+
+#: includes/class-filswc-admin.php:984
+msgid "Tags & taxonomies weight"
+msgstr "タグとタクソノミーの重み"
+
+#: includes/class-filswc-admin.php:988
+msgid "Categories weight"
+msgstr "カテゴリーの重み"
+
+#: includes/class-filswc-admin.php:992
+msgid "Short description weight"
+msgstr "短い説明の重み"
+
+#: includes/class-filswc-admin.php:996
+msgid "Full description weight"
+msgstr "詳細説明の重み"
+
+#: includes/class-filswc-admin.php:1000
+msgid "Meta fields / attributes weight"
+msgstr "メタフィールド / 属性の重み"
+
+#: includes/class-filswc-admin.php:1007
+msgid "Additional WordPress content (optional)"
+msgstr "追加のWordPressコンテンツ（任意）"
+
+#: includes/class-filswc-admin.php:1009
+msgid "Show published posts and pages at the bottom of the dropdown via a separate lightweight query (up to 4 per section), without bloating the product index table."
+msgstr "商品インデックステーブルを肥大化させず、別の軽量クエリでドロップダウン下部に公開済みの投稿と固定ページを表示します（各セクション最大4件）。"
+
+#: includes/class-filswc-admin.php:1014
+msgid "Show blog posts in results"
+msgstr "検索結果にブログ投稿を表示"
+
+#: includes/class-filswc-admin.php:1018
+msgid "Show informational pages in results"
+msgstr "結果に固定ページを表示する"
+
+#: includes/class-filswc-admin.php:1025
+msgid "Custom fields (ACF / meta) & Universal prefixes"
 msgstr "カスタムフィールド (ACF / meta) と汎用プレフィックス"
 
-msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
-msgstr "検索と表示優先順のための汎用プレフィックス（全タクソノミー・属性・メタ）"
+#: includes/class-filswc-admin.php:1027
+msgid "Detect custom fields (on demand)"
+msgstr "カスタムフィールドを検出（オンデマンド）"
 
-msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
-msgstr "カテゴリー、タグ、カスタムタクソノミー、pa_* 属性、メタ/ACFフィールドに適用：フル値とコロン以降のクリーン値を両方インデックスし、表示優先順（各グループ内は五十音/アルファベット順）を決定します。"
+#: includes/class-filswc-admin.php:1031
+msgid "For catalogs with 100,000+ products, meta fields are not scanned on page load. Click the button above to sample the latest 500 products (with sample values) or type a custom key."
+msgstr "10万点以上の商品カタログでは、ページ読み込み時にメタフィールドをスキャンしません。上のボタンをクリックして最新500商品をサンプリング（サンプル値付き）するか、カスタムキーを入力してください。"
 
-msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
-msgstr "タグ・カテゴリー・タクソノミー・属性・メタの表示時のみプレフィックスを隠す（例：「Artist: Vasco Rossi」ではなく「Vasco Rossi」を表示）"
+#: includes/class-filswc-admin.php:1040
+msgid "Manual searchable meta keys (comma-separated)"
+msgstr "検索可能な手動メタキー（カンマ区切り）"
 
-msgid "Applica testi predefiniti della lingua"
+#: includes/class-filswc-admin.php:1043
+msgid "e.g. ean_code, manufacturer_brand, shade"
+msgstr "例: ean_code, manufacturer_brand, shade"
+
+#: includes/class-filswc-admin.php:1048
+msgid "Universal prefixes for search & priority order (all taxonomies, attributes, and meta)"
+msgstr "検索と優先順位のユニバーサル接頭辞（全タクソノミー・属性・メタ）"
+
+#: includes/class-filswc-admin.php:1054
+msgid "Applied to categories, tags, custom taxonomies, pa_* attributes, and meta/ACF fields: indexes both the full value and the cleaned portion after the colon, and defines display priority order (alphabetically within each group)."
+msgstr "カテゴリー、タグ、カスタムタクソノミー、pa_*属性、meta/ACFフィールドに適用：完全な値とコロン後の整形済み値の両方をインデックス化し、表示優先順位（各グループ内はアルファベット順）を定義します。"
+
+#: includes/class-filswc-admin.php:1062
+msgid "Excluded from index (not indexed or searchable)"
+msgstr "インデックスから除外（検索対象外）"
+
+#: includes/class-filswc-admin.php:1066
+msgid "Exclude out-of-stock products from results"
+msgstr "在庫切れ商品を検索結果から除外"
+
+#: includes/class-filswc-admin.php:1070
+msgid "Search and exclude categories, tags, brands, taxonomies, fields, or attributes from indexing. Queries up to 30 terms at a time to stay instant on catalogs with 10,460+ tags."
+msgstr "カテゴリー、タグ、ブランド、タクソノミー、フィールド、属性を検索してインデックスから除外します。10,460以上のタグでも高速動作するよう1回最大30件ずつ取得します。"
+
+#: includes/class-filswc-admin.php:1080
+msgid "Dropdown Behavior & Texts"
+msgstr "ドロップダウンの動作とテキスト"
+
+#: includes/class-filswc-admin.php:1083
+msgid "Maximum results (1–50)"
+msgstr "最大表示件数（1〜50）"
+
+#: includes/class-filswc-admin.php:1086
+msgid "Default: 20. Applied to both the SQL query limit and the visual dropdown."
+msgstr "デフォルト: 20。SQLクエリの上限とドロップダウン表示の両方に適用されます。"
+
+#: includes/class-filswc-admin.php:1090
+msgid "Max dropdown & Details Panel height (px)"
+msgstr "ドロップダウン・詳細パネルの最大高さ (px)"
+
+#: includes/class-filswc-admin.php:1093
+msgid "Default: 450 px (range 220–900 px). Controls the maximum height before internal scrolling."
+msgstr "デフォルト: 450 px（範囲 220〜900 px）。内部スクロールが始まる最大高さを制御します。"
+
+#: includes/class-filswc-admin.php:1097
+msgid "Minimum characters to trigger search (1–5)"
+msgstr "検索を開始する最小文字数 (1–5)"
+
+#: includes/class-filswc-admin.php:1100
+msgid "Minimum number of characters typed before sending a request to the server."
+msgstr "サーバーにリクエストを送信する前に入力する最小文字数。"
+
+#: includes/class-filswc-admin.php:1104
+msgid "Typing debounce in ms (delay before search)"
+msgstr "入力デバウンス（検索前の遅延 ms）"
+
+#: includes/class-filswc-admin.php:1107
+msgid "Recommended: 120–150 ms (0 ms = instant search). Values below 100 ms increase server requests on large catalogs."
+msgstr "推奨: 120–150 ms（0 ms = 即時検索）。100 ms 未満の値は、大規模カタログでサーバーへのリクエストが増加します。"
+
+#: includes/class-filswc-admin.php:1111
+msgid "Search bar placeholder text"
+msgstr "検索バーのプレースホルダー文言"
+
+#: includes/class-filswc-admin.php:1113
+msgid "Search the product catalog..."
+msgstr "商品カタログを検索..."
+
+#: includes/class-filswc-admin.php:1117
+msgid "\"No results\" message"
+msgstr "「結果なし」メッセージ"
+
+#: includes/class-filswc-admin.php:1123
+msgid "\"View all results\" text"
+msgstr "「すべての結果を見る」テキスト"
+
+#: includes/class-filswc-admin.php:1129
+msgid "User search history"
+msgstr "ユーザーの検索履歴"
+
+#: includes/class-filswc-admin.php:1133
+msgid "Show recent searches saved in the browser when the bar is focused"
+msgstr "バーにフォーカスした際にブラウザに保存された最近の検索を表示"
+
+#: includes/class-filswc-admin.php:1141
+msgid "Universal Token Composition"
+msgstr "ユニバーサルプレースホルダー構成"
+
+#: includes/class-filswc-admin.php:1143
+msgid "Customize exactly how text is composed in each row and in the Details Panel for any store type. Select one of the 4 fields below first, then pick a token from the searchable dropdown to insert it at the cursor."
+msgstr "あらゆるストア向けに各行と詳細パネルのテキスト構成を細かくカスタマイズできます。まず下の4つのフィールドから1つを選び、検索可能なドロップダウンからプレースホルダーをカーソル位置に挿入してください。"
+
+#: includes/class-filswc-admin.php:1148
+#: includes/class-filswc-admin.php:1150
+msgid "Result title format"
+msgstr "結果タイトルの形式"
+
+#: includes/class-filswc-admin.php:1154
+#: includes/class-filswc-admin.php:1156
+msgid "Result metadata row format"
+msgstr "結果メタデータ行の形式"
+
+#: includes/class-filswc-admin.php:1157
+msgid "Examples: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
+msgstr "例: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
+
+#: includes/class-filswc-admin.php:1161
+#: includes/class-filswc-admin.php:1163
+msgid "Result short description format"
+msgstr "結果の短い説明の形式"
+
+#: includes/class-filswc-admin.php:1167
+#: includes/class-filswc-admin.php:1169
+msgid "Details Panel metadata format"
+msgstr "詳細パネルのメタデータ形式"
+
+#: includes/class-filswc-admin.php:1170
+msgid "If you use new {meta:field_name}, {tax:...}, or {attr:...} tokens, rebuild the index in Tab 4 to store them in the table."
+msgstr "新しい {meta:field_name}、{tax:...}、{attr:...} プレースホルダーを使用する場合は、タブ4でインデックスを再構築してテーブルに保存してください。"
+
+#: includes/class-filswc-admin.php:1177
+msgid "Visual-only filters (remain indexed and searchable)"
+msgstr "表示専用フィルター（インデックスと検索には残ります）"
+
+#: includes/class-filswc-admin.php:1179
+msgid "Unlike Tab 1, these options hide prefixes, taxonomies, categories, tags, or fields only visually in the dropdown and Details Panel, keeping them fully active in search."
+msgstr "タブ1とは異なり、これらのオプションはドロップダウンと詳細パネル上の表示のみを隠し、検索対象としては完全に有効なまま維持します。"
+
+#: includes/class-filswc-admin.php:1184
+msgid "Hide prefixes visually only on tags, categories, taxonomies, attributes, and meta (e.g., show \"Acme\" instead of \"Brand: Acme\")"
+msgstr "タグ、カテゴリー、タクソノミー、属性、メタの接頭辞を表示上のみ隠す（例：「ブランド: Acme」ではなく「Acme」を表示）"
+
+#: includes/class-filswc-admin.php:1192
+msgid "Main Dropdown (Results List)"
+msgstr "メインドロップダウン（検索結果リスト）"
+
+#: includes/class-filswc-admin.php:1194
+msgid "Independently configure visible elements, top sections, and thumbnail appearance in the results list on the left."
+msgstr "左側の結果リストの表示要素、上部セクション、サムネイルの外観を独立して設定します。"
+
+#: includes/class-filswc-admin.php:1200
+msgid "List thumbnail fit"
+msgstr "リストサムネイルのフィット方法"
+
+#: includes/class-filswc-admin.php:1204
+#: includes/class-filswc-admin.php:1258
+msgid "Crop and fill box (cover)"
+msgstr "切り抜いて枠を埋める (cover)"
+
+#: includes/class-filswc-admin.php:1207
+#: includes/class-filswc-admin.php:1255
+msgid "Full image without cropping (contain)"
+msgstr "切り抜きなしで全体表示 (contain)"
+
+#: includes/class-filswc-admin.php:1213
+msgid "List thumbnail size (px)"
+msgstr "リストサムネイルサイズ（px）"
+
+#: includes/class-filswc-admin.php:1216
+msgid "Default: 48 px (range 28–96 px)."
+msgstr "初期値: 48 px（範囲 28–96 px）。"
+
+#: includes/class-filswc-admin.php:1220
+msgid "Short description character limit"
+msgstr "簡潔な説明の文字数上限"
+
+#: includes/class-filswc-admin.php:1229
+msgid "Side Details Panel (Desktop Hover)"
+msgstr "サイド詳細パネル（デスクトップホバー）"
+
+#: includes/class-filswc-admin.php:1231
+msgid "The Details Panel is completely independent from the main dropdown: it adapts automatically in height to its content and does not crop portrait/landscape images when using \"contain\"."
+msgstr "詳細パネルはメインドロップダウンから完全に独立しており、内容に合わせて高さが自動調整され、「contain」使用時に縦長・横長画像を切り抜きません。"
+
+#: includes/class-filswc-admin.php:1235
+msgid "Details Panel on hover"
+msgstr "ホバー時の詳細パネル"
+
+#: includes/class-filswc-admin.php:1239
+msgid "Show the side Details Panel when hovering over a result"
+msgstr "結果にホバーしたときにサイド詳細パネルを表示"
+
+#: includes/class-filswc-admin.php:1244
+msgid "Elements shown in Details Panel"
+msgstr "詳細パネルに表示する要素"
+
+#: includes/class-filswc-admin.php:1251
+msgid "Details Panel image fit"
+msgstr "詳細パネル画像のフィット方法"
+
+#: includes/class-filswc-admin.php:1261
+msgid "With \"contain\", the image keeps its real aspect ratio without side or top cropping."
+msgstr "「contain」では上下左右を切り抜かず、画像本来のアスペクト比を維持します。"
+
+#: includes/class-filswc-admin.php:1265
+msgid "Details Panel max image height (px)"
+msgstr "詳細パネル画像の最大高さ（px）"
+
+#: includes/class-filswc-admin.php:1268
+msgid "Default: 220 px (range 100–400 px)."
+msgstr "初期値: 220 px（範囲 100–400 px）。"
+
+#: includes/class-filswc-admin.php:1272
+#: includes/class-filswc-admin.php:1463
+msgid "Action button text"
+msgstr "アクションボタンのテキスト"
+
+#: includes/class-filswc-admin.php:1278
+msgid "Action button behavior"
+msgstr "アクションボタンの動作"
+
+#: includes/class-filswc-admin.php:1282
+msgid "Direct add to cart (?add-to-cart=ID)"
+msgstr "カートへ直接追加 (?add-to-cart=ID)"
+
+#: includes/class-filswc-admin.php:1285
+msgid "Direct link to product page"
+msgstr "商品ページへの直接リンク"
+
+#: includes/class-filswc-admin.php:1299
+msgid "Admin & Frontend Languages"
+msgstr "管理画面とフロントエンドの言語"
+
+#: includes/class-filswc-admin.php:1302
+msgid "Plugin Admin Language"
+msgstr "プラグイン管理画面の言語"
+
+#: includes/class-filswc-admin.php:1314
+msgid "Frontend Search Bar Language"
+msgstr "フロントエンド検索バーの言語"
+
+#: includes/class-filswc-admin.php:1323
+msgid "Choose the language for dropdown and results system labels on the site, independently from the admin area."
+msgstr "管理画面とは別に、サイト上のドロップダウンおよび結果のシステムラベル言語を選択します。"
+
+#: includes/class-filswc-admin.php:1326
+msgid "Apply language default texts"
 msgstr "言語のデフォルトテキストを適用"
 
+#: includes/class-filswc-admin.php:1336
+msgid "Appearance, Mobile Devices & Loading"
+msgstr "外観・モバイル端末・読み込み"
+
+#: includes/class-filswc-admin.php:1339
+msgid "Show Search button"
+msgstr "検索ボタンを表示"
+
+#: includes/class-filswc-admin.php:1343
+msgid "Display the submit button inside the search bar"
+msgstr "検索バー内に送信ボタンを表示します"
+
+#: includes/class-filswc-admin.php:1348
+msgid "Voice search (microphone)"
+msgstr "音声検索（マイク）"
+
+#: includes/class-filswc-admin.php:1352
+msgid "Show microphone icon for voice input (automatically hidden if unsupported by the browser)"
+msgstr "音声入力用のマイクアイコンを表示（ブラウザ非対応時は自動非表示）"
+
+#: includes/class-filswc-admin.php:1357
+msgid "Max search bar width (px)"
+msgstr "検索バーの最大幅 (px)"
+
+#: includes/class-filswc-admin.php:1360
+msgid "0 = 100% full width of the container."
+msgstr "0 = コンテナ幅100%。"
+
+#: includes/class-filswc-admin.php:1364
+msgid "Border radius (px)"
+msgstr "角丸の半径 (px)"
+
+#: includes/class-filswc-admin.php:1370
+msgid "Loading indicator"
+msgstr "読み込みインジケーター"
+
+#: includes/class-filswc-admin.php:1374
+msgid "Show animated spinner while loading results"
+msgstr "結果の読み込み中にアニメーションスピナーを表示"
+
+#: includes/class-filswc-admin.php:1379
+msgid "Mobile fullscreen & Darkened backdrop"
+msgstr "モバイル全画面表示と背景の暗転"
+
+#: includes/class-filswc-admin.php:1383
+msgid "Open fullscreen search on mobile devices"
+msgstr "モバイル端末で検索を全画面表示"
+
+#: includes/class-filswc-admin.php:1387
+msgid "Darken the page background when the dropdown is open"
+msgstr "ドロップダウンが開いているときにページ背景を暗くする"
+
+#: includes/class-filswc-admin.php:1392
+msgid "Mobile breakpoint (px)"
+msgstr "モバイルブレークポイント (px)"
+
+#: includes/class-filswc-admin.php:1398
+msgid "Search button content"
+msgstr "検索ボタンの表示内容"
+
+#: includes/class-filswc-admin.php:1401
+msgid "Default magnifying glass icon"
+msgstr "既定の虫眼鏡アイコン"
+
+#: includes/class-filswc-admin.php:1402
+msgid "Custom image or logo (Media Library)"
+msgstr "カスタム画像またはロゴ（メディアライブラリ）"
+
+#: includes/class-filswc-admin.php:1403
+msgid "Text only"
+msgstr "テキストのみ"
+
+#: includes/class-filswc-admin.php:1404
+msgid "Icon + Text"
+msgstr "アイコン + テキスト"
+
+#: includes/class-filswc-admin.php:1409
+#: includes/class-filswc-admin.php:1453
+msgid "Search button text"
+msgstr "検索ボタンのテキスト"
+
+#: includes/class-filswc-admin.php:1415
+msgid "Custom logo / icon"
+msgstr "カスタムロゴ・アイコン"
+
+#: includes/class-filswc-admin.php:1420
+msgid "Upload / Choose button logo"
+msgstr "ボタンロゴをアップロード / 選択"
+
+#: includes/class-filswc-admin.php:1426
+msgid "Visual animation"
+msgstr "ビジュアルアニメーション"
+
+#: includes/class-filswc-admin.php:1429
+msgid "No animation"
+msgstr "アニメーションなし"
+
+#: includes/class-filswc-admin.php:1430
+msgid "Subtle zoom on hover"
+msgstr "ホバー時に軽く拡大"
+
+#: includes/class-filswc-admin.php:1431
+msgid "Shine effect on hover"
+msgstr "ホバー時の光沢エフェクト"
+
+#: includes/class-filswc-admin.php:1432
+msgid "Smooth bar expansion on focus"
+msgstr "フォーカス時のスムーズなバー拡張"
+
+#: includes/class-filswc-admin.php:1441
+msgid "Color Palette"
+msgstr "カラーパレット"
+
+#: includes/class-filswc-admin.php:1443
+msgid "Light"
+msgstr "ライト"
+
+#: includes/class-filswc-admin.php:1444
+msgid "Dark"
+msgstr "ダーク"
+
+#: includes/class-filswc-admin.php:1450
+msgid "Search bar background"
+msgstr "検索バー背景色"
+
+#: includes/class-filswc-admin.php:1451
+msgid "Typed text in search bar"
+msgstr "検索バーの入力テキスト"
+
+#: includes/class-filswc-admin.php:1452
+msgid "Search button background"
+msgstr "検索ボタンの背景"
+
+#: includes/class-filswc-admin.php:1454
+msgid "Search button hover background"
+msgstr "検索ボタンのホバー背景"
+
+#: includes/class-filswc-admin.php:1455
+msgid "Dropdown background"
+msgstr "ドロップダウン背景"
+
+#: includes/class-filswc-admin.php:1456
+msgid "Row hover background"
+msgstr "行のホバー背景"
+
+#: includes/class-filswc-admin.php:1457
+msgid "Dropdown text"
+msgstr "ドロップダウンテキスト"
+
+#: includes/class-filswc-admin.php:1458
+msgid "Search term highlight"
+msgstr "検索語句のハイライト"
+
+#: includes/class-filswc-admin.php:1459
+msgid "Borders & dividers"
+msgstr "枠線・区切り線"
+
+#: includes/class-filswc-admin.php:1460
+msgid "Details Panel background"
+msgstr "詳細パネルの背景"
+
+#: includes/class-filswc-admin.php:1461
+msgid "Details Panel text"
+msgstr "詳細パネルの文字色"
+
+#: includes/class-filswc-admin.php:1462
+msgid "Action button background"
+msgstr "アクションボタン背景色"
+
+#: includes/class-filswc-admin.php:1464
+msgid "Action button hover background"
+msgstr "アクションボタンのホバー背景"
+
+#. translators: %s: color control label
+#: includes/class-filswc-admin.php:1470
+#, php-format
+msgid "%s HEX"
+msgstr "%s HEX"
+
+#: includes/class-filswc-admin.php:1486
+msgid "Custom CSS"
+msgstr "カスタムCSS"
+
+#: includes/class-filswc-admin.php:1488
+msgid "Enter custom CSS rules (e.g., .filswc-row { padding: 12px; }). Loaded only on pages displaying the search bar."
+msgstr "カスタムCSSルールを入力します（例：.filswc-row { padding: 12px; }）。検索バーを表示するページでのみ読み込まれます。"
+
+#: includes/class-filswc-admin.php:1498
+msgid "Live Admin Preview"
+msgstr "管理画面ライブプレビュー"
+
+#: includes/class-filswc-admin.php:1499
+msgid "Preview mode"
+msgstr "プレビュー表示"
+
+#: includes/class-filswc-admin.php:1501
+msgid "Desktop"
+msgstr "デスクトップ"
+
+#: includes/class-filswc-admin.php:1504
+msgid "Mobile"
+msgstr "モバイル"
+
+#: includes/class-filswc-admin.php:1508
+msgid "Updates in real time as you change colors, borders, dropdown height, image fit, Search button, and Details Panel."
+msgstr "色、枠線、ドロップダウン高さ、画像フィット、検索ボタン、詳細パネルを変更するとリアルタイムで更新されます。"
+
+#: includes/class-filswc-admin.php:1512
+#: includes/class-filswc-admin.php:1527
 msgid "Studio Pro"
 msgstr "Studio Pro"
 
-msgid "Elettronica, Audio"
+#: includes/class-filswc-admin.php:1513
+#: includes/class-filswc-shortcode.php:179
+#: includes/class-filswc-shortcode.php:287
+msgid "Voice search"
+msgstr "音声検索"
+
+#: includes/class-filswc-admin.php:1522
+msgid "CATEGORIES:"
+msgstr "カテゴリー:"
+
+#: includes/class-filswc-admin.php:1522
+msgid "Electronics, Audio"
 msgstr "家電・オーディオ"
 
-msgid "Cuffie Wireless"
+#: includes/class-filswc-admin.php:1527
+msgid "Wireless Headphones"
 msgstr "ワイヤレスヘッドホン"
 
+#: includes/class-filswc-admin.php:1528
+#: includes/class-filswc-admin.php:1560
 msgid "Audio · Bluetooth, Hi-Fi"
 msgstr "オーディオ · Bluetooth, Hi-Fi"
 
-msgid "Microfono Condenser USB"
+#: includes/class-filswc-admin.php:1535
+msgid "USB Condenser Microphone"
 msgstr "USBコンデンサーマイク"
 
-msgid "Elettronica · Podcast"
+#: includes/class-filswc-admin.php:1536
+msgid "Electronics · Podcast"
 msgstr "家電 · ポッドキャスト"
 
-msgid "Interfaccia Audio 2x2"
+#: includes/class-filswc-admin.php:1543
+msgid "2x2 Audio Interface"
 msgstr "2x2 オーディオインターフェース"
 
+#: includes/class-filswc-admin.php:1544
 msgid "Audio · Studio"
 msgstr "オーディオ · スタジオ"
 
-msgid "Cuffie Wireless Studio Pro"
-msgstr "ワイヤレスヘッドホン Studio Pro"
+#: includes/class-filswc-admin.php:1554
+msgid "Studio Pro Wireless Headphones"
+msgstr "Studio Pro ワイヤレスヘッドホン"
 
-msgid "Tutte"
-msgstr "すべて"
+#: includes/class-filswc-admin.php:1559
+msgid "Studio headphones with active noise cancellation and travel case."
+msgstr "アクティブノイズキャンセリングとトラベルケース付きスタジオヘッドホン。"
 
-msgid "Solo 0 risultati"
-msgstr "0件の結果のみ"
+#: includes/class-filswc-admin.php:1576
+msgid "Quick 302 Redirects (immediate execution)"
+msgstr "クイック 302 リダイレクト（即時実行）"
 
-msgid "Nessuna ricerca a 0 risultati in questa tabella."
-msgstr "この表に結果0件の検索はありません。"
+#: includes/class-filswc-admin.php:1578
+msgid "Map exact keywords to a destination URL. When a user submits a search, an immediate 302 redirect happens; the quick link also appears right away in the dropdown."
+msgstr "完全一致キーワードを転送先URLに紐付けます。検索送信時に即時302リダイレクトが行われ、ドロップダウンにもクイックリンクが表示されます。"
 
-msgid "Pesi Rilevanza Campi (Ricerca pesata)"
-msgstr "フィールド関連度ウェイト（重み付け検索）"
+#: includes/class-filswc-admin.php:1584
+msgid "Exact keyword"
+msgstr "完全一致キーワード"
 
-msgid "Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve)."
-msgstr "0〜50の重みを設定し、重要なフィールド（短い説明よりタイトルやSKUなど）の一致を優先します。"
+#: includes/class-filswc-admin.php:1585
+msgid "Destination URL"
+msgstr "転送先 URL"
 
-msgid "Peso Titolo prodotto"
-msgstr "商品タイトルの重み"
+#: includes/class-filswc-admin.php:1586
+msgid "Action"
+msgstr "操作"
 
-msgid "Peso Codice SKU"
-msgstr "SKUコードの重み"
+#: includes/class-filswc-admin.php:1612
+msgid "+ Add rule"
+msgstr "+ ルールを追加"
 
-msgid "Peso Tag e Tassonomie"
-msgstr "タグとタクソノミーの重み"
+#: includes/class-filswc-admin.php:1618
+msgid "Shortcode & WooCommerce Search Bar Replacement"
+msgstr "ショートコードとWooCommerce検索バーの置き換え"
 
-msgid "Peso Categorie"
-msgstr "カテゴリーの重み"
+#: includes/class-filswc-admin.php:1621
+msgid "Shortcode"
+msgstr "ショートコード"
 
-msgid "Peso Descrizione breve"
-msgstr "短い説明の重み"
+#: includes/class-filswc-admin.php:1624
+msgid "Optional attributes: placeholder=\"...\" class=\"...\""
+msgstr "オプション属性: placeholder=\"...\" class=\"...\""
 
-msgid "Contenuti WordPress aggiuntivi (opzionale)"
-msgstr "追加のWordPressコンテンツ（任意）"
+#: includes/class-filswc-admin.php:1628
+msgid "Replace WooCommerce search bar"
+msgstr "WooCommerce 検索バーを置換"
 
-msgid "Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti."
-msgstr "独立した軽量クエリで公開済みの投稿と固定ページをドロップダウン下部に表示します（各セクション最大4件、商品インデックステーブルに影響しません）。"
+#: includes/class-filswc-admin.php:1632
+msgid "Automatically replace the default WooCommerce search bar"
+msgstr "WooCommerce 標準の検索バーを自動的に置き換える"
 
-msgid "Mostra Articoli del blog nei risultati"
-msgstr "検索結果にブログ投稿を表示"
+#: includes/class-filswc-admin.php:1637
+msgid "Products per indexing batch (25–500)"
+msgstr "インデックス処理のバッチ件数（25〜500）"
 
-msgid "Mostra Pagine informative nei risultati"
-msgstr "検索結果に固定ページを表示"
+#. translators: %d: recommended batch size
+#: includes/class-filswc-admin.php:1646
+#, php-format
+msgid "Apply recommended value (%d)"
+msgstr "推奨値を適用 (%d)"
 
-msgid "Tendina Principale (Lista Risultati)"
-msgstr "メインドロップダウン（検索結果リスト）"
+#: includes/class-filswc-admin.php:1654
+msgid "Calculated automatically from PHP memory limit, max execution time, and product count, while remaining manually editable."
+msgstr "PHPメモリ上限、最大実行時間、商品数から自動計算されますが、手動で編集することもできます。"
 
-msgid "Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra."
-msgstr "左側の結果リストの表示要素、上部セクション、サムネイル表示を独立して設定します。"
+#: includes/class-filswc-admin.php:1662
+msgid "Server Resources & Batch Calibration"
+msgstr "サーバーリソースとバッチ最適化"
 
-msgid "Adattamento miniatura nella lista"
-msgstr "リストサムネイルのフィット方法"
+#: includes/class-filswc-admin.php:1665
+msgid "PHP memory limit"
+msgstr "PHP メモリ上限"
 
-msgid "Immagine intera senza tagli (contain)"
-msgstr "切り抜きなしで全体表示（contain）"
+#: includes/class-filswc-admin.php:1669
+msgid "Max execution time"
+msgstr "最大実行時間"
 
-msgid "Dimensione miniatura lista (px)"
-msgstr "リストサムネイルサイズ（px）"
+#: includes/class-filswc-admin.php:1673
+msgid "PHP version"
+msgstr "PHP バージョン"
 
-msgid "Predefinito: 48 px (intervallo 28–96 px)."
-msgstr "初期値: 48 px（範囲 28–96 px）。"
+#: includes/class-filswc-admin.php:1677
+msgid "Recommended safe batch"
+msgstr "推奨安全バッチサイズ"
 
-msgid "Pannello Dettagli Laterale (Hover Desktop)"
-msgstr "サイド詳細パネル（デスクトップホバー）"
+#. translators: %d: number of products
+#: includes/class-filswc-admin.php:1684
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] "%d 件の商品"
 
-msgid "Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi \"contain\"."
-msgstr "詳細パネルはメインドロップダウンから完全に独立しており、内容に応じて高さが自動調整され、「contain」使用時に縦長・横長画像が切り抜かれません。"
+#: includes/class-filswc-admin.php:1695
+msgid "Index Table Status & Batch Indexing"
+msgstr "インデックステーブル状況とバッチ処理"
 
-msgid "Elementi mostrati nel Pannello Dettagli"
-msgstr "詳細パネルに表示する要素"
+#: includes/class-filswc-admin.php:1699
+msgid "Published Products"
+msgstr "公開済み商品数"
 
-msgid "Immagine prodotto"
-msgstr "商品画像"
+#: includes/class-filswc-admin.php:1703
+msgid "Indexed Products"
+msgstr "インデックス済み商品数"
 
-msgid "Categorie"
-msgstr "カテゴリー"
+#: includes/class-filswc-admin.php:1707
+msgid "Table Size"
+msgstr "テーブルサイズ"
 
-msgid "Tag"
-msgstr "タグ"
+#: includes/class-filswc-admin.php:1711
+msgid "Last updated"
+msgstr "最終更新日時"
 
-msgid "Adattamento immagine Pannello Dettagli"
-msgstr "詳細パネル画像のフィット方法"
+#: includes/class-filswc-admin.php:1719
+msgid "Truncate the index completely before starting (recommended after changing fields or exclusions)"
+msgstr "開始前にインデックスを完全に空にする（フィールドや除外の変更後に推奨）"
 
-msgid "Con \"contain\" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori."
-msgstr "「contain」では上下左右の切り抜きなしに元の比率を維持します。"
+#: includes/class-filswc-admin.php:1725
+msgid "Index / Update catalog"
+msgstr "カタログをインデックス / 更新"
 
-msgid "Altezza massima immagine Pannello Dettagli (px)"
-msgstr "詳細パネル画像の最大高さ（px）"
+#: includes/class-filswc-admin.php:1731
+msgid "Cancel"
+msgstr "キャンセル"
 
-msgid "Predefinito: 220 px (intervallo 100–400 px)."
-msgstr "初期値: 220 px（範囲 100–400 px）。"
+#: includes/class-filswc-admin.php:1734
+msgid "Remove orphan rows"
+msgstr "孤立行を削除"
 
-msgid "Ricerca vocale (microfono)"
-msgstr "音声検索（マイク）"
+#: includes/class-filswc-admin.php:1743
+msgid "Ready to index."
+msgstr "インデックス作成の準備完了。"
 
-msgid "Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)"
-msgstr "音声入力用のマイクアイコンを表示（非対応ブラウザでは自動的に非表示）"
+#: includes/class-filswc-admin.php:1754
+msgid "Search Analytics & Critical Queries"
+msgstr "検索アナリティクスと重要クエリ"
 
-msgid "CSS Personalizzato"
-msgstr "カスタムCSS"
+#: includes/class-filswc-admin.php:1757
+msgid "Export CSV"
+msgstr "CSV エクスポート"
 
-msgid "Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca."
-msgstr "カスタムCSSルールを入力します（例: .filswc-row { padding: 12px; }）。検索バーのあるページでのみ読み込まれます。"
+#: includes/class-filswc-admin.php:1760
+msgid "Reset analytics"
+msgstr "統計をリセット"
 
-msgid "Ricerca vocale"
-msgstr "音声検索"
+#: includes/class-filswc-admin.php:1768
+msgid "Enable search analytics tracking in the dedicated wp_filswc_analytics table"
+msgstr "専用テーブル wp_filswc_analytics で検索アナリティクス記録を有効にする"
 
-msgid "Ricerche a 0 risultati"
+#: includes/class-filswc-admin.php:1774
+msgid "Dropdown searches"
+msgstr "ドロップダウン検索数"
+
+#: includes/class-filswc-admin.php:1778
+msgid "Results page searches"
+msgstr "結果ページでの検索"
+
+#: includes/class-filswc-admin.php:1782
+msgid "% Searches with results"
+msgstr "ヒット率 (%)"
+
+#: includes/class-filswc-admin.php:1786
+msgid "Zero-result searches"
 msgstr "0件の結果となった検索"
 
-msgid "Aggiungi sinonimi (Scheda 1)"
+#: includes/class-filswc-admin.php:1794
+msgid "Critical zero-result searches"
+msgstr "0件結果の重要検索"
+
+#: includes/class-filswc-admin.php:1796
+msgid "Add synonyms (Tab 1)"
 msgstr "同義語を追加（タブ1）"
 
-msgid "Filtra tabelle ricerche"
+#: includes/class-filswc-admin.php:1799
+msgid "Terms searched by users that returned zero products. Useful for adding synonyms in Tab 1."
+msgstr "ユーザーが検索して0件だった語句です。タブ1で同義語を追加するのに役立ちます。"
+
+#: includes/class-filswc-admin.php:1801
+msgid "No critical searches recorded yet."
+msgstr "ヒット0件のクエリはまだ記録されていません。"
+
+#: includes/class-filswc-admin.php:1806
+#: includes/class-filswc-admin.php:1843
+#: includes/class-filswc-admin.php:1877
+msgid "Search query"
+msgstr "検索クエリ"
+
+#: includes/class-filswc-admin.php:1807
+msgid "Repetitions (0 results)"
+msgstr "回数（0件）"
+
+#: includes/class-filswc-admin.php:1808
+msgid "Last search"
+msgstr "最終検索"
+
+#: includes/class-filswc-admin.php:1824
+msgid "Filter search tables"
 msgstr "検索テーブルを絞り込む"
 
-msgid "Filtra tabelle:"
+#: includes/class-filswc-admin.php:1825
+msgid "Filter tables:"
 msgstr "テーブル絞込:"
 
-msgid "0 risultati"
+#: includes/class-filswc-admin.php:1836
+msgid "Top searches (Dropdown)"
+msgstr "人気検索ワード（ドロップダウン）"
+
+#: includes/class-filswc-admin.php:1838
+#: includes/class-filswc-admin.php:1872
+msgid "No data available."
+msgstr "データがありません。"
+
+#: includes/class-filswc-admin.php:1844
+#: includes/class-filswc-admin.php:1878
+msgid "Searches"
+msgstr "検索数"
+
+#: includes/class-filswc-admin.php:1845
+#: includes/class-filswc-admin.php:1879
+msgid "Results"
+msgstr "結果数"
+
+#: includes/class-filswc-admin.php:1856
+#: includes/class-filswc-admin.php:1890
+msgid "0 results"
 msgstr "0件"
 
-msgid "ARTICOLI"
+#: includes/class-filswc-admin.php:1870
+msgid "Top searches (Form Submit)"
+msgstr "人気検索ワード（送信）"
+
+#: includes/class-filswc-admin.php:1907
+msgid "Save all settings"
+msgstr "すべての設定を保存"
+
+#: includes/class-filswc-admin.php:1910
+msgid "Reset to defaults"
+msgstr "初期設定に戻す"
+
+#: includes/class-filswc-analytics.php:285
+msgid "Analytics table unavailable."
+msgstr "アナリティクステーブルを利用できません。"
+
+#: includes/class-filswc-i18n.php:48
+msgid "Automatic (WordPress site language)"
+msgstr "自動（WordPress のサイト言語）"
+
+#: includes/class-filswc-indexer.php:368
+msgid "Full description"
+msgstr "詳細説明"
+
+#: includes/class-filswc-indexer.php:396
+msgid "All attributes (pa_*)"
+msgstr "すべての属性 (pa_*)"
+
+#: includes/class-filswc-indexer.php:423
+msgid "All selected custom fields"
+msgstr "選択されたすべてのカスタムフィールド"
+
+#: includes/class-filswc-indexer.php:1838
+msgid "Unlimited (-1)"
+msgstr "無制限 (-1)"
+
+#: includes/class-filswc-indexer.php:1841
+msgid "Unlimited (0 s)"
+msgstr "無制限 (0 秒)"
+
+#: includes/class-filswc-shortcode.php:72
+msgid "Search products catalog..."
+msgstr "商品カタログを検索..."
+
+#: includes/class-filswc-shortcode.php:161
+msgid "No products found."
+msgstr "商品が見つかりませんでした。"
+
+#: includes/class-filswc-shortcode.php:162
+msgid "View all results"
+msgstr "すべての結果を見る"
+
+#: includes/class-filswc-shortcode.php:163
+msgid "Temporary search error. Please try again."
+msgstr "一時的な検索エラーが発生しました。再試行してください。"
+
+#: includes/class-filswc-shortcode.php:164
+msgid "Go to dedicated category"
+msgstr "専用カテゴリーへ移動"
+
+#: includes/class-filswc-shortcode.php:165
+msgid "Open link"
+msgstr "リンクを開く"
+
+#: includes/class-filswc-shortcode.php:168
+msgid "SKU:"
+msgstr "SKU:"
+
+#: includes/class-filswc-shortcode.php:169
+msgid "Categories:"
+msgstr "カテゴリー:"
+
+#: includes/class-filswc-shortcode.php:170
+msgid "Tags:"
+msgstr "タグ:"
+
+#: includes/class-filswc-shortcode.php:171
+msgid "CATEGORIES"
+msgstr "カテゴリー"
+
+#: includes/class-filswc-shortcode.php:172
+msgid "TAGS"
+msgstr "タグ"
+
+#: includes/class-filswc-shortcode.php:173
+msgid "PRODUCTS"
+msgstr "商品"
+
+#: includes/class-filswc-shortcode.php:174
+msgid "POSTS"
 msgstr "投稿"
 
-msgid "PAGINE"
+#: includes/class-filswc-shortcode.php:175
+msgid "PAGES"
 msgstr "固定ページ"
 
-msgid "In ascolto..."
+#: includes/class-filswc-shortcode.php:176
+msgid "Recent searches"
+msgstr "最近の検索"
+
+#: includes/class-filswc-shortcode.php:177
+msgid "Clear"
+msgstr "クリア"
+
+#: includes/class-filswc-shortcode.php:178
+#: includes/class-filswc-shortcode.php:266
+msgid "Close"
+msgstr "閉じる"
+
+#: includes/class-filswc-shortcode.php:180
+msgid "Listening..."
 msgstr "音声認識中..."
 
-msgid "Elementi Pannello Dettagli"
-msgstr "詳細パネルの要素"
+#: includes/class-filswc-shortcode.php:181
+msgid "View"
+msgstr "表示"
 
-msgid "Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi."
-msgstr "推奨: 120–150 ms（0 ms = 即時検索）。100 ms 未満の値は、大規模カタログでサーバーへのリクエストが増加します。"
+#: includes/class-filswc-shortcode.php:234
+msgid "Search"
+msgstr "検索"
 
-msgid "Peso Descrizione estesa"
-msgstr "詳細説明の重み"
+#: includes/class-filswc-shortcode.php:263
+msgid "Search products"
+msgstr "商品を検索"
 
-msgid "Peso Campi Meta / Attributi"
-msgstr "メタフィールド / 属性の重み"
+#: includes/class-filswc-shortcode.php:284
+msgid "Clear search"
+msgstr "検索をクリア"
+
+#: includes/class-filswc-shortcode.php:316
+msgid "Search results"
+msgstr "検索結果"

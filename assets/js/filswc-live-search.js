@@ -455,12 +455,12 @@
 				taxBox.className = 'filswc-dp-tax';
 				if (showDpCats) {
 					var cDiv = document.createElement('div');
-					cDiv.innerHTML = escapeHtml((i18n.catsLabel || 'Categorie:') + ' ') + highlightText(item.categories, currentQuery);
+					cDiv.innerHTML = escapeHtml((i18n.catsLabel || 'Categories:') + ' ') + highlightText(item.categories, currentQuery);
 					taxBox.appendChild(cDiv);
 				}
 				if (showDpTags) {
 					var tDiv = document.createElement('div');
-					tDiv.innerHTML = escapeHtml((i18n.tagsLabel || 'Tag:') + ' ') + highlightText(item.tags, currentQuery);
+					tDiv.innerHTML = escapeHtml((i18n.tagsLabel || 'Tags:') + ' ') + highlightText(item.tags, currentQuery);
 					taxBox.appendChild(tDiv);
 				}
 				detailsPanel.appendChild(taxBox);
@@ -551,7 +551,7 @@
 			textBox.className = 'filswc-redirect-text';
 
 			var title = document.createElement('strong');
-			title.textContent = (i18n.redirectBanner || 'Vai alla categoria dedicata') + ' (' + String(data.keyword || '').toUpperCase() + ')';
+			title.textContent = (i18n.redirectBanner || 'Go to dedicated page') + ' (' + String(data.keyword || '').toUpperCase() + ')';
 
 			var sub = document.createElement('span');
 			sub.textContent = sanitizeUrl(data.redirect_url);
@@ -561,7 +561,7 @@
 
 			var cta = document.createElement('span');
 			cta.className = 'filswc-action-btn';
-			cta.textContent = i18n.redirectCta || 'Apri link';
+			cta.textContent = i18n.redirectCta || 'Open link';
 
 			card.appendChild(textBox);
 			card.appendChild(cta);
@@ -608,11 +608,11 @@
 			var head = document.createElement('div');
 			head.className = 'filswc-group-head';
 			var headTxt = document.createElement('span');
-			headTxt.textContent = i18n.recentSearches || 'Ricerche recenti';
+			headTxt.textContent = i18n.recentSearches || 'Recent searches';
 			var clr = document.createElement('button');
 			clr.type = 'button';
 			clr.className = 'filswc-history-clear';
-			clr.textContent = i18n.clearHistory || 'Cancella';
+			clr.textContent = i18n.clearHistory || 'Clear';
 			clr.addEventListener('click', function (e) {
 				e.preventDefault();
 				clearHistoryStorage();
@@ -699,12 +699,12 @@
 			currentItems = items;
 
 			if (!items.length && !catGroup.length && !tagGroup.length && !extraGroups.length && !postEntries.length && !pageEntries.length) {
-				renderMessage(i18n.noResults || 'Nessun prodotto trovato.', false);
+				renderMessage(i18n.noResults || 'No products found.', false);
 				return;
 			}
 
-			appendTermGroup(i18n.groupCats || 'CATEGORIE', catGroup);
-			appendTermGroup(i18n.groupTags || 'TAG', tagGroup);
+			appendTermGroup(i18n.groupCats || 'CATEGORIES', catGroup);
+			appendTermGroup(i18n.groupTags || 'TAGS', tagGroup);
 			extraGroups.forEach(function (eg) {
 				appendTermGroup(String(eg.label).toUpperCase(), eg.items);
 			});
@@ -712,7 +712,7 @@
 			if (items.length && (catGroup.length || tagGroup.length || extraGroups.length || postEntries.length || pageEntries.length)) {
 				var prodHead = document.createElement('div');
 				prodHead.className = 'filswc-group-head';
-				prodHead.textContent = i18n.groupProducts || 'PRODOTTI';
+				prodHead.textContent = i18n.groupProducts || 'PRODUCTS';
 				resultsCol.appendChild(prodHead);
 			}
 
@@ -823,8 +823,8 @@
 				resultsCol.appendChild(ul);
 			}
 
-			appendContentGroup(i18n.groupPosts || 'ARTICOLI', postEntries, showListThumb);
-			appendContentGroup(i18n.groupPages || 'PAGINE', pageEntries, showListThumb);
+			appendContentGroup(i18n.groupPosts || 'POSTS', postEntries, showListThumb);
+			appendContentGroup(i18n.groupPages || 'PAGES', pageEntries, showListThumb);
 
 			if (items.length && data.view_all_url && i18n.viewAll) {
 				var footer = document.createElement('a');
@@ -862,7 +862,7 @@
 		function applySearchPayload(query, data) {
 			setLoading(false);
 			if (!data || typeof data !== 'object') {
-				renderMessage(i18n.noResults || 'Nessun prodotto trovato.', false);
+				renderMessage(i18n.noResults || 'No products found.', false);
 				return;
 			}
 			pushHistory(query);
@@ -907,7 +907,7 @@
 			activeController = reqController;
 			setLoading(true);
 			if (popover.hidden || !resultsCol.querySelector('.filswc-list, .filswc-content-list, .filswc-redirect-card')) {
-				renderMessage(i18n.searching || 'Ricerca in corso...', false);
+				renderMessage(i18n.searching || 'Searching...', false);
 			}
 
 			var url = cfg.restUrl + (cfg.restUrl.indexOf('?') === -1 ? '?' : '&') + 'q=' + encodeURIComponent(query);
@@ -934,7 +934,7 @@
 					if ((err && err.name === 'AbortError') || reqController !== activeController) return;
 					activeController = null;
 					setLoading(false);
-					renderMessage(i18n.error || 'Errore temporaneo.', true);
+					renderMessage(i18n.error || 'Temporary error.', true);
 				});
 		}
 
@@ -1010,7 +1010,7 @@
 					recognition.onstart = function () {
 						isListening = true;
 						voiceBtn.classList.add('is-listening');
-						voiceBtn.setAttribute('aria-label', i18n.voiceListening || 'In ascolto...');
+						voiceBtn.setAttribute('aria-label', i18n.voiceListening || 'Listening...');
 					};
 					recognition.onresult = function (evt) {
 						var transcript = (evt && evt.results && evt.results[0] && evt.results[0][0]) ? String(evt.results[0][0].transcript || '').trim() : '';
@@ -1023,12 +1023,12 @@
 					recognition.onerror = function () {
 						isListening = false;
 						voiceBtn.classList.remove('is-listening');
-						voiceBtn.setAttribute('aria-label', i18n.voiceStart || 'Ricerca vocale');
+						voiceBtn.setAttribute('aria-label', i18n.voiceStart || 'Voice search');
 					};
 					recognition.onend = function () {
 						isListening = false;
 						voiceBtn.classList.remove('is-listening');
-						voiceBtn.setAttribute('aria-label', i18n.voiceStart || 'Ricerca vocale');
+						voiceBtn.setAttribute('aria-label', i18n.voiceStart || 'Voice search');
 					};
 					recognition.start();
 				} catch (err) {

@@ -32,6 +32,26 @@ class FILSWC_Schema {
 	}
 
 	/**
+	 * Checks whether a table exists using SHOW TABLES LIKE.
+	 *
+	 * @param string $table_name Table name.
+	 * @return bool
+	 */
+	private static function table_exists( $table_name ) {
+		global $wpdb;
+
+		if ( ! is_string( $table_name ) || '' === $table_name ) {
+			return false;
+		}
+
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- Checking custom table existence.
+		$found = $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_name ) );
+		// phpcs:enable
+
+		return $found === $table_name;
+	}
+
+	/**
 	 * Checks schema version and runs table creation/upgrade if needed.
 	 */
 	public static function maybe_upgrade() {
@@ -115,15 +135,15 @@ class FILSWC_Schema {
 	public static function ensure_fulltext_index() {
 		global $wpdb;
 
-		$table_name   = self::get_table_name();
-		$table_exists = ( $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_name ) ) === $table_name );
-
-		if ( ! $table_exists ) {
+		$table_name = self::get_table_name();
+		if ( ! self::table_exists( $table_name ) ) {
 			return false;
 		}
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name derived from $wpdb->prefix.
-		$has_ft   = $wpdb->get_results( "SHOW INDEX FROM `{$table_name}` WHERE Key_name = 'ft_filswc_all'" );
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.DirectDatabaseQuery.SchemaChange,WordPress.DB.PreparedSQL.NotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Managing custom FULLTEXT index on internal table.
+		$has_ft   = $wpdb->get_results(
+			$wpdb->prepare( 'SHOW INDEX FROM %i WHERE Key_name = %s', $table_name, 'ft_filswc_all' )
+		);
 		$expected = array( 'title', 'description', 'short_desc', 'sku', 'categories', 'tags', 'attributes', 'custom_fields', 'taxonomies_text', 'price_html' );
 		$current  = array();
 
@@ -138,11 +158,17 @@ class FILSWC_Schema {
 		$missing_cols = array_diff( $expected, $current );
 		if ( empty( $has_ft ) || ! empty( $missing_cols ) ) {
 			if ( ! empty( $has_ft ) ) {
-				// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal DDL statement.
-				$wpdb->query( "ALTER TABLE `{$table_name}` DROP INDEX ft_filswc_all" );
+				$wpdb->query(
+					$wpdb->prepare( 'ALTER TABLE %i DROP INDEX ft_filswc_all', $table_name )
+				);
 			}
-			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal DDL statement.
-			$result = $wpdb->query( "ALTER TABLE `{$table_name}` ADD FULLTEXT INDEX ft_filswc_all (title, description, short_desc, sku, categories, tags, attributes, custom_fields, taxonomies_text, price_html)" );
+			$result = $wpdb->query(
+				$wpdb->prepare(
+					'ALTER TABLE %i ADD FULLTEXT INDEX ft_filswc_all (title, description, short_desc, sku, categories, tags, attributes, custom_fields, taxonomies_text, price_html)',
+					$table_name
+				)
+			);
+			// phpcs:enable
 			return false !== $result;
 		}
 
@@ -162,12 +188,16 @@ class FILSWC_Schema {
 			wp_cache_delete( 'filswc_last_indexed_at', 'options' );
 		}
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
-		$truncated = ( false !== $wpdb->query( "TRUNCATE TABLE `{$table_name}`" ) );
-		if ( ! $truncated ) {
-			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Fallback delete when TRUNCATE is restricted.
-			$truncated = ( false !== $wpdb->query( "DELETE FROM `{$table_name}`" ) );
+		if ( ! is_string( $table_name ) || '' === $table_name ) {
+			return false;
 		}
+
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.DirectDatabaseQuery.SchemaChange,WordPress.DB.PreparedSQL.NotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Truncating internal index table.
+		$truncated = ( false !== $wpdb->query( $wpdb->prepare( 'TRUNCATE TABLE %i', $table_name ) ) );
+		if ( ! $truncated ) {
+			$truncated = ( false !== $wpdb->query( $wpdb->prepare( 'DELETE FROM %i', $table_name ) ) );
+		}
+		// phpcs:enable
 
 		return $truncated;
 	}
@@ -187,10 +217,16 @@ class FILSWC_Schema {
 			}
 		}
 
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Fallback when wp_count_posts is unavailable.
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- Fallback when wp_count_posts is unavailable.
 		return (int) $wpdb->get_var(
-			"SELECT COUNT(*) FROM {$wpdb->posts} WHERE post_type = 'product' AND post_status = 'publish'"
+			$wpdb->prepare(
+				'SELECT COUNT(*) FROM %i WHERE post_type = %s AND post_status = %s',
+				$wpdb->posts,
+				'product',
+				'publish'
+			)
 		);
+		// phpcs:enable
 	}
 
 	/**
@@ -202,8 +238,15 @@ class FILSWC_Schema {
 	public static function get_light_stats() {
 		global $wpdb;
 		$table_name   = self::get_table_name();
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Fast primary-index row count without SHOW TABLE STATUS or SHOW INDEX.
-		$indexed_rows = (int) $wpdb->get_var( "SELECT COUNT(*) FROM `{$table_name}`" );
+		$indexed_rows = 0;
+
+		if ( self::table_exists( $table_name ) ) {
+			// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Fast primary-index row count.
+			$indexed_rows = (int) $wpdb->get_var(
+				$wpdb->prepare( 'SELECT COUNT(*) FROM %i', $table_name )
+			);
+			// phpcs:enable
+		}
 
 		return array(
 			'table_name'   => $table_name,
@@ -228,29 +271,35 @@ class FILSWC_Schema {
 		$table_name     = self::get_table_name();
 		$total_products = self::get_catalog_product_count();
 
-		$table_exists = ( $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $table_name ) ) === $table_name );
+		$table_exists = self::table_exists( $table_name );
 		$indexed_rows = 0;
 		$size_mb      = 0.0;
 		$has_fulltext = false;
 		$last_updated = (string) get_option( 'filswc_last_indexed_at', '' );
 
 		if ( $table_exists ) {
-			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
-			$indexed_rows = (int) $wpdb->get_var( "SELECT COUNT(*) FROM `{$table_name}`" );
-			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
-			$max_dt = (string) $wpdb->get_var( "SELECT MAX(updated_at) FROM `{$table_name}`" );
+			// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.NotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Internal index statistics queries.
+			$indexed_rows = (int) $wpdb->get_var(
+				$wpdb->prepare( 'SELECT COUNT(*) FROM %i', $table_name )
+			);
+			$max_dt = (string) $wpdb->get_var(
+				$wpdb->prepare( 'SELECT MAX(updated_at) FROM %i', $table_name )
+			);
 			if ( '' !== $max_dt ) {
 				$last_updated = $max_dt;
 			}
 
-			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Internal table name.
-			$ft_rows      = $wpdb->get_results( "SHOW INDEX FROM `{$table_name}` WHERE Key_name = 'ft_filswc_all'" );
+			$ft_rows      = $wpdb->get_results(
+				$wpdb->prepare( 'SHOW INDEX FROM %i WHERE Key_name = %s', $table_name, 'ft_filswc_all' )
+			);
 			$has_fulltext = ! empty( $ft_rows );
 
 			$status_row = $wpdb->get_row(
 				$wpdb->prepare( 'SHOW TABLE STATUS LIKE %s', $table_name ),
 				ARRAY_A
 			);
+			// phpcs:enable
+
 			if ( is_array( $status_row ) ) {
 				$bytes   = (int) ( $status_row['Data_length'] ?? 0 ) + (int) ( $status_row['Index_length'] ?? 0 );
 				$size_mb = round( $bytes / 1048576, 2 );

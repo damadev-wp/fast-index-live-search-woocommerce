@@ -148,8 +148,8 @@ class FILSWC_REST {
 				array(
 					'mode'         => 'redirect',
 					'query'        => $query,
-					'keyword'      => $redirect_match['keyword'],
-					'redirect_url' => esc_url_raw( $redirect_match['url'] ),
+					'keyword'      => isset( $redirect_match['keyword'] ) ? (string) $redirect_match['keyword'] : '',
+					'redirect_url' => isset( $redirect_match['url'] ) ? esc_url_raw( (string) $redirect_match['url'] ) : '',
 					'max_results'  => $max_results,
 					'results'      => array(),
 				)
@@ -495,18 +495,23 @@ class FILSWC_REST {
 	private static function execute_index_query( $query, $settings, $max_results ) {
 		global $wpdb;
 
-		$table_name   = FILSWC_Schema::get_table_name();
-		$scope_cols   = self::get_enabled_scope_columns( $settings );
-		$all_ft_cols  = array( 'title', 'description', 'short_desc', 'sku', 'categories', 'tags', 'attributes', 'custom_fields', 'taxonomies_text', 'price_html' );
-		$tokens       = self::tokenize_query( $query );
+		$table_name  = FILSWC_Schema::get_table_name();
+		$scope_cols  = self::get_enabled_scope_columns( $settings );
+		$all_ft_cols = array( 'title', 'description', 'short_desc', 'sku', 'categories', 'tags', 'attributes', 'custom_fields', 'taxonomies_text', 'price_html' );
+		$tokens      = self::tokenize_query( $query );
 
-		if ( empty( $tokens ) || empty( $scope_cols ) ) {
+		if ( empty( $tokens ) || empty( $scope_cols ) || ! is_string( $table_name ) || '' === $table_name ) {
+			return array();
+		}
+
+		$scope_cols = array_values( array_intersect( $scope_cols, $all_ft_cols ) );
+		if ( empty( $scope_cols ) ) {
 			return array();
 		}
 
 		$is_full_scope = ( count( $scope_cols ) === count( $all_ft_cols ) );
 		$scope_concat  = 'CONCAT_WS(\' \', ' . implode( ', ', $scope_cols ) . ')';
-		$stock_clause  = ! empty( $settings['exclude_out_of_stock'] ) ? " AND stock_status != 'outofstock'" : '';
+		$stock_sql     = ! empty( $settings['exclude_out_of_stock'] ) ? " AND stock_status != 'outofstock'" : '';
 
 		// Expand each token with configured synonyms if present.
 		$synonym_groups = self::parse_synonyms( isset( $settings['synonyms_raw'] ) ? (string) $settings['synonyms_raw'] : '' );
@@ -559,47 +564,51 @@ class FILSWC_REST {
 			$where_parts   = array(
 				'MATCH(title, description, short_desc, sku, categories, tags, attributes, custom_fields, taxonomies_text, price_html) AGAINST(%s IN BOOLEAN MODE)',
 			);
-			$prepare_args  = array( $boolean_query, $boolean_query );
+			$where_args    = array( $boolean_query );
 
 			if ( ! $is_full_scope ) {
 				foreach ( $token_variants as $variants ) {
 					$or_sql = array();
 					foreach ( $variants as $v ) {
-						$or_sql[]       = "{$scope_concat} LIKE %s";
-						$prepare_args[] = '%' . $wpdb->esc_like( $v ) . '%';
+						$or_sql[]     = "{$scope_concat} LIKE %s";
+						$where_args[] = '%' . $wpdb->esc_like( $v ) . '%';
 					}
 					$where_parts[] = '(' . implode( ' OR ', $or_sql ) . ')';
 				}
 			} elseif ( ! empty( $short_tokens ) ) {
 				foreach ( $short_tokens as $st ) {
-					$where_parts[]  = "{$scope_concat} LIKE %s";
-					$prepare_args[] = '%' . $wpdb->esc_like( $st ) . '%';
+					$where_parts[] = "{$scope_concat} LIKE %s";
+					$where_args[]  = '%' . $wpdb->esc_like( $st ) . '%';
 				}
 			}
 
+			$where_clause = implode( ' AND ', $where_parts ) . $stock_sql;
+
+			// Exact placeholder order: SELECT relevance (%s), FROM (%i), WHERE ($where_args), ORDER BY (%s), LIMIT (%d).
+			$prepare_args   = array( $boolean_query, $table_name );
+			$prepare_args   = array_merge( $prepare_args, $where_args );
 			$prepare_args[] = $wpdb->esc_like( $query ) . '%';
 			$prepare_args[] = $candidate_limit;
-			$where_sql      = implode( ' AND ', $where_parts ) . $stock_clause;
 
-			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- Whitelisted columns and prepared values.
-			$sql = $wpdb->prepare(
+			// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.InterpolatedNotPrepared,WordPress.DB.PreparedSQL.NotPrepared,WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Whitelisted columns/table and prepared bindings.
+			$query_sql = $wpdb->prepare(
 				"SELECT
 					product_id, title, short_desc, sku, categories, tags, tags_display, attributes, taxonomies_text, taxonomies_json, categories_json, tags_json, meta_values, price_html, thumb_url, permalink, add_to_cart_url{$extra_select},
 					MATCH(title, description, short_desc, sku, categories, tags, attributes, custom_fields, taxonomies_text, price_html) AGAINST(%s IN BOOLEAN MODE) AS relevance
-				FROM `{$table_name}`
-				WHERE {$where_sql}
+				FROM %i
+				WHERE {$where_clause}
 				ORDER BY (title LIKE %s) DESC, relevance DESC, title ASC
 				LIMIT %d",
 				$prepare_args
 			);
-
-			$rows = $wpdb->get_results( $sql, ARRAY_A );
+			$rows = $wpdb->get_results( $query_sql, ARRAY_A );
+			// phpcs:enable
 		}
 
 		// B) Short-token fallback (only when query has no 3+ char FULLTEXT tokens, e.g. 'tf', 'vg', 're').
 		if ( empty( $rows ) && empty( $ft_parts ) ) {
 			$like_parts = array();
-			$like_args  = array();
+			$like_args  = array( $table_name );
 
 			foreach ( $token_variants as $variants ) {
 				$or_sql = array();
@@ -610,31 +619,31 @@ class FILSWC_REST {
 				$like_parts[] = '(' . implode( ' OR ', $or_sql ) . ')';
 			}
 
-			if ( ! empty( $like_parts ) ) {
-				$like_args[] = $wpdb->esc_like( $query ) . '%';
-				$like_args[] = $candidate_limit;
-				$where_like  = implode( ' AND ', $like_parts ) . $stock_clause;
+			if ( count( $like_args ) > 1 ) {
+				$like_args[]  = $wpdb->esc_like( $query ) . '%';
+				$like_args[]  = $candidate_limit;
+				$where_clause = implode( ' AND ', $like_parts ) . $stock_sql;
 
-				// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- Whitelisted columns and prepared values.
-				$sql_fallback = $wpdb->prepare(
+				// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.InterpolatedNotPrepared,WordPress.DB.PreparedSQL.NotPrepared,WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Whitelisted columns/table and prepared bindings.
+				$fallback_sql = $wpdb->prepare(
 					"SELECT
 						product_id, title, short_desc, sku, categories, tags, tags_display, attributes, taxonomies_text, taxonomies_json, categories_json, tags_json, meta_values, price_html, thumb_url, permalink, add_to_cart_url{$extra_select},
 						1 AS relevance
-					FROM `{$table_name}`
-					WHERE {$where_like}
+					FROM %i
+					WHERE {$where_clause}
 					ORDER BY (title LIKE %s) DESC, title ASC
 					LIMIT %d",
 					$like_args
 				);
-
-				$rows = $wpdb->get_results( $sql_fallback, ARRAY_A );
+				$rows = $wpdb->get_results( $fallback_sql, ARRAY_A );
+				// phpcs:enable
 			}
 		}
 
 		// C) Indexed Fuzzy Matching fallback (uses ft_filswc_all prefix + idx_title_prefix, zero full-table scans).
 		$fuzzy_mode = isset( $settings['fuzzy_matching'] ) ? (string) $settings['fuzzy_matching'] : 'moderate';
 		if ( empty( $rows ) && 'disabled' !== $fuzzy_mode && self::mb_len( $query ) >= 3 ) {
-			$rows = self::execute_fuzzy_fallback( $tokens, $stock_clause, $fuzzy_mode, $max_results, $settings );
+			$rows = self::execute_fuzzy_fallback( $tokens, $stock_sql, $fuzzy_mode, $max_results, $settings );
 			return is_array( $rows ) ? $rows : array();
 		}
 
@@ -859,8 +868,12 @@ class FILSWC_REST {
 	private static function execute_fuzzy_fallback( $tokens, $stock_clause, $fuzzy_mode, $max_results, $settings = array() ) {
 		global $wpdb;
 
-		$table_name   = FILSWC_Schema::get_table_name();
-		$main_tok     = $tokens[0];
+		$table_name = FILSWC_Schema::get_table_name();
+		if ( ! is_string( $table_name ) || '' === $table_name || empty( $tokens ) ) {
+			return array();
+		}
+
+		$main_tok     = (string) $tokens[0];
 		$tok_len      = self::mb_len( $main_tok );
 		$max_distance = ( 'high' === $fuzzy_mode ) ? 3 : 2;
 
@@ -884,20 +897,26 @@ class FILSWC_REST {
 		$w_meta_cfg    = max( 0, min( 50, absint( isset( $settings['weight_meta'] ) ? $settings['weight_meta'] : 2 ) ) );
 		$extra_select  = ( $w_content_cfg > 0 ? ', LEFT(description, 4000) AS description' : '' ) . ( $w_meta_cfg > 0 ? ', custom_fields' : '' );
 
-		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Uses indexed ft_filswc_all and idx_title_prefix (trailing wildcard only).
-		$sql = $wpdb->prepare(
+		// Restrict stock filter to a strict allowlist so no arbitrary SQL is interpolated.
+		$safe_stock_clause = ( " AND stock_status != 'outofstock'" === $stock_clause ) ? $stock_clause : '';
+
+		// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching,WordPress.DB.PreparedSQL.InterpolatedNotPrepared,WordPress.DB.PreparedSQL.NotPrepared,PluginCheck.Security.DirectDB.UnescapedDBParameter -- Whitelisted index columns and allowlisted stock filter.
+		$fuzzy_sql = $wpdb->prepare(
 			"SELECT product_id, title, short_desc, sku, categories, tags, tags_display, attributes, taxonomies_text, taxonomies_json, categories_json, tags_json, meta_values, price_html, thumb_url, permalink, add_to_cart_url{$extra_select}
-			FROM `{$table_name}`
+			FROM %i
 			WHERE (
 				MATCH(title, description, short_desc, sku, categories, tags, attributes, custom_fields, taxonomies_text, price_html) AGAINST(%s IN BOOLEAN MODE)
 				OR title LIKE %s
-			) {$stock_clause}
-			LIMIT 120",
+			) {$safe_stock_clause}
+			LIMIT %d",
+			$table_name,
 			$boolean_prefix,
-			$wpdb->esc_like( $p2 ) . '%'
+			$wpdb->esc_like( $p2 ) . '%',
+			120
 		);
+		$candidates = $wpdb->get_results( $fuzzy_sql, ARRAY_A );
+		// phpcs:enable
 
-		$candidates = $wpdb->get_results( $sql, ARRAY_A );
 		if ( ! is_array( $candidates ) || empty( $candidates ) ) {
 			return array();
 		}
@@ -906,9 +925,16 @@ class FILSWC_REST {
 		$w_sku   = max( 0, min( 50, absint( isset( $settings['weight_sku'] ) ? $settings['weight_sku'] : 8 ) ) );
 		$w_tags  = max( 0, min( 50, absint( isset( $settings['weight_tags'] ) ? $settings['weight_tags'] : 5 ) ) );
 
+		$to_lower = static function ( $str ) {
+			return function_exists( 'mb_strtolower' ) ? mb_strtolower( $str, 'UTF-8' ) : strtolower( $str );
+		};
+		$sub_str  = static function ( $str, $start, $len ) {
+			return function_exists( 'mb_substr' ) ? mb_substr( $str, $start, $len, 'UTF-8' ) : substr( $str, $start, $len );
+		};
+
 		$scored = array();
 		foreach ( $candidates as $row ) {
-			$haystack = strtolower( $row['title'] . ' ' . $row['tags_display'] . ' ' . $row['categories'] . ' ' . $row['sku'] );
+			$haystack = $to_lower( (string) ( $row['title'] ?? '' ) . ' ' . (string) ( $row['tags_display'] ?? '' ) . ' ' . (string) ( $row['categories'] ?? '' ) . ' ' . (string) ( $row['sku'] ?? '' ) );
 			$words    = preg_split( '/[\s,;:|\/\-()]+/u', $haystack );
 			if ( ! is_array( $words ) ) {
 				continue;
@@ -917,7 +943,7 @@ class FILSWC_REST {
 			$total_dist = 0;
 			$matched    = true;
 			foreach ( array_slice( $tokens, 0, 4 ) as $tok ) {
-				$tok_low   = strtolower( $tok );
+				$tok_low   = $to_lower( (string) $tok );
 				$best_dist = 99;
 				foreach ( $words as $w ) {
 					if ( strlen( $w ) < 2 ) {
@@ -944,22 +970,22 @@ class FILSWC_REST {
 
 			if ( $matched ) {
 				$tie_bonus = 0;
-				$first_tok = strtolower( $tokens[0] );
-				$prefix3   = substr( $first_tok, 0, 3 );
-				if ( $w_title > 0 && false !== strpos( strtolower( (string) $row['title'] ), $prefix3 ) ) {
+				$first_tok = $to_lower( (string) $tokens[0] );
+				$prefix3   = $sub_str( $first_tok, 0, 3 );
+				if ( $w_title > 0 && false !== strpos( $to_lower( (string) ( $row['title'] ?? '' ) ), $prefix3 ) ) {
 					$tie_bonus += $w_title;
 				}
-				if ( $w_sku > 0 && false !== strpos( strtolower( (string) $row['sku'] ), $prefix3 ) ) {
+				if ( $w_sku > 0 && false !== strpos( $to_lower( (string) ( $row['sku'] ?? '' ) ), $prefix3 ) ) {
 					$tie_bonus += $w_sku;
 				}
-				if ( $w_tags > 0 && false !== strpos( strtolower( (string) $row['tags_display'] ), $prefix3 ) ) {
+				if ( $w_tags > 0 && false !== strpos( $to_lower( (string) ( $row['tags_display'] ?? '' ) ), $prefix3 ) ) {
 					$tie_bonus += $w_tags;
 				}
-				if ( $w_content_cfg > 0 && ! empty( $row['description'] ) && false !== strpos( strtolower( (string) $row['description'] ), $prefix3 ) ) {
+				if ( $w_content_cfg > 0 && ! empty( $row['description'] ) && false !== strpos( $to_lower( (string) $row['description'] ), $prefix3 ) ) {
 					$tie_bonus += $w_content_cfg;
 				}
 				if ( $w_meta_cfg > 0 ) {
-					$meta_hay = strtolower( (string) ( $row['attributes'] ?? '' ) . ' ' . (string) ( $row['custom_fields'] ?? '' ) . ' ' . (string) ( $row['meta_values'] ?? '' ) );
+					$meta_hay = $to_lower( (string) ( $row['attributes'] ?? '' ) . ' ' . (string) ( $row['custom_fields'] ?? '' ) . ' ' . (string) ( $row['meta_values'] ?? '' ) );
 					if ( '' !== trim( $meta_hay ) && false !== strpos( $meta_hay, $prefix3 ) ) {
 						$tie_bonus += $w_meta_cfg;
 					}
@@ -987,6 +1013,7 @@ class FILSWC_REST {
 		foreach ( $scored as &$item ) {
 			unset( $item['_fuzzy_score'], $item['_fuzzy_tie'], $item['description'], $item['custom_fields'] );
 		}
+		unset( $item );
 
 		return $scored;
 	}
@@ -1004,7 +1031,8 @@ class FILSWC_REST {
 			return $groups;
 		}
 		foreach ( $lines as $line ) {
-			$parts = array_values( array_unique( array_filter( array_map( 'trim', explode( ',', strtolower( $line ) ) ) ) ) );
+			$lower = function_exists( 'mb_strtolower' ) ? mb_strtolower( $line, 'UTF-8' ) : strtolower( $line );
+			$parts = array_values( array_unique( array_filter( array_map( 'trim', explode( ',', $lower ) ) ) ) );
 			if ( count( $parts ) >= 2 ) {
 				$groups[] = $parts;
 			}
@@ -1049,8 +1077,7 @@ class FILSWC_REST {
 				'taxonomy'   => $taxonomy,
 				'name__like' => $query,
 				'hide_empty' => true,
-				'number'     => $limit + 15,
-				'exclude'    => $exclude_ids,
+				'number'     => $limit + 15 + min( 50, count( $exclude_ids ) ),
 			)
 		);
 
@@ -1122,6 +1149,7 @@ class FILSWC_REST {
 		foreach ( $out as &$item ) {
 			unset( $item['priority'], $item['sort_key'] );
 		}
+		unset( $item );
 
 		return $out;
 	}

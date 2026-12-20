@@ -1,1042 +1,1370 @@
-# Translation (de_DE) for Fast Index Live Search for WooCommerce
+# Copyright (C) 2026 DaMa Dev
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Fast Index Live Search for WooCommerce 1.2.0\n"
+"Project-Id-Version: Fast Index Live Search for WooCommerce 1.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fast-index-live-search-for-woocommerce\n"
+"POT-Creation-Date: 2026-12-19 18:10+0000\n"
+"PO-Revision-Date: 2026-12-19 18:10+0000\n"
+"Last-Translator: Fast Index Live Search for WooCommerce\n"
+"Language-Team: de_DE\n"
+"Language: de_DE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: FILSWC i18n builder 1.3.0\n"
 "X-Domain: fast-index-live-search-for-woocommerce\n"
 
-msgid "Cerca nel catalogo prodotti..."
-msgstr "Produktkatalog durchsuchen..."
-
-msgid "Nessun prodotto trovato."
-msgstr "Keine Produkte gefunden."
-
-msgid "Vedi tutti i risultati"
-msgstr "Alle Ergebnisse anzeigen"
-
-msgid "Richiedi"
-msgstr "Anfragen"
-
-msgid "Cerca"
-msgstr "Suchen"
-
-msgid "Fast Index Live Search for WooCommerce richiede che WooCommerce sia installato e attivo."
+#: fast-index-live-search-for-woocommerce.php:964
+msgid "Fast Index Live Search for WooCommerce requires WooCommerce to be installed and active."
 msgstr "Fast Index Live Search for WooCommerce erfordert, dass WooCommerce installiert und aktiviert ist."
 
+#: fast-index-live-search-for-woocommerce.php:1008
+msgid "Support on Ko-fi"
+msgstr "Auf Ko-fi unterstützen"
+
+#: includes/class-filswc-admin.php:63
+#: includes/class-filswc-admin.php:64
 msgid "Fast Index Search"
 msgstr "Fast Index Search"
 
-msgid "Inizializzazione indicizzazione..."
+#: includes/class-filswc-admin.php:157
+msgid "Initializing indexing..."
 msgstr "Indexierung wird initialisiert..."
 
-msgid "Indicizzazione in corso:"
+#: includes/class-filswc-admin.php:158
+msgid "Indexing in progress:"
 msgstr "Indexierung läuft:"
 
-msgid "Indicizzazione completata con successo!"
+#: includes/class-filswc-admin.php:159
+msgid "Indexing completed successfully!"
 msgstr "Indexierung erfolgreich abgeschlossen!"
 
-msgid "Indicizzazione in pausa."
+#: includes/class-filswc-admin.php:160
+msgid "Indexing paused."
 msgstr "Indexierung pausiert."
 
-msgid "Operazione annullata."
+#: includes/class-filswc-admin.php:161
+msgid "Operation cancelled."
 msgstr "Vorgang abgebrochen."
 
-msgid "Errore temporaneo sul lotto, nuovo tentativo..."
-msgstr "Temporärer Batch-Fehler, erneuter Versuch..."
-
-msgid "Errore durante la chiamata di rete."
-msgstr "Fehler bei der Netzwerkanfrage."
-
-msgid "Rimozione righe orfane in corso..."
-msgstr "Verwaiste Zeilen werden entfernt..."
-
-msgid "Vuoi svuotare la tabella indice prima di ricostruire l’intero catalogo?"
-msgstr "Möchten Sie die Indextabelle vor dem Neuaufbau des gesamten Katalogs leeren?"
-
-msgid "Vuoi azzerare tutte le statistiche di ricerca raccolte?"
-msgstr "Möchten Sie alle gesammelten Suchstatistiken zurücksetzen?"
-
-msgid "Seleziona icona o logo per il pulsante Cerca"
-msgstr "Symbol oder Logo für die Schaltfläche Suchen auswählen"
-
-msgid "Usa immagine"
-msgstr "Bild verwenden"
-
-msgid "Rimuovi"
-msgstr "Entfernen"
-
-msgid "es. mp3"
-msgstr "z. B. mp3"
-
-msgid "es. /categoria/elettronica/"
-msgstr "z. B. /produkt-kategorie/elektronik/"
-
-msgid "Analisi campione prodotti in corso..."
-msgstr "Produktstichprobe wird analysiert..."
-
-msgid "Nessun campo personalizzato pubblico rilevato nel campione."
-msgstr "Keine öffentlichen benutzerdefinierten Felder in der Stichprobe gefunden."
-
-msgid "Errore durante il rilevamento dei campi personalizzati."
-msgstr "Fehler beim Erkennen der benutzerdefinierten Felder."
-
-msgid "Permessi insufficienti."
-msgstr "Unzureichende Berechtigungen."
-
-msgid "Non hai i permessi per accedere a questa pagina."
-msgstr "Sie haben keine Berechtigung, auf diese Seite zuzugreifen."
-
-msgid "Salvato"
-msgstr "Gespeichert"
-
-msgid "Fast Index Live Search for WooCommerce"
-msgstr "Fast Index Live Search for WooCommerce"
-
-msgid "Motore di ricerca MySQL 8 / InnoDB FULLTEXT con tabella indice dedicata per cataloghi WooCommerce ad alto volume."
-msgstr "MySQL 8 / InnoDB FULLTEXT-Suchmaschine mit dedizierter Indextabelle für große WooCommerce-Kataloge."
-
-msgid "Impostazioni salvate correttamente."
-msgstr "Einstellungen erfolgreich gespeichert."
-
-msgid "Statistiche di ricerca azzerate correttamente."
-msgstr "Suchstatistiken erfolgreich zurückgesetzt."
-
-msgid "1. Ricerca e Indice"
-msgstr "1. Suche & Index"
-
-msgid "2. Tendina e Pannello Dettagli"
-msgstr "2. Dropdown & Detailpanel"
-
-msgid "3. Aspetto, Lingua e Layout"
-msgstr "3. Design, Sprache & Layout"
-
-msgid "4. Reindirizzamenti e Indicizzazione"
-msgstr "4. Weiterleitungen & Indexierung"
-
-msgid "5. Statistiche di Ricerca"
-msgstr "5. Suchstatistiken"
-
-msgid "Campi inclusi nella ricerca (indice FULLTEXT)"
-msgstr "In der Suche enthaltene Felder (FULLTEXT-Index)"
-
-msgid "Scegli quali dati del prodotto vengono analizzati e cercati dal motore di ricerca."
-msgstr "Wählen Sie aus, welche Produktdaten von der Suchmaschine analysiert und durchsucht werden."
-
-msgid "Titolo prodotto"
-msgstr "Produkttitel"
-
-msgid "Descrizione completa"
-msgstr "Vollständige Beschreibung"
-
-msgid "Descrizione breve"
-msgstr "Kurzbeschreibung"
-
-msgid "Codice SKU"
-msgstr "SKU"
-
-msgid "Categorie prodotto"
-msgstr "Produktkategorien"
-
-msgid "Tag prodotto"
-msgstr "Produkt-Tags"
-
-msgid "Attributi WooCommerce (pa_*)"
-msgstr "WooCommerce-Attribute (pa_*)"
-
-msgid "Campi personalizzati (ACF / meta)"
-msgstr "Benutzerdefinierte Felder (ACF / meta)"
-
-msgid "Tolleranza refusi e Sinonimi"
-msgstr "Tippfehlertoleranz & Synonyme"
-
-msgid "Ricerca approssimata (tolleranza errori)"
-msgstr "Unscharfe Suche (Tippfehlertoleranz)"
-
-msgid "Disabilitata (solo corrispondenza esatta)"
-msgstr "Deaktiviert (nur exakte Übereinstimmung)"
-
-msgid "Normale (tollera 1-2 errori di battitura)"
-msgstr "Moderat (toleriert 1–2 Tippfehler)"
-
-msgid "Forte (tollera più varianti ortografiche)"
-msgstr "Hoch (toleriert mehr Schreibvarianten)"
-
-msgid "Entra in azione automaticamente quando la ricerca esatta non trova risultati."
-msgstr "Wird automatisch ausgelöst, wenn die exakte Suche keine Ergebnisse liefert."
-
-msgid "Sinonimi personalizzati (1 gruppo per riga)"
-msgstr "Benutzerdefinierte Synonyme (1 Gruppe pro Zeile)"
-
-msgid "Inserisci termini equivalenti separati da virgola, un gruppo per riga."
-msgstr "Geben Sie kommagetrennte gleichwertige Begriffe ein, eine Gruppe pro Zeile."
-
-msgid "Campi personalizzati (ACF / meta) e Prefissi tag"
-msgstr "Benutzerdefinierte Felder (ACF / meta) & Tag-Präfixe"
-
-msgid "Rileva campi personalizzati (su richiesta)"
-msgstr "Benutzerdefinierte Felder erkennen (auf Abruf)"
-
-msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti oppure inserisci le chiavi manualmente."
-msgstr "Bei Katalogen mit über 100.000 Produkten werden Meta-Felder beim Laden nicht gescannt. Klicken Sie oben, um die letzten 500 Produkte zu prüfen, oder geben Sie Schlüssel manuell ein."
-
-msgid "Nessun campo selezionato o rilevato al momento. Usa il pulsante “Rileva campi personalizzati” oppure inserisci le chiavi qui sotto."
-msgstr "Noch keine Felder ausgewählt oder erkannt. Nutzen Sie „Benutzerdefinierte Felder erkennen“ oder geben Sie Schlüssel unten ein."
-
-msgid "Chiavi meta manuali ricercabili (separate da virgola)"
-msgstr "Manuelle durchsuchbare Meta-Schlüssel (kommagetrennt)"
-
-msgid "Prefissi tag per ricerca e ordine di priorità (separati da virgola)"
-msgstr "Tag-Präfixe für Suche & Prioritätsreihenfolge (kommagetrennt)"
-
-msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. L’ordine dei prefissi stabilisce anche la priorità con cui i tag vengono ordinati a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
-msgstr "Indiziert sowohl das vollständige Tag als auch den bereinigten Wert nach dem Doppelpunkt. Die Präfix-Reihenfolge bestimmt zudem die Anzeigepriorität (alphabetisch pro Gruppe, dann übrige Tags)."
-
-msgid "Esclusi dall’indice (non indicizzati né ricercabili)"
-msgstr "Vom Index ausgeschlossen (nicht indiziert oder durchsuchbar)"
-
-msgid "Escludi prodotti esauriti dai risultati"
-msgstr "Nicht vorrätige Produkte aus Ergebnissen ausschließen"
-
-msgid "Categorie escluse dall’indice (ID o slug separati da virgola)"
-msgstr "Vom Index ausgeschlossene Kategorien (kommagetrennte IDs oder Slugs)"
-
-msgid "Queste categorie non verranno salvate nell’indice di ricerca né mostrate nei risultati (nessuna lettura massiva al caricamento pagina)."
-msgstr "Diese Kategorien werden nicht im Suchindex gespeichert und nicht angezeigt (keine schweren Abfragen beim Laden)."
-
-msgid "Tag esclusi dall’indice (ID o slug separati da virgola)"
-msgstr "Vom Index ausgeschlossene Tags (kommagetrennte IDs oder Slugs)"
-
-msgid "Questi tag non verranno salvati nell’indice né usati nella ricerca (ottimizzato per cataloghi con oltre 10.460 tag)."
-msgstr "Diese Tags werden nicht indiziert oder durchsucht (optimiert für Kataloge mit über 10.460 Tags)."
-
-msgid "Comportamento e Testi della Tendina"
-msgstr "Dropdown-Verhalten & Texte"
-
-msgid "Numero massimo di risultati (1–50)"
-msgstr "Maximale Ergebnisse (1–50)"
-
-msgid "Predefinito: 20. Applicato sia al limite della query SQL sia alla tendina visiva."
-msgstr "Standard: 20. Gilt sowohl für das SQL-Limit als auch für das Dropdown."
-
-msgid "Caratteri minimi per avviare la ricerca (1–5)"
-msgstr "Mindestzeichen zum Starten der Suche (1–5)"
-
-msgid "Numero minimo di caratteri digitati prima di inviare la richiesta al server."
-msgstr "Mindestanzahl eingegebener Zeichen vor dem Senden der Serveranfrage."
-
-msgid "Ritardo di digitazione in ms (attesa prima della ricerca)"
-msgstr "Tippverzögerung in ms (Wartezeit vor Suche)"
-
-msgid "Testo suggerito nella barra di ricerca"
-msgstr "Platzhaltertext der Suchleiste"
-
-msgid "Messaggio \"Nessun risultato\""
-msgstr "Meldung „Keine Ergebnisse“"
-
-msgid "Testo \"Vedi tutti i risultati\""
-msgstr "Text für \"Alle Ergebnisse anzeigen\""
-
-msgid "Cronologia ricerche utente"
-msgstr "Benutzer-Suchverlauf"
-
-msgid "Mostra le ricerche recenti salvate nel browser quando la barra viene selezionata"
-msgstr "Letzte Browser-Suchanfragen anzeigen, wenn die Suchleiste fokussiert wird"
-
-msgid "Composizione a Segnaposto Universali (Token)"
-msgstr "Universelle Platzhalter-Komposition (Tokens)"
-
-msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Clicca un segnaposto per inserirlo nel campo attivo; i separatori attorno a valori vuoti vengono rimossi automaticamente."
-msgstr "Passen Sie die Textzusammensetzung pro Ergebniszeile und im Detailpanel für jeden Shop an. Klicken Sie auf einen Token zum Einfügen; leere Trennzeichen werden automatisch entfernt."
-
-msgid "Segnaposto disponibili"
-msgstr "Verfügbare Tokens"
-
-msgid "Formato titolo risultato"
-msgstr "Vorlage für Ergebnistitel"
-
-msgid "Formato riga metadati risultato"
-msgstr "Vorlage für Ergebnis-Metazeile"
-
-msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {categories} · {meta:marca}\"."
-msgstr "Beispiele: „{categories} · {tags}“, „{sku} · {categories} · {meta:marke}“."
-
-msgid "Formato descrizione breve risultato"
-msgstr "Vorlage für Kurzbeschreibung"
-
-msgid "Formato metadati Pannello Dettagli"
-msgstr "Detailpanel-Metadatenvorlage"
-
-msgid "Se usi nuovi segnaposto {meta:nome_campo}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
-msgstr "Wenn Sie neue {meta:feldname}-Tokens verwenden, aktualisieren Sie den Index in Tab 4."
-
-msgid "Filtri solo visivi (restano indicizzati e ricercabili)"
-msgstr "Nur visuelle Filter (bleiben indiziert & durchsuchbar)"
-
-msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, categorie o tag soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
-msgstr "Anders als in Tab 1 blenden diese Optionen Präfixe, Kategorien oder Tags nur visuell aus, während sie voll durchsuchbar bleiben."
-
-msgid "Nascondi i prefissi dei tag nella sola visualizzazione (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
-msgstr "Tag-Präfixe nur in der Anzeige ausblenden (z. B. „Vasco Rossi“ statt „Artista: Vasco Rossi“)"
-
-msgid "Categorie nascoste solo dalla visualizzazione (ID o slug separati da virgola)"
-msgstr "Nur aus der Anzeige ausgeblendete Kategorien (kommagetrennte IDs oder Slugs)"
-
-msgid "I prodotti di queste categorie restano ricercabili, ma le etichette non compaiono nei risultati né nei gruppi in alto."
-msgstr "Produkte in diesen Kategorien bleiben durchsuchbar, die Labels erscheinen jedoch weder in Ergebnissen noch in den oberen Gruppen."
-
-msgid "Tag nascosti solo dalla visualizzazione (ID o slug separati da virgola)"
-msgstr "Nur aus der Anzeige ausgeblendete Tags (kommagetrennte IDs oder Slugs)"
-
-msgid "I prodotti con questi tag restano ricercabili, ma il tag viene nascosto nella tendina e nel Pannello Dettagli."
-msgstr "Produkte mit diesen Tags bleiben durchsuchbar, das Tag selbst wird jedoch im Dropdown und Detailpanel ausgeblendet."
-
-msgid "Elementi visibili e Gruppi nella lista risultati"
-msgstr "Sichtbare Elemente & Ergebnisgruppen"
-
-msgid "Immagine miniatura"
-msgstr "Vorschaubild"
-
-msgid "Categorie per prodotto"
-msgstr "Kategorien pro Produkt"
-
-msgid "Tag per prodotto"
-msgstr "Tags pro Produkt"
-
-msgid "Sezione Categorie in alto"
-msgstr "Kategorien-Bereich oben"
-
-msgid "Sezione Tag in alto"
-msgstr "Tags-Bereich oben"
-
-msgid "Prezzo"
-msgstr "Preis"
-
-msgid "Pulsante azione"
-msgstr "Aktionsbutton"
-
-msgid "Limite caratteri descrizione breve"
-msgstr "Zeichenlimit Kurzbeschreibung"
-
-msgid "Pannello Dettagli laterale e Pulsante Azione"
-msgstr "Seitliches Detailpanel & Aktionsschaltfläche"
-
-msgid "Pannello Dettagli al passaggio del mouse"
-msgstr "Detailpanel beim Überfahren mit der Maus"
-
-msgid "Mostra il Pannello Dettagli laterale quando si passa sopra un risultato"
-msgstr "Seitliches Detailpanel beim Überfahren eines Ergebnisses anzeigen"
-
-msgid "Selettore quantità (- / +)"
-msgstr "Mengenauswahl (- / +)"
-
-msgid "Mostra selettore quantità accanto al pulsante nel Pannello Dettagli"
-msgstr "Mengenauswahl neben der Schaltfläche im Detailpanel anzeigen"
-
-msgid "Testo pulsante azione"
-msgstr "Text des Aktionsbuttons"
-
-msgid "Comportamento pulsante azione"
-msgstr "Verhalten des Aktionsbuttons"
-
-msgid "Aggiunta diretta al carrello (?add-to-cart=ID)"
-msgstr "Direkt in den Warenkorb (?add-to-cart=ID)"
-
-msgid "Collegamento diretto alla scheda prodotto"
-msgstr "Direkter Link zur Produktseite"
-
-msgid "Lingue Bacheca e Barra Pubblica"
-msgstr "Admin- & Frontend-Sprachen"
-
-msgid "Lingua Bacheca del Plugin"
-msgstr "Plugin-Admin-Sprache"
-
-msgid "Lingua Barra di Ricerca sul Sito"
-msgstr "Sprache der Suchleiste im Shop"
-
-msgid "Scegli la lingua per le etichette di sistema della tendina e dei risultati sul sito, indipendentemente dalla bacheca."
-msgstr "Wählen Sie die Sprache für Dropdown- und Ergebnisbeschriftungen unabhängig vom Dashboard."
-
-msgid "Aspetto, Dispositivi Mobili e Caricamento"
-msgstr "Design, Mobilgeräte & Laden"
-
-msgid "Mostra pulsante Cerca"
-msgstr "Suchbutton anzeigen"
-
-msgid "Visualizza il pulsante di invio all’interno della barra"
-msgstr "Zeigt den Absenden-Button innerhalb der Suchleiste an"
-
-msgid "Larghezza massima barra (px)"
-msgstr "Maximale Suchleistenbreite (px)"
-
-msgid "0 = larghezza piena al 100% del contenitore."
-msgstr "0 = volle 100 % Containerbreite."
-
-msgid "Arrotondamento bordi (px)"
-msgstr "Eckenradius (px)"
-
-msgid "Indicatore di caricamento"
-msgstr "Ladeanzeige"
-
-msgid "Mostra rotellina animata durante il caricamento dei risultati"
-msgstr "Animierten Spinner beim Laden der Ergebnisse anzeigen"
-
-msgid "Schermo intero mobile e Sfondo oscurato"
-msgstr "Mobiler Vollbildmodus & Abgedunkelter Hintergrund"
-
-msgid "Apri ricerca a schermo intero sui dispositivi mobili"
-msgstr "Suche auf Mobilgeräten im Vollbild öffnen"
-
-msgid "Oscura lo sfondo della pagina quando la tendina è aperta"
-msgstr "Seitenhintergrund abdunkeln, wenn das Dropdown geöffnet ist"
-
-msgid "Soglia schermo mobile (px)"
-msgstr "Mobiler Schwellenwert (px)"
-
-msgid "Contenuto pulsante Cerca"
-msgstr "Inhalt der Schaltfläche Suchen"
-
-msgid "Icona lente predefinita"
-msgstr "Standard-Lupensymbol"
-
-msgid "Immagine o logo personalizzato (Libreria Media)"
-msgstr "Benutzerdefiniertes Bild oder Logo (Mediathek)"
-
-msgid "Solo testo"
-msgstr "Nur Text"
-
-msgid "Icona + Testo"
-msgstr "Symbol + Text"
-
-msgid "Testo pulsante Cerca"
-msgstr "Suchbutton-Text"
-
-msgid "Logo / Icona personalizzata"
-msgstr "Eigenes Logo / Symbol"
-
-msgid "Carica / Scegli logo pulsante"
-msgstr "Button-Logo hochladen / wählen"
-
-msgid "Animazione visiva"
-msgstr "Visuelle Animation"
-
-msgid "Nessuna animazione"
-msgstr "Keine Animation"
-
-msgid "Ingrandimento leggero al passaggio del cursore"
-msgstr "Leichter Zoom beim Überfahren"
-
-msgid "Riflesso luminoso al passaggio del cursore"
-msgstr "Lichtglanz-Effekt beim Überfahren"
-
-msgid "Espansione morbida della barra alla selezione"
-msgstr "Sanfte Erweiterung der Suchleiste bei Fokus"
-
-msgid "Tavolozza Colori"
-msgstr "Farbpalette"
-
-msgid "Chiaro"
-msgstr "Hell"
-
-msgid "Scuro"
-msgstr "Dunkel"
-
-msgid "Sfondo barra ricerca"
-msgstr "Suchleisten-Hintergrund"
-
-msgid "Testo digitato nella barra"
-msgstr "Eingabetext in der Leiste"
-
-msgid "Sfondo pulsante Cerca"
-msgstr "Hintergrund Schaltfläche Suchen"
-
-msgid "Sfondo pulsante Cerca al passaggio"
-msgstr "Hintergrund Schaltfläche Suchen (Hover)"
-
-msgid "Sfondo tendina risultati"
-msgstr "Hintergrund Ergebnis-Dropdown"
-
-msgid "Sfondo riga al passaggio"
-msgstr "Zeilenhintergrund beim Überfahren"
-
-msgid "Testo tendina risultati"
-msgstr "Text Ergebnis-Dropdown"
-
-msgid "Evidenziazione parola cercata"
-msgstr "Hervorhebung des Suchbegriffs"
-
-msgid "Colore bordi e divisori"
-msgstr "Farbe für Ränder & Trennlinien"
-
-msgid "Sfondo Pannello Dettagli"
-msgstr "Hintergrund Detailpanel"
-
-msgid "Testo Pannello Dettagli"
-msgstr "Text Detailpanel"
-
-msgid "Sfondo pulsante azione"
-msgstr "Aktionsbutton-Hintergrund"
-
-msgid "Sfondo pulsante azione al passaggio"
-msgstr "Hintergrund Aktionsschaltfläche (Hover)"
-
-msgid "Anteprima Live in Bacheca"
-msgstr "Live-Vorschau im Admin"
-
-msgid "Si aggiorna in tempo reale al variare di colori, bordi, pulsante Cerca, animazioni e Pannello Dettagli."
-msgstr "Aktualisiert sich in Echtzeit bei Änderungen an Farben, Rahmen, Suchschaltfläche, Animationen und Detailpanel."
-
-msgid "CATEGORIE:"
-msgstr "KATEGORIEN:"
-
-msgid "Cuffie da studio con cancellazione attiva del rumore e custodia da viaggio."
-msgstr "Studio-Kopfhörer mit aktiver Geräuschunterdrückung und Reiseetui."
-
-msgid "Reindirizzamenti Rapidi 302 (esecuzione immediata)"
-msgstr "Schnelle 302-Weiterleitungen (sofortige Ausführung)"
-
-msgid "Associa parole chiave esatte a un indirizzo di destinazione. Quando l’utente invia la ricerca avviene un reindirizzamento 302 immediato; nella tendina appare subito il collegamento rapido."
-msgstr "Ordnen Sie exakte Schlüsselwörter einer Ziel-URL zu. Beim Absenden erfolgt eine sofortige 302-Weiterleitung; im Dropdown erscheint ein Direktlink."
-
-msgid "Parola chiave esatta"
-msgstr "Exaktes Schlüsselwort"
-
-msgid "Indirizzo di destinazione"
-msgstr "Ziel-URL"
-
-msgid "Azione"
-msgstr "Aktion"
-
-msgid "+ Aggiungi regola"
-msgstr "+ Regel hinzufügen"
-
-msgid "Shortcode e Sostituzione Barra WooCommerce"
-msgstr "Shortcode & WooCommerce-Suchleisten-Ersatz"
-
-msgid "Shortcode"
-msgstr "Shortcode"
-
-msgid "Attributi opzionali: placeholder=\"...\" class=\"...\""
-msgstr "Optionale Attribute: placeholder=\"...\" class=\"...\""
-
-msgid "Sostituisci barra WooCommerce"
-msgstr "WooCommerce-Suchleiste ersetzen"
-
-msgid "Sostituisci automaticamente la barra di ricerca predefinita di WooCommerce"
-msgstr "Standard-Suchleiste von WooCommerce automatisch ersetzen"
-
-msgid "Prodotti per blocco di indicizzazione (25–500)"
-msgstr "Produkte pro Indexierungsstapel (25–500)"
-
-msgid "Applica valore consigliato (%d)"
-msgstr "Empfohlenen Wert anwenden (%d)"
-
-msgid "Calcolato automaticamente in base a memoria PHP, tempo di esecuzione massimo e numero di prodotti, ma modificabile manualmente."
-msgstr "Automatisch berechnet aus PHP-Speicherlimit, maximaler Laufzeit und Produktanzahl, aber manuell änderbar."
-
-msgid "Risorse Server e Calibrazione Lotti"
-msgstr "Server-Ressourcen & Batch-Kalibrierung"
-
-msgid "Limite memoria PHP"
-msgstr "PHP-Speicherlimit"
-
-msgid "Tempo massimo esecuzione"
-msgstr "Maximale Ausführungszeit"
-
-msgid "Versione PHP"
-msgstr "PHP-Version"
-
-msgid "Blocco sicuro consigliato"
-msgstr "Empfohlener sicherer Stapel"
-
-msgid "prodotti"
-msgstr "Produkte"
-
-msgid "Stato Tabella Indice e Indicizzazione a Lotti"
-msgstr "Indextabellen-Status & Stapel-Indexierung"
-
-msgid "Prodotti Pubblicati"
-msgstr "Veröffentlichte Produkte"
-
-msgid "Prodotti Indicizzati"
-msgstr "Indexierte Produkte"
-
-msgid "Dimensione Tabella"
-msgstr "Tabellengröße"
-
-msgid "Ultimo aggiornamento"
-msgstr "Zuletzt aktualisiert"
-
-msgid "Mai"
-msgstr "Nie"
-
-msgid "Svuota completamente l’indice prima di avviare (consigliato dopo modifiche a campi o esclusioni)"
-msgstr "Index vor dem Start vollständig leeren (empfohlen nach Änderungen an Feldern oder Ausschlüssen)"
-
-msgid "Indicizza / Aggiorna catalogo"
-msgstr "Katalog indexieren / aktualisieren"
-
-msgid "Pausa"
+#: includes/class-filswc-admin.php:162
+#: includes/class-filswc-admin.php:1728
+msgid "Pause"
 msgstr "Pause"
 
-msgid "Annulla"
-msgstr "Abbrechen"
-
-msgid "Rimuovi righe orfane"
-msgstr "Verwaiste Zeilen bereinigen"
-
-msgid "Pronto per l’indicizzazione."
-msgstr "Bereit zur Indexierung."
-
-msgid "Statistiche di Ricerca e Parole Critiche"
-msgstr "Suchstatistiken & Kritische Suchbegriffe"
-
-msgid "Esporta CSV"
-msgstr "CSV exportieren"
-
-msgid "Azzera statistiche"
-msgstr "Statistiken zurücksetzen"
-
-msgid "Abilita raccolta delle statistiche di ricerca nella tabella dedicata wp_filswc_analytics"
-msgstr "Erfassung von Suchstatistiken in der dedizierten Tabelle wp_filswc_analytics aktivieren"
-
-msgid "Ricerche nella tendina"
-msgstr "Dropdown-Suchen"
-
-msgid "Ricerche da pagina risultati"
-msgstr "Abgesendete Suchen"
-
-msgid "% Ricerche con risultati"
-msgstr "% Suchen mit Ergebnissen"
-
-msgid "Ricerche critiche senza risultati"
-msgstr "Kritische Suchanfragen ohne Ergebnisse"
-
-msgid "Parole cercate dagli utenti che hanno restituito zero prodotti. Utili per aggiungere sinonimi nella Scheda 1."
-msgstr "Suchanfragen ohne Treffer. Nützlich, um Synonyme in Tab 1 zu ergänzen."
-
-msgid "Nessuna ricerca critica registrata finora."
-msgstr "Noch keine kritischen Suchen erfasst."
-
-msgid "Parola cercata"
-msgstr "Gesuchter Begriff"
-
-msgid "Ripetizioni (0 risultati)"
-msgstr "Wiederholungen (0 Treffer)"
-
-msgid "Ultima ricerca"
-msgstr "Zuletzt gesucht"
-
-msgid "Ricerche più frequenti (Tendina)"
-msgstr "Häufigste Suchen (Dropdown)"
-
-msgid "Nessun dato disponibile."
-msgstr "Noch keine Daten verfügbar."
-
-msgid "Ricerche"
-msgstr "Suchen"
-
-msgid "Risultati"
-msgstr "Ergebnisse"
-
-msgid "Ricerche più frequenti (Invio Modulo)"
-msgstr "Häufigste Suchen (Absenden)"
-
-msgid "Salva tutte le impostazioni"
-msgstr "Alle Einstellungen speichern"
-
-msgid "Ripristina predefiniti"
-msgstr "Standardwerte wiederherstellen"
-
-msgid "Automatico (lingua del sito WordPress)"
-msgstr "Automatisch (WordPress-Seitensprache)"
-
-msgid "Illimitata (-1)"
-msgstr "Unbegrenzt (-1)"
-
-msgid "Illimitato (0 s)"
-msgstr "Unbegrenzt (0 s)"
-
-msgid "Ricerca in corso..."
-msgstr "Suche läuft..."
-
-msgid "Errore temporaneo nella ricerca. Riprova."
-msgstr "Temporärer Suchfehler. Bitte erneut versuchen."
-
-msgid "Vai alla categoria dedicata"
-msgstr "Zur dedizierten Kategorie wechseln"
-
-msgid "Apri collegamento"
-msgstr "Link öffnen"
-
-msgid "SKU:"
-msgstr "SKU:"
-
-msgid "Categorie:"
-msgstr "Kategorien:"
-
-msgid "Tag:"
-msgstr "Tags:"
-
-msgid "CATEGORIE"
-msgstr "KATEGORIEN"
-
-msgid "TAG"
-msgstr "TAGS"
-
-msgid "PRODOTTI"
-msgstr "PRODUKTE"
-
-msgid "Ricerche recenti"
-msgstr "Letzte Suchen"
-
-msgid "Cancella"
-msgstr "Löschen"
-
-msgid "Chiudi"
-msgstr "Schließen"
-
-msgid "Cerca prodotti"
-msgstr "Produkte suchen"
-
-msgid "Pulisci ricerca"
-msgstr "Suche leeren"
-
-msgid "Risultati ricerca"
-msgstr "Suchergebnisse"
-
-msgid "Altezza massima tendina e Pannello Dettagli (px)"
-msgstr "Maximale Höhe von Dropdown & Detailpanel (px)"
-
-msgid "Predefinito: 450 px (intervallo 220–900 px). Regola l’altezza massima prima dello scorrimento interno."
-msgstr "Standard: 450 px (Bereich 220–900 px). Legt die maximale Höhe vor dem internen Scrollen fest."
-
-msgid "Adattamento immagini (miniatura e Pannello Dettagli)"
-msgstr "Bildanpassung (Vorschaubild & Detailpanel)"
-
-msgid "Ritaglia e riempi il riquadro (cover)"
-msgstr "Zuschneiden und ausfüllen (cover)"
-
-msgid "Immagine intera senza tagli per formati rettangolari (contain)"
-msgstr "Vollständiges unbeschnittenes Bild für Rechteckformate (contain)"
-
-msgid "Scegli “contain” se usi copertine o immagini rettangolari che non devono essere tagliate."
-msgstr "Wähle „contain“, wenn du Cover oder rechteckige Bilder verwendest, die nicht beschnitten werden sollen."
-
-msgid "Modalità anteprima"
-msgstr "Vorschaumodus"
-
-msgid "Desktop"
-msgstr "Desktop"
-
-msgid "Mobile"
-msgstr "Mobil"
-
-msgid "Si aggiorna in tempo reale al variare di colori, bordi, altezza tendina, formato immagini, pulsante Cerca e Pannello Dettagli."
-msgstr "Aktualisiert sich in Echtzeit bei Änderungen von Farben, Rahmen, Dropdown-Höhe, Bildformat, Suchbutton und Detailpanel."
-
-msgid "Campi rilevati dal campione:"
-msgstr "Aus Stichprobe erkannte Felder:"
-
-msgid "Cerca o seleziona..."
-msgstr "Suchen oder auswählen..."
-
-msgid "Digita per cercare termini tra tutte le tassonomie (max 30 risultati)..."
-msgstr "Tippen, um Begriffe in allen Taxonomien zu suchen (max. 30 Ergebnisse)..."
-
-msgid "Nessuna opzione corrispondente."
-msgstr "Keine passenden Optionen."
-
-msgid "Aggiungi"
-msgstr "Hinzufügen"
-
-msgid "Nuovo prefisso (es. Artista:) e premi Invio"
-msgstr "Neues Präfix (z. B. Künstler:) und Enter drücken"
-
-msgid "Sposta prima"
-msgstr "Nach vorne verschieben"
-
-msgid "Sposta dopo"
-msgstr "Nach hinten verschieben"
-
-msgid "Cerca segnaposto ({title}, {tax:...}, {meta:...}) per inserirlo nel campo attivo..."
-msgstr "Platzhalter ({title}, {tax:...}, {meta:...}) suchen und in aktives Feld einfügen..."
-
-msgid "Inserimento nel campo:"
-msgstr "Einfügen in Feld:"
-
-msgid "Aggiungi chiave meta:"
-msgstr "Meta-Schlüssel hinzufügen:"
-
-msgid "Elementi Risultato"
-msgstr "Ergebnis-Elemente"
-
-msgid "Sezioni in Alto (Gruppi)"
-msgstr "Obere Bereiche (Gruppen)"
-
-msgid "Tassonomie e Attributi nei Metadati"
-msgstr "Taxonomien & Attribute in Metadaten"
-
-msgid "Sezione %s in alto"
-msgstr "Bereich %s oben"
-
-msgid "Campi Base"
-msgstr "Basisfelder"
-
-msgid "Tassonomie Prodotto"
-msgstr "Produkttaxonomien"
-
-msgid "Attributi Prodotto"
-msgstr "Produktattribute"
-
-msgid "Campi Meta / ACF"
-msgstr "Meta- / ACF-Felder"
-
-msgid "Campo Meta / ACF personalizzato"
-msgstr "Benutzerdefiniertes Meta- / ACF-Feld"
-
-msgid "Scegli campi base, tassonomie prodotto, attributi pa_* e campi personalizzati inclusi nella ricerca FULLTEXT. Clicca nel riquadro e digita per filtrare e aggiungere."
-msgstr "Wählen Sie Basisfelder, Produkttaxonomien, pa_*-Attribute und benutzerdefinierte Felder für die FULLTEXT-Suche. Klicken Sie in das Feld und tippen Sie zum Filtern."
-
-msgid "Per cataloghi con oltre 100.000 prodotti i campi meta non vengono scansionati all’apertura della pagina. Premi il pulsante sopra per campionare gli ultimi 500 prodotti (con valori di esempio) oppure digita una chiave personalizzata."
-msgstr "Bei Katalogen mit über 100.000 Produkten werden Meta-Felder beim Laden nicht gescannt. Klicken Sie oben, um die letzten 500 Produkte zu prüfen, oder geben Sie einen Schlüssel ein."
-
-msgid "Prefissi tag per ricerca e ordine di priorità"
-msgstr "Tag-Präfixe für Suche & Prioritätsreihenfolge"
-
-msgid "Indicizza sia il tag completo sia il valore ripulito dopo i due punti. Usa le frecce sui chip per stabilire l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo, seguiti dagli altri tag)."
-msgstr "Indiziert sowohl das vollständige Tag als auch den bereinigten Wert nach dem Doppelpunkt. Pfeile auf den Chips legen die Anzeigereihenfolge fest (alphabetisch je Gruppe)."
-
-msgid "Cerca ed escludi categorie, tag, brand, tassonomie, campi o attributi dall’indicizzazione. La ricerca interroga al massimo 30 termini per volta per restare istantanea su cataloghi con oltre 10.460 tag."
-msgstr "Suchen und schließen Sie Kategorien, Tags, Marken, Taxonomien, Felder oder Attribute von der Indizierung aus (max. 30 Begriffe pro Abfrage für 10.460+ Tags)."
-
-msgid "Personalizza esattamente come vengono composti i testi in ogni riga e nel Pannello Dettagli, per qualsiasi tipo di negozio. Seleziona prima uno dei 4 campi qui sotto, poi scegli un segnaposto dal menu a tendina ricercabile per inserirlo al cursore."
-msgstr "Passen Sie die Textformatierung für jede Ergebniszeile und das Detailpanel an. Wählen Sie zuerst eines der 4 Felder unten und dann einen Platzhalter aus dem durchsuchbaren Menü."
-
-msgid "Esempi: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marca}\"."
-msgstr "Beispiele: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:marke}\"."
-
-msgid "Se usi nuovi segnaposto {meta:nome_campo}, {tax:...} o {attr:...}, aggiorna l’indice nella Scheda 4 per salvarli in tabella."
-msgstr "Wenn Sie neue {meta:feldname}-, {tax:...}- oder {attr:...}-Platzhalter nutzen, aktualisieren Sie den Index in Tab 4."
-
-msgid "A differenza della Scheda 1, queste opzioni nascondono prefissi, tassonomie, categorie, tag o campi soltanto alla vista nella tendina e nel Pannello Dettagli, mantenendoli pienamente attivi nella ricerca."
-msgstr "Im Gegensatz zu Tab 1 blenden diese Optionen Präfixe, Taxonomien, Kategorien, Tags oder Felder nur optisch im Dropdown und Detailpanel aus, sie bleiben aber voll durchsuchbar."
-
-msgid "Scegli quali elementi mostrare per ogni prodotto e quali sezioni raggruppate (Categorie, Tag, Brand o altre tassonomie) visualizzare in alto nella tendina."
-msgstr "Wählen Sie, welche Elemente je Produkt und welche gruppierten Bereiche (Kategorien, Tags, Marken oder andere Taxonomien) oben im Dropdown erscheinen."
-
-msgid "Tutti gli attributi (pa_*)"
-msgstr "Alle Attribute (pa_*)"
-
-msgid "Tutti i campi personalizzati selezionati"
-msgstr "Alle ausgewählten benutzerdefinierten Felder"
-
-msgid "Riprendi"
+#: includes/class-filswc-admin.php:163
+msgid "Resume"
 msgstr "Fortsetzen"
 
-msgid "Righe orfane rimosse:"
+#: includes/class-filswc-admin.php:164
+msgid "Orphan rows removed:"
 msgstr "Verwaiste Zeilen entfernt:"
 
-msgid "Opzioni"
+#: includes/class-filswc-admin.php:165
+msgid "Temporary batch error, retrying..."
+msgstr "Temporärer Batch-Fehler, erneuter Versuch..."
+
+#: includes/class-filswc-admin.php:166
+msgid "Network error during request."
+msgstr "Netzwerkfehler bei der Anfrage."
+
+#: includes/class-filswc-admin.php:167
+msgid "Removing orphan rows..."
+msgstr "Verwaiste Zeilen werden entfernt..."
+
+#: includes/class-filswc-admin.php:168
+msgid "Truncate the index table before rebuilding the entire catalog?"
+msgstr "Indextabelle leeren, bevor der gesamte Katalog neu aufgebaut wird?"
+
+#: includes/class-filswc-admin.php:169
+msgid "Reset all collected search analytics?"
+msgstr "Alle gesammelten Suchstatistiken zurücksetzen?"
+
+#: includes/class-filswc-admin.php:170
+msgid "Select icon or logo for the Search button"
+msgstr "Symbol oder Logo für die Schaltfläche Suchen auswählen"
+
+#: includes/class-filswc-admin.php:171
+msgid "Use image"
+msgstr "Bild verwenden"
+
+#: includes/class-filswc-admin.php:172
+#: includes/class-filswc-admin.php:1421
+#: includes/class-filswc-admin.php:1604
+msgid "Remove"
+msgstr "Entfernen"
+
+#: includes/class-filswc-admin.php:173
+#: includes/class-filswc-admin.php:1598
+msgid "e.g. sale"
+msgstr "z. B. sale"
+
+#: includes/class-filswc-admin.php:174
+#: includes/class-filswc-admin.php:1601
+msgid "e.g. /category/electronics/"
+msgstr "z. B. /kategorie/elektronik/"
+
+#: includes/class-filswc-admin.php:175
+msgid "Sampling products..."
+msgstr "Produkte werden stichprobenartig geprüft..."
+
+#: includes/class-filswc-admin.php:176
+msgid "No public custom fields found in the sample."
+msgstr "Keine öffentlichen benutzerdefinierten Felder in der Stichprobe gefunden."
+
+#: includes/class-filswc-admin.php:177
+msgid "Error while detecting custom fields."
+msgstr "Fehler beim Erkennen der benutzerdefinierten Felder."
+
+#: includes/class-filswc-admin.php:178
+msgid "Fields detected from sample:"
+msgstr "Aus Stichprobe erkannte Felder:"
+
+#: includes/class-filswc-admin.php:179
+#: includes/class-filswc-admin.php:1712
+msgid "Never"
+msgstr "Nie"
+
+#: includes/class-filswc-admin.php:180
+msgid "Search or select..."
+msgstr "Suchen oder auswählen..."
+
+#: includes/class-filswc-admin.php:181
+msgid "Type to search terms across all taxonomies (max 30 results)..."
+msgstr "Tippen, um Begriffe in allen Taxonomien zu suchen (max. 30 Ergebnisse)..."
+
+#: includes/class-filswc-admin.php:182
+#: includes/class-filswc-shortcode.php:160
+msgid "Searching..."
+msgstr "Suche läuft..."
+
+#: includes/class-filswc-admin.php:183
+msgid "No matching options."
+msgstr "Keine passenden Optionen."
+
+#: includes/class-filswc-admin.php:184
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: includes/class-filswc-admin.php:185
+msgid "New prefix (e.g. Brand:) and press Enter"
+msgstr "Neues Präfix (z. B. Marke:) und Enter drücken"
+
+#: includes/class-filswc-admin.php:186
+msgid "Move before"
+msgstr "Nach vorne verschieben"
+
+#: includes/class-filswc-admin.php:187
+msgid "Move after"
+msgstr "Nach hinten verschieben"
+
+#: includes/class-filswc-admin.php:188
+msgid "Search placeholders ({title}, {tax:...}, {meta:...}) to insert into the active field..."
+msgstr "Platzhalter ({title}, {tax:...}, {meta:...}) suchen, um sie in das aktive Feld einzufügen..."
+
+#: includes/class-filswc-admin.php:189
+msgid "Inserting into field:"
+msgstr "Einfügen in Feld:"
+
+#: includes/class-filswc-admin.php:190
+msgid "Add meta key:"
+msgstr "Meta-Schlüssel hinzufügen:"
+
+#: includes/class-filswc-admin.php:191
+msgid "Options"
 msgstr "Optionen"
 
-msgid "Personalizzato"
+#: includes/class-filswc-admin.php:192
+msgid "Custom"
 msgstr "Benutzerdefiniert"
 
-msgid "Segnaposto"
+#: includes/class-filswc-admin.php:193
+msgid "Placeholders"
 msgstr "Platzhalter"
 
+#: includes/class-filswc-admin.php:194
+#: includes/class-filswc-admin.php:815
+#: includes/class-filswc-admin.php:823
+#: includes/class-filswc-indexer.php:425
+#: includes/class-filswc-indexer.php:442
+#: includes/class-filswc-indexer.php:462
+msgid "Meta / ACF Fields"
+msgstr "Meta- / ACF-Felder"
+
+#: includes/class-filswc-admin.php:195
+#: includes/class-filswc-admin.php:636
+#: includes/class-filswc-indexer.php:1685
 msgid "Post Meta"
 msgstr "Beitrags-Metadaten"
 
-msgid "es:"
+#: includes/class-filswc-admin.php:196
+#: includes/class-filswc-admin.php:631
+#: includes/class-filswc-indexer.php:437
+msgid "e.g.:"
 msgstr "z. B.:"
 
-msgid "Testi predefiniti della lingua applicati ai campi."
+#: includes/class-filswc-admin.php:200
+msgid "Language default texts applied to fields."
 msgstr "Standardtexte der Sprache auf die Felder angewendet."
 
-msgid "Campi personalizzati (ACF / meta) e Prefissi universali"
+#: includes/class-filswc-admin.php:201
+#: includes/class-filswc-admin.php:1827
+msgid "All"
+msgstr "Alle"
+
+#: includes/class-filswc-admin.php:202
+#: includes/class-filswc-admin.php:1830
+msgid "Zero results only"
+msgstr "Nur 0 Ergebnisse"
+
+#: includes/class-filswc-admin.php:203
+#: includes/class-filswc-admin.php:1865
+#: includes/class-filswc-admin.php:1899
+msgid "No zero-result searches in this table."
+msgstr "Keine Suchen ohne Ergebnisse in dieser Tabelle."
+
+#: includes/class-filswc-admin.php:214
+#: includes/class-filswc-admin.php:252
+#: includes/class-filswc-admin.php:278
+#: includes/class-filswc-admin.php:319
+#: includes/class-filswc-admin.php:339
+#: includes/class-filswc-admin.php:359
+#: includes/class-filswc-analytics.php:278
+#: includes/class-filswc-analytics.php:352
+msgid "Insufficient permissions."
+msgstr "Unzureichende Berechtigungen."
+
+#: includes/class-filswc-admin.php:652
+msgid "Saved"
+msgstr "Gespeichert"
+
+#: includes/class-filswc-admin.php:686
+msgid "Result Elements"
+msgstr "Ergebnis-Elemente"
+
+#: includes/class-filswc-admin.php:687
+msgid "Top Sections (Groups)"
+msgstr "Obere Bereiche (Gruppen)"
+
+#: includes/class-filswc-admin.php:688
+msgid "Taxonomies & Attributes in Metadata"
+msgstr "Taxonomien & Attribute in Metadaten"
+
+#: includes/class-filswc-admin.php:691
+msgid "Thumbnail image"
+msgstr "Vorschaubild"
+
+#: includes/class-filswc-admin.php:692
+msgid "Categories per product"
+msgstr "Kategorien pro Produkt"
+
+#: includes/class-filswc-admin.php:693
+msgid "Tags per product"
+msgstr "Tags pro Produkt"
+
+#: includes/class-filswc-admin.php:694
+#: includes/class-filswc-admin.php:749
+#: includes/class-filswc-admin.php:768
+#: includes/class-filswc-indexer.php:374
+msgid "Short description"
+msgstr "Kurzbeschreibung"
+
+#: includes/class-filswc-admin.php:695
+#: includes/class-filswc-admin.php:747
+#: includes/class-filswc-admin.php:767
+#: includes/class-filswc-indexer.php:386
+msgid "Price"
+msgstr "Preis"
+
+#: includes/class-filswc-admin.php:696
+#: includes/class-filswc-admin.php:748
+#: includes/class-filswc-admin.php:766
+#: includes/class-filswc-indexer.php:380
+msgid "SKU"
+msgstr "SKU"
+
+#: includes/class-filswc-admin.php:697
+#: includes/class-filswc-admin.php:752
+msgid "Action button"
+msgstr "Aktionsbutton"
+
+#: includes/class-filswc-admin.php:698
+msgid "Top Categories section"
+msgstr "Kategorien-Bereich oben"
+
+#: includes/class-filswc-admin.php:699
+msgid "Top Tags section"
+msgstr "Tags-Bereich oben"
+
+#. translators: %s: taxonomy label
+#: includes/class-filswc-admin.php:708
+#, php-format
+msgid "Top %s section"
+msgstr "Bereich %s oben"
+
+#: includes/class-filswc-admin.php:744
+msgid "Details Panel Elements"
+msgstr "Detail-Panel-Elemente"
+
+#: includes/class-filswc-admin.php:746
+msgid "Product image"
+msgstr "Produktbild"
+
+#: includes/class-filswc-admin.php:750
+msgid "Categories"
+msgstr "Kategorien"
+
+#: includes/class-filswc-admin.php:751
+msgid "Tags"
+msgstr "Schlagwörter"
+
+#: includes/class-filswc-admin.php:753
+msgid "Quantity selector (- / +)"
+msgstr "Mengenauswahl (- / +)"
+
+#: includes/class-filswc-admin.php:765
+#: includes/class-filswc-indexer.php:362
+msgid "Product title"
+msgstr "Produkttitel"
+
+#: includes/class-filswc-admin.php:765
+#: includes/class-filswc-admin.php:766
+#: includes/class-filswc-admin.php:767
+#: includes/class-filswc-admin.php:768
+#: includes/class-filswc-indexer.php:364
+#: includes/class-filswc-indexer.php:370
+#: includes/class-filswc-indexer.php:376
+#: includes/class-filswc-indexer.php:382
+#: includes/class-filswc-indexer.php:388
+msgid "Base Fields"
+msgstr "Basisfelder"
+
+#: includes/class-filswc-admin.php:769
+msgid "Product categories"
+msgstr "Produktkategorien"
+
+#: includes/class-filswc-admin.php:769
+#: includes/class-filswc-admin.php:770
+#: includes/class-filswc-admin.php:801
+#: includes/class-filswc-indexer.php:415
+msgid "Product Taxonomies"
+msgstr "Produkttaxonomien"
+
+#: includes/class-filswc-admin.php:770
+msgid "Product tags"
+msgstr "Produkt-Tags"
+
+#: includes/class-filswc-admin.php:789
+#: includes/class-filswc-indexer.php:398
+#: includes/class-filswc-indexer.php:408
+msgid "Product Attributes"
+msgstr "Produktattribute"
+
+#: includes/class-filswc-admin.php:822
+msgid "Custom Meta / ACF field"
+msgstr "Benutzerdefiniertes Meta- / ACF-Feld"
+
+#: includes/class-filswc-admin.php:850
+msgid "You do not have permission to access this page."
+msgstr "Sie haben keine Berechtigung, auf diese Seite zuzugreifen."
+
+#: includes/class-filswc-admin.php:894
+msgid "Fast Index Live Search for WooCommerce"
+msgstr "Fast Index Live Search for WooCommerce"
+
+#: includes/class-filswc-admin.php:896
+msgid "MySQL 8 / InnoDB FULLTEXT search engine with a dedicated index table for high-volume WooCommerce catalogs."
+msgstr "MySQL 8 / InnoDB FULLTEXT-Suchmaschine mit dedizierter Indextabelle für große WooCommerce-Kataloge."
+
+#: includes/class-filswc-admin.php:901
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+#: includes/class-filswc-admin.php:907
+msgid "Search analytics reset."
+msgstr "Suchstatistiken zurückgesetzt."
+
+#: includes/class-filswc-admin.php:913
+msgid "1. Search & Index"
+msgstr "1. Suche & Index"
+
+#: includes/class-filswc-admin.php:916
+msgid "2. Dropdown & Details Panel"
+msgstr "2. Dropdown & Detailpanel"
+
+#: includes/class-filswc-admin.php:919
+msgid "3. Appearance, Language & Layout"
+msgstr "3. Erscheinungsbild, Sprache & Layout"
+
+#: includes/class-filswc-admin.php:922
+msgid "4. Redirects & Indexing"
+msgstr "4. Weiterleitungen & Indexierung"
+
+#: includes/class-filswc-admin.php:925
+msgid "5. Search Analytics"
+msgstr "5. Suchstatistiken"
+
+#: includes/class-filswc-admin.php:937
+msgid "Fields included in search (FULLTEXT index)"
+msgstr "In der Suche enthaltene Felder (FULLTEXT-Index)"
+
+#: includes/class-filswc-admin.php:939
+msgid "Choose base fields, product taxonomies, pa_* attributes, and custom fields included in FULLTEXT search. Click inside the box and type to filter and add."
+msgstr "Wähle Basisfelder, Produkttaxonomien, pa_*-Attribute und benutzerdefinierte Felder für die FULLTEXT-Suche. Klicke in das Feld und tippe zum Filtern und Hinzufügen."
+
+#: includes/class-filswc-admin.php:946
+msgid "Typo tolerance & Synonyms"
+msgstr "Tippfehlertoleranz & Synonyme"
+
+#: includes/class-filswc-admin.php:949
+msgid "Fuzzy matching (error tolerance)"
+msgstr "Unscharfe Suche (Fehlertoleranz)"
+
+#: includes/class-filswc-admin.php:952
+msgid "Disabled (exact match only)"
+msgstr "Deaktiviert (nur exakte Übereinstimmung)"
+
+#: includes/class-filswc-admin.php:953
+msgid "Moderate (tolerates 1-2 typos)"
+msgstr "Mittel (toleriert 1–2 Tippfehler)"
+
+#: includes/class-filswc-admin.php:954
+msgid "High (tolerates more spelling variants)"
+msgstr "Hoch (toleriert mehr Schreibvarianten)"
+
+#: includes/class-filswc-admin.php:956
+msgid "Automatically kicks in when an exact search returns no results."
+msgstr "Wird automatisch aktiv, wenn eine exakte Suche keine Ergebnisse liefert."
+
+#: includes/class-filswc-admin.php:960
+msgid "Custom synonyms (1 group per line)"
+msgstr "Benutzerdefinierte Synonyme (1 Gruppe pro Zeile)"
+
+#: includes/class-filswc-admin.php:962
+msgid "headphones, earbuds, headset\nshoes, sneakers, footwear\nphone, smartphone, mobile"
+msgstr "kopfhörer, ohrhörer, headset\nschuhe, sneakers, schuhwerk\ntelefon, smartphone, handy"
+
+#: includes/class-filswc-admin.php:963
+msgid "Enter equivalent terms separated by commas, one group per line."
+msgstr "Gib gleichwertige Begriffe durch Kommas getrennt ein, eine Gruppe pro Zeile."
+
+#: includes/class-filswc-admin.php:970
+msgid "Field Relevance Weights (Weighted search)"
+msgstr "Feld-Relevanzgewichte (Gewichtete Suche)"
+
+#: includes/class-filswc-admin.php:972
+msgid "Assign a weight from 0 to 50 to prioritize results matching higher-value fields (e.g., Title or SKU before short description)."
+msgstr "Vergib eine Gewichtung von 0 bis 50, um Treffer in wichtigeren Feldern zu priorisieren (z. B. Titel oder SKU vor Kurzbeschreibung)."
+
+#: includes/class-filswc-admin.php:976
+msgid "Product title weight"
+msgstr "Gewicht Produkttitel"
+
+#: includes/class-filswc-admin.php:980
+msgid "SKU weight"
+msgstr "SKU-Gewichtung"
+
+#: includes/class-filswc-admin.php:984
+msgid "Tags & taxonomies weight"
+msgstr "Gewicht Schlagwörter & Taxonomien"
+
+#: includes/class-filswc-admin.php:988
+msgid "Categories weight"
+msgstr "Gewicht Kategorien"
+
+#: includes/class-filswc-admin.php:992
+msgid "Short description weight"
+msgstr "Gewicht Kurzbeschreibung"
+
+#: includes/class-filswc-admin.php:996
+msgid "Full description weight"
+msgstr "Gewicht Langbeschreibung"
+
+#: includes/class-filswc-admin.php:1000
+msgid "Meta fields / attributes weight"
+msgstr "Gewicht Meta-Felder / Attribute"
+
+#: includes/class-filswc-admin.php:1007
+msgid "Additional WordPress content (optional)"
+msgstr "Zusätzliche WordPress-Inhalte (optional)"
+
+#: includes/class-filswc-admin.php:1009
+msgid "Show published posts and pages at the bottom of the dropdown via a separate lightweight query (up to 4 per section), without bloating the product index table."
+msgstr "Zeigt veröffentlichte Beiträge und Seiten unten im Dropdown über eine separate schlanke Abfrage (max. 4 pro Bereich), ohne die Produktindextabelle aufzublähen."
+
+#: includes/class-filswc-admin.php:1014
+msgid "Show blog posts in results"
+msgstr "Blogbeiträge in Ergebnissen anzeigen"
+
+#: includes/class-filswc-admin.php:1018
+msgid "Show informational pages in results"
+msgstr "Informationsseiten in Ergebnissen anzeigen"
+
+#: includes/class-filswc-admin.php:1025
+msgid "Custom fields (ACF / meta) & Universal prefixes"
 msgstr "Benutzerdefinierte Felder (ACF / Meta) & Universelle Präfixe"
 
-msgid "Prefissi universali per ricerca e ordine di priorità (tutte le tassonomie, attributi e meta)"
+#: includes/class-filswc-admin.php:1027
+msgid "Detect custom fields (on demand)"
+msgstr "Benutzerdefinierte Felder erkennen (auf Abruf)"
+
+#: includes/class-filswc-admin.php:1031
+msgid "For catalogs with 100,000+ products, meta fields are not scanned on page load. Click the button above to sample the latest 500 products (with sample values) or type a custom key."
+msgstr "Bei Katalogen mit über 100.000 Produkten werden Meta-Felder nicht beim Seitenladen gescannt. Klicke oben, um die letzten 500 Produkte (mit Beispielwerten) zu prüfen, oder gib einen eigenen Schlüssel ein."
+
+#: includes/class-filswc-admin.php:1040
+msgid "Manual searchable meta keys (comma-separated)"
+msgstr "Manuelle durchsuchbare Meta-Schlüssel (kommagetrennt)"
+
+#: includes/class-filswc-admin.php:1043
+msgid "e.g. ean_code, manufacturer_brand, shade"
+msgstr "z. B. ean_code, manufacturer_brand, shade"
+
+#: includes/class-filswc-admin.php:1048
+msgid "Universal prefixes for search & priority order (all taxonomies, attributes, and meta)"
 msgstr "Universelle Präfixe für Suche & Prioritätsreihenfolge (alle Taxonomien, Attribute & Meta)"
 
-msgid "Applicato a categorie, tag, tassonomie personalizzate, attributi pa_* e campi meta/ACF: indicizza sia il valore completo sia la parte ripulita dopo i due punti, e definisce l’ordine di priorità a schermo (in ordine alfabetico dentro ogni gruppo)."
-msgstr "Gilt für Kategorien, Schlagwörter, benutzerdefinierte Taxonomien, pa_*-Attribute und Meta-/ACF-Felder: Indiziert sowohl den vollständigen Wert als auch den bereinigten Teil nach dem Doppelpunkt und legt die Anzeigepriorität fest (alphabetisch je Gruppe)."
+#: includes/class-filswc-admin.php:1054
+msgid "Applied to categories, tags, custom taxonomies, pa_* attributes, and meta/ACF fields: indexes both the full value and the cleaned portion after the colon, and defines display priority order (alphabetically within each group)."
+msgstr "Gilt für Kategorien, Schlagwörter, benutzerdefinierte Taxonomien, pa_*-Attribute und Meta-/ACF-Felder: indiziert sowohl den vollständigen Wert als auch den bereinigten Teil nach dem Doppelpunkt und legt die Prioritätsreihenfolge fest (alphabetisch je Gruppe)."
 
-msgid "Nascondi i prefissi nella sola visualizzazione su tag, categorie, tassonomie, attributi e meta (es. mostra “Vasco Rossi” anziché “Artista: Vasco Rossi”)"
-msgstr "Präfixe nur in der Anzeige für Schlagwörter, Kategorien, Taxonomien, Attribute & Meta ausblenden (z. B. „Vasco Rossi“ statt „Künstler: Vasco Rossi“)"
+#: includes/class-filswc-admin.php:1062
+msgid "Excluded from index (not indexed or searchable)"
+msgstr "Vom Index ausgeschlossen (nicht indiziert oder durchsuchbar)"
 
-msgid "Applica testi predefiniti della lingua"
+#: includes/class-filswc-admin.php:1066
+msgid "Exclude out-of-stock products from results"
+msgstr "Nicht vorrätige Produkte aus Ergebnissen ausschließen"
+
+#: includes/class-filswc-admin.php:1070
+msgid "Search and exclude categories, tags, brands, taxonomies, fields, or attributes from indexing. Queries up to 30 terms at a time to stay instant on catalogs with 10,460+ tags."
+msgstr "Suche und schließe Kategorien, Schlagwörter, Marken, Taxonomien, Felder oder Attribute von der Indizierung aus. Lädt max. 30 Begriffe pro Abfrage für sofortige Reaktion auch bei 10.460+ Tags."
+
+#: includes/class-filswc-admin.php:1080
+msgid "Dropdown Behavior & Texts"
+msgstr "Dropdown-Verhalten & Texte"
+
+#: includes/class-filswc-admin.php:1083
+msgid "Maximum results (1–50)"
+msgstr "Maximale Ergebnisse (1–50)"
+
+#: includes/class-filswc-admin.php:1086
+msgid "Default: 20. Applied to both the SQL query limit and the visual dropdown."
+msgstr "Standard: 20. Gilt sowohl für das SQL-Limit als auch für das Dropdown."
+
+#: includes/class-filswc-admin.php:1090
+msgid "Max dropdown & Details Panel height (px)"
+msgstr "Max. Höhe von Dropdown & Detailpanel (px)"
+
+#: includes/class-filswc-admin.php:1093
+msgid "Default: 450 px (range 220–900 px). Controls the maximum height before internal scrolling."
+msgstr "Standard: 450 px (Bereich 220–900 px). Steuert die maximale Höhe vor dem internen Scrollen."
+
+#: includes/class-filswc-admin.php:1097
+msgid "Minimum characters to trigger search (1–5)"
+msgstr "Mindestzeichen für Suchstart (1–5)"
+
+#: includes/class-filswc-admin.php:1100
+msgid "Minimum number of characters typed before sending a request to the server."
+msgstr "Mindestanzahl eingegebener Zeichen vor dem Senden einer Anfrage an den Server."
+
+#: includes/class-filswc-admin.php:1104
+msgid "Typing debounce in ms (delay before search)"
+msgstr "Tippverzögerung in ms (Wartezeit vor Suche)"
+
+#: includes/class-filswc-admin.php:1107
+msgid "Recommended: 120–150 ms (0 ms = instant search). Values below 100 ms increase server requests on large catalogs."
+msgstr "Empfohlen: 120–150 ms (0 ms = Sofortsuche). Werte unter 100 ms erhöhen die Serveranfragen bei großen Katalogen."
+
+#: includes/class-filswc-admin.php:1111
+msgid "Search bar placeholder text"
+msgstr "Platzhaltertext der Suchleiste"
+
+#: includes/class-filswc-admin.php:1113
+msgid "Search the product catalog..."
+msgstr "Produktkatalog durchsuchen..."
+
+#: includes/class-filswc-admin.php:1117
+msgid "\"No results\" message"
+msgstr "Meldung „Keine Ergebnisse“"
+
+#: includes/class-filswc-admin.php:1123
+msgid "\"View all results\" text"
+msgstr "Text für \"Alle Ergebnisse anzeigen\""
+
+#: includes/class-filswc-admin.php:1129
+msgid "User search history"
+msgstr "Benutzer-Suchverlauf"
+
+#: includes/class-filswc-admin.php:1133
+msgid "Show recent searches saved in the browser when the bar is focused"
+msgstr "Im Browser gespeicherte letzte Suchen beim Fokussieren der Leiste anzeigen"
+
+#: includes/class-filswc-admin.php:1141
+msgid "Universal Token Composition"
+msgstr "Universelle Platzhalter-Zusammensetzung"
+
+#: includes/class-filswc-admin.php:1143
+msgid "Customize exactly how text is composed in each row and in the Details Panel for any store type. Select one of the 4 fields below first, then pick a token from the searchable dropdown to insert it at the cursor."
+msgstr "Passe genau an, wie der Text in jeder Zeile und im Detailpanel für jeden Shop-Typ zusammengesetzt wird. Wähle zuerst eines der 4 Felder unten und dann einen Platzhalter aus dem Dropdown zum Einfügen am Cursor."
+
+#: includes/class-filswc-admin.php:1148
+#: includes/class-filswc-admin.php:1150
+msgid "Result title format"
+msgstr "Format des Ergebnistitels"
+
+#: includes/class-filswc-admin.php:1154
+#: includes/class-filswc-admin.php:1156
+msgid "Result metadata row format"
+msgstr "Format der Ergebnis-Metazeile"
+
+#: includes/class-filswc-admin.php:1157
+msgid "Examples: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
+msgstr "Beispiele: \"{categories} · {tags}\", \"{sku} · {tax:product_brand} · {meta:brand}\"."
+
+#: includes/class-filswc-admin.php:1161
+#: includes/class-filswc-admin.php:1163
+msgid "Result short description format"
+msgstr "Format der Ergebnis-Kurzbeschreibung"
+
+#: includes/class-filswc-admin.php:1167
+#: includes/class-filswc-admin.php:1169
+msgid "Details Panel metadata format"
+msgstr "Metadatenformat im Detailpanel"
+
+#: includes/class-filswc-admin.php:1170
+msgid "If you use new {meta:field_name}, {tax:...}, or {attr:...} tokens, rebuild the index in Tab 4 to store them in the table."
+msgstr "Wenn du neue Platzhalter {meta:field_name}, {tax:...} oder {attr:...} nutzt, baue den Index in Tab 4 neu auf, um sie in der Tabelle zu speichern."
+
+#: includes/class-filswc-admin.php:1177
+msgid "Visual-only filters (remain indexed and searchable)"
+msgstr "Nur visuelle Filter (bleiben indiziert & durchsuchbar)"
+
+#: includes/class-filswc-admin.php:1179
+msgid "Unlike Tab 1, these options hide prefixes, taxonomies, categories, tags, or fields only visually in the dropdown and Details Panel, keeping them fully active in search."
+msgstr "Im Gegensatz zu Tab 1 blenden diese Optionen Präfixe, Taxonomien, Kategorien, Tags oder Felder nur visuell im Dropdown und Detailpanel aus; in der Suche bleiben sie voll aktiv."
+
+#: includes/class-filswc-admin.php:1184
+msgid "Hide prefixes visually only on tags, categories, taxonomies, attributes, and meta (e.g., show \"Acme\" instead of \"Brand: Acme\")"
+msgstr "Präfixe nur visuell bei Tags, Kategorien, Taxonomien, Attributen und Meta ausblenden (z. B. „Acme“ statt „Marke: Acme“)"
+
+#: includes/class-filswc-admin.php:1192
+msgid "Main Dropdown (Results List)"
+msgstr "Haupt-Dropdown (Ergebnisliste)"
+
+#: includes/class-filswc-admin.php:1194
+msgid "Independently configure visible elements, top sections, and thumbnail appearance in the results list on the left."
+msgstr "Konfiguriere sichtbare Elemente, obere Bereiche und Vorschaubilder in der Ergebnisliste links unabhängig."
+
+#: includes/class-filswc-admin.php:1200
+msgid "List thumbnail fit"
+msgstr "Skalierung der Listen-Miniatur"
+
+#: includes/class-filswc-admin.php:1204
+#: includes/class-filswc-admin.php:1258
+msgid "Crop and fill box (cover)"
+msgstr "Zuschneiden und ausfüllen (cover)"
+
+#: includes/class-filswc-admin.php:1207
+#: includes/class-filswc-admin.php:1255
+msgid "Full image without cropping (contain)"
+msgstr "Vollständiges Bild ohne Zuschnitt (contain)"
+
+#: includes/class-filswc-admin.php:1213
+msgid "List thumbnail size (px)"
+msgstr "Größe Listen-Miniaturbild (px)"
+
+#: includes/class-filswc-admin.php:1216
+msgid "Default: 48 px (range 28–96 px)."
+msgstr "Standard: 48 px (Bereich 28–96 px)."
+
+#: includes/class-filswc-admin.php:1220
+msgid "Short description character limit"
+msgstr "Zeichenlimit Kurzbeschreibung"
+
+#: includes/class-filswc-admin.php:1229
+msgid "Side Details Panel (Desktop Hover)"
+msgstr "Seitliches Detail-Panel (Desktop-Hover)"
+
+#: includes/class-filswc-admin.php:1231
+msgid "The Details Panel is completely independent from the main dropdown: it adapts automatically in height to its content and does not crop portrait/landscape images when using \"contain\"."
+msgstr "Das Detailpanel ist völlig unabhängig vom Haupt-Dropdown: Es passt seine Höhe automatisch dem Inhalt an und beschneidet bei „contain“ keine Hoch-/Querformatbilder."
+
+#: includes/class-filswc-admin.php:1235
+msgid "Details Panel on hover"
+msgstr "Detailpanel beim Überfahren"
+
+#: includes/class-filswc-admin.php:1239
+msgid "Show the side Details Panel when hovering over a result"
+msgstr "Seitliches Detailpanel beim Überfahren eines Ergebnisses anzeigen"
+
+#: includes/class-filswc-admin.php:1244
+msgid "Elements shown in Details Panel"
+msgstr "Elemente im Detail-Panel"
+
+#: includes/class-filswc-admin.php:1251
+msgid "Details Panel image fit"
+msgstr "Bildanpassung Detail-Panel"
+
+#: includes/class-filswc-admin.php:1261
+msgid "With \"contain\", the image keeps its real aspect ratio without side or top cropping."
+msgstr "Mit „contain“ behält das Bild sein echtes Seitenverhältnis ohne seitlichen oder oberen Zuschnitt."
+
+#: includes/class-filswc-admin.php:1265
+msgid "Details Panel max image height (px)"
+msgstr "Maximale Bildhöhe Detail-Panel (px)"
+
+#: includes/class-filswc-admin.php:1268
+msgid "Default: 220 px (range 100–400 px)."
+msgstr "Standard: 220 px (Bereich 100–400 px)."
+
+#: includes/class-filswc-admin.php:1272
+#: includes/class-filswc-admin.php:1463
+msgid "Action button text"
+msgstr "Text der Aktionsschaltfläche"
+
+#: includes/class-filswc-admin.php:1278
+msgid "Action button behavior"
+msgstr "Verhalten des Aktionsbuttons"
+
+#: includes/class-filswc-admin.php:1282
+msgid "Direct add to cart (?add-to-cart=ID)"
+msgstr "Direkt in den Warenkorb (?add-to-cart=ID)"
+
+#: includes/class-filswc-admin.php:1285
+msgid "Direct link to product page"
+msgstr "Direkter Link zur Produktseite"
+
+#: includes/class-filswc-admin.php:1299
+msgid "Admin & Frontend Languages"
+msgstr "Admin- & Frontend-Sprachen"
+
+#: includes/class-filswc-admin.php:1302
+msgid "Plugin Admin Language"
+msgstr "Plugin-Admin-Sprache"
+
+#: includes/class-filswc-admin.php:1314
+msgid "Frontend Search Bar Language"
+msgstr "Sprache der Frontend-Suchleiste"
+
+#: includes/class-filswc-admin.php:1323
+msgid "Choose the language for dropdown and results system labels on the site, independently from the admin area."
+msgstr "Wähle die Sprache für Systembeschriftungen in Dropdown und Ergebnissen auf der Website, unabhängig vom Adminbereich."
+
+#: includes/class-filswc-admin.php:1326
+msgid "Apply language default texts"
 msgstr "Standardtexte der Sprache anwenden"
 
+#: includes/class-filswc-admin.php:1336
+msgid "Appearance, Mobile Devices & Loading"
+msgstr "Erscheinungsbild, Mobilgeräte & Laden"
+
+#: includes/class-filswc-admin.php:1339
+msgid "Show Search button"
+msgstr "Suchen-Schaltfläche anzeigen"
+
+#: includes/class-filswc-admin.php:1343
+msgid "Display the submit button inside the search bar"
+msgstr "Zeigt den Absenden-Button innerhalb der Suchleiste an"
+
+#: includes/class-filswc-admin.php:1348
+msgid "Voice search (microphone)"
+msgstr "Sprachsuche (Mikrofon)"
+
+#: includes/class-filswc-admin.php:1352
+msgid "Show microphone icon for voice input (automatically hidden if unsupported by the browser)"
+msgstr "Mikrofonsymbol für Spracheingabe anzeigen (wird automatisch ausgeblendet, wenn nicht unterstützt)"
+
+#: includes/class-filswc-admin.php:1357
+msgid "Max search bar width (px)"
+msgstr "Maximale Suchleistenbreite (px)"
+
+#: includes/class-filswc-admin.php:1360
+msgid "0 = 100% full width of the container."
+msgstr "0 = 100 % volle Breite des Containers."
+
+#: includes/class-filswc-admin.php:1364
+msgid "Border radius (px)"
+msgstr "Eckenradius (px)"
+
+#: includes/class-filswc-admin.php:1370
+msgid "Loading indicator"
+msgstr "Ladeanzeige"
+
+#: includes/class-filswc-admin.php:1374
+msgid "Show animated spinner while loading results"
+msgstr "Animierten Spinner beim Laden der Ergebnisse anzeigen"
+
+#: includes/class-filswc-admin.php:1379
+msgid "Mobile fullscreen & Darkened backdrop"
+msgstr "Mobiler Vollbildmodus & Abgedunkelter Hintergrund"
+
+#: includes/class-filswc-admin.php:1383
+msgid "Open fullscreen search on mobile devices"
+msgstr "Suche auf Mobilgeräten im Vollbild öffnen"
+
+#: includes/class-filswc-admin.php:1387
+msgid "Darken the page background when the dropdown is open"
+msgstr "Seitenhintergrund abdunkeln, wenn das Dropdown geöffnet ist"
+
+#: includes/class-filswc-admin.php:1392
+msgid "Mobile breakpoint (px)"
+msgstr "Mobiler Breakpoint (px)"
+
+#: includes/class-filswc-admin.php:1398
+msgid "Search button content"
+msgstr "Inhalt der Schaltfläche Suchen"
+
+#: includes/class-filswc-admin.php:1401
+msgid "Default magnifying glass icon"
+msgstr "Standard-Lupensymbol"
+
+#: includes/class-filswc-admin.php:1402
+msgid "Custom image or logo (Media Library)"
+msgstr "Benutzerdefiniertes Bild oder Logo (Mediathek)"
+
+#: includes/class-filswc-admin.php:1403
+msgid "Text only"
+msgstr "Nur Text"
+
+#: includes/class-filswc-admin.php:1404
+msgid "Icon + Text"
+msgstr "Symbol + Text"
+
+#: includes/class-filswc-admin.php:1409
+#: includes/class-filswc-admin.php:1453
+msgid "Search button text"
+msgstr "Suchbutton-Text"
+
+#: includes/class-filswc-admin.php:1415
+msgid "Custom logo / icon"
+msgstr "Eigenes Logo / Symbol"
+
+#: includes/class-filswc-admin.php:1420
+msgid "Upload / Choose button logo"
+msgstr "Button-Logo hochladen / wählen"
+
+#: includes/class-filswc-admin.php:1426
+msgid "Visual animation"
+msgstr "Visuelle Animation"
+
+#: includes/class-filswc-admin.php:1429
+msgid "No animation"
+msgstr "Keine Animation"
+
+#: includes/class-filswc-admin.php:1430
+msgid "Subtle zoom on hover"
+msgstr "Leichter Zoom beim Überfahren"
+
+#: includes/class-filswc-admin.php:1431
+msgid "Shine effect on hover"
+msgstr "Glanzeffekt beim Überfahren"
+
+#: includes/class-filswc-admin.php:1432
+msgid "Smooth bar expansion on focus"
+msgstr "Sanfte Balkenerweiterung beim Fokussieren"
+
+#: includes/class-filswc-admin.php:1441
+msgid "Color Palette"
+msgstr "Farbpalette"
+
+#: includes/class-filswc-admin.php:1443
+msgid "Light"
+msgstr "Hell"
+
+#: includes/class-filswc-admin.php:1444
+msgid "Dark"
+msgstr "Dunkel"
+
+#: includes/class-filswc-admin.php:1450
+msgid "Search bar background"
+msgstr "Suchleisten-Hintergrund"
+
+#: includes/class-filswc-admin.php:1451
+msgid "Typed text in search bar"
+msgstr "Eingegebener Text in der Suchleiste"
+
+#: includes/class-filswc-admin.php:1452
+msgid "Search button background"
+msgstr "Hintergrund Schaltfläche Suchen"
+
+#: includes/class-filswc-admin.php:1454
+msgid "Search button hover background"
+msgstr "Hover-Hintergrund der Suchen-Schaltfläche"
+
+#: includes/class-filswc-admin.php:1455
+msgid "Dropdown background"
+msgstr "Dropdown-Hintergrund"
+
+#: includes/class-filswc-admin.php:1456
+msgid "Row hover background"
+msgstr "Zeilen-Hover-Hintergrund"
+
+#: includes/class-filswc-admin.php:1457
+msgid "Dropdown text"
+msgstr "Dropdown-Text"
+
+#: includes/class-filswc-admin.php:1458
+msgid "Search term highlight"
+msgstr "Hervorhebung des Suchbegriffs"
+
+#: includes/class-filswc-admin.php:1459
+msgid "Borders & dividers"
+msgstr "Rahmen & Trennlinien"
+
+#: includes/class-filswc-admin.php:1460
+msgid "Details Panel background"
+msgstr "Hintergrund Detailpanel"
+
+#: includes/class-filswc-admin.php:1461
+msgid "Details Panel text"
+msgstr "Text Detailpanel"
+
+#: includes/class-filswc-admin.php:1462
+msgid "Action button background"
+msgstr "Aktionsbutton-Hintergrund"
+
+#: includes/class-filswc-admin.php:1464
+msgid "Action button hover background"
+msgstr "Hover-Hintergrund der Aktionsschaltfläche"
+
+#. translators: %s: color control label
+#: includes/class-filswc-admin.php:1470
+#, php-format
+msgid "%s HEX"
+msgstr "%s HEX"
+
+#: includes/class-filswc-admin.php:1486
+msgid "Custom CSS"
+msgstr "Benutzerdefiniertes CSS"
+
+#: includes/class-filswc-admin.php:1488
+msgid "Enter custom CSS rules (e.g., .filswc-row { padding: 12px; }). Loaded only on pages displaying the search bar."
+msgstr "Gib eigene CSS-Regeln ein (z. B. .filswc-row { padding: 12px; }). Wird nur auf Seiten mit der Suchleiste geladen."
+
+#: includes/class-filswc-admin.php:1498
+msgid "Live Admin Preview"
+msgstr "Live-Vorschau im Admin"
+
+#: includes/class-filswc-admin.php:1499
+msgid "Preview mode"
+msgstr "Vorschaumodus"
+
+#: includes/class-filswc-admin.php:1501
+msgid "Desktop"
+msgstr "Desktop"
+
+#: includes/class-filswc-admin.php:1504
+msgid "Mobile"
+msgstr "Mobil"
+
+#: includes/class-filswc-admin.php:1508
+msgid "Updates in real time as you change colors, borders, dropdown height, image fit, Search button, and Details Panel."
+msgstr "Aktualisiert sich in Echtzeit, sobald du Farben, Rahmen, Dropdown-Höhe, Bildanpassung, Suchen-Schaltfläche und Detailpanel änderst."
+
+#: includes/class-filswc-admin.php:1512
+#: includes/class-filswc-admin.php:1527
 msgid "Studio Pro"
 msgstr "Studio Pro"
 
-msgid "Elettronica, Audio"
+#: includes/class-filswc-admin.php:1513
+#: includes/class-filswc-shortcode.php:179
+#: includes/class-filswc-shortcode.php:287
+msgid "Voice search"
+msgstr "Sprachsuche"
+
+#: includes/class-filswc-admin.php:1522
+msgid "CATEGORIES:"
+msgstr "KATEGORIEN:"
+
+#: includes/class-filswc-admin.php:1522
+msgid "Electronics, Audio"
 msgstr "Elektronik, Audio"
 
-msgid "Cuffie Wireless"
+#: includes/class-filswc-admin.php:1527
+msgid "Wireless Headphones"
 msgstr "Kabellose Kopfhörer"
 
+#: includes/class-filswc-admin.php:1528
+#: includes/class-filswc-admin.php:1560
 msgid "Audio · Bluetooth, Hi-Fi"
 msgstr "Audio · Bluetooth, Hi-Fi"
 
-msgid "Microfono Condenser USB"
+#: includes/class-filswc-admin.php:1535
+msgid "USB Condenser Microphone"
 msgstr "USB-Kondensatormikrofon"
 
-msgid "Elettronica · Podcast"
+#: includes/class-filswc-admin.php:1536
+msgid "Electronics · Podcast"
 msgstr "Elektronik · Podcast"
 
-msgid "Interfaccia Audio 2x2"
+#: includes/class-filswc-admin.php:1543
+msgid "2x2 Audio Interface"
 msgstr "2x2 Audio-Interface"
 
+#: includes/class-filswc-admin.php:1544
 msgid "Audio · Studio"
 msgstr "Audio · Studio"
 
-msgid "Cuffie Wireless Studio Pro"
-msgstr "Kabellose Kopfhörer Studio Pro"
+#: includes/class-filswc-admin.php:1554
+msgid "Studio Pro Wireless Headphones"
+msgstr "Studio Pro Kabellose Kopfhörer"
 
-msgid "Tutte"
-msgstr "Alle"
+#: includes/class-filswc-admin.php:1559
+msgid "Studio headphones with active noise cancellation and travel case."
+msgstr "Studio-Kopfhörer mit aktiver Geräuschunterdrückung und Reiseetui."
 
-msgid "Solo 0 risultati"
-msgstr "Nur 0 Ergebnisse"
+#: includes/class-filswc-admin.php:1576
+msgid "Quick 302 Redirects (immediate execution)"
+msgstr "Schnelle 302-Weiterleitungen (sofortige Ausführung)"
 
-msgid "Nessuna ricerca a 0 risultati in questa tabella."
-msgstr "Keine Suchanfragen mit 0 Ergebnissen in dieser Tabelle."
+#: includes/class-filswc-admin.php:1578
+msgid "Map exact keywords to a destination URL. When a user submits a search, an immediate 302 redirect happens; the quick link also appears right away in the dropdown."
+msgstr "Ordne exakte Keywords einer Ziel-URL zu. Beim Absenden der Suche erfolgt eine sofortige 302-Weiterleitung; der Schnelllink erscheint auch direkt im Dropdown."
 
-msgid "Pesi Rilevanza Campi (Ricerca pesata)"
-msgstr "Feld-Relevanzgewichte (Gewichtete Suche)"
+#: includes/class-filswc-admin.php:1584
+msgid "Exact keyword"
+msgstr "Exaktes Schlüsselwort"
 
-msgid "Assegna un peso da 0 a 50 per dare priorità ai risultati che corrispondono nei campi più importanti (es. Titolo o SKU prima della descrizione breve)."
-msgstr "Vergeben Sie ein Gewicht von 0 bis 50, um Treffer in wichtigen Feldern (z. B. Titel oder SKU vor Kurzbeschreibung) zu priorisieren."
+#: includes/class-filswc-admin.php:1585
+msgid "Destination URL"
+msgstr "Ziel-URL"
 
-msgid "Peso Titolo prodotto"
-msgstr "Gewicht Produkttitel"
+#: includes/class-filswc-admin.php:1586
+msgid "Action"
+msgstr "Aktion"
 
-msgid "Peso Codice SKU"
-msgstr "Gewicht SKU-Code"
+#: includes/class-filswc-admin.php:1612
+msgid "+ Add rule"
+msgstr "+ Regel hinzufügen"
 
-msgid "Peso Tag e Tassonomie"
-msgstr "Gewicht Schlagwörter & Taxonomien"
+#: includes/class-filswc-admin.php:1618
+msgid "Shortcode & WooCommerce Search Bar Replacement"
+msgstr "Shortcode & Ersatz der WooCommerce-Suchleiste"
 
-msgid "Peso Categorie"
-msgstr "Gewicht Kategorien"
+#: includes/class-filswc-admin.php:1621
+msgid "Shortcode"
+msgstr "Shortcode"
 
-msgid "Peso Descrizione breve"
-msgstr "Gewicht Kurzbeschreibung"
+#: includes/class-filswc-admin.php:1624
+msgid "Optional attributes: placeholder=\"...\" class=\"...\""
+msgstr "Optionale Attribute: placeholder=\"...\" class=\"...\""
 
-msgid "Contenuti WordPress aggiuntivi (opzionale)"
-msgstr "Zusätzliche WordPress-Inhalte (optional)"
+#: includes/class-filswc-admin.php:1628
+msgid "Replace WooCommerce search bar"
+msgstr "WooCommerce-Suchleiste ersetzen"
 
-msgid "Mostra articoli e pagine pubblicate in fondo alla tendina tramite una query separata e leggera (max 4 per sezione), senza appesantire la tabella indice dei prodotti."
-msgstr "Zeigt veröffentlichte Beiträge und Seiten am Ende des Dropdowns über eine separate, schlanke Abfrage (max. 4 pro Bereich), ohne die Produktindextabelle zu belasten."
+#: includes/class-filswc-admin.php:1632
+msgid "Automatically replace the default WooCommerce search bar"
+msgstr "Standard-Suchleiste von WooCommerce automatisch ersetzen"
 
-msgid "Mostra Articoli del blog nei risultati"
-msgstr "Blogbeiträge in Ergebnissen anzeigen"
+#: includes/class-filswc-admin.php:1637
+msgid "Products per indexing batch (25–500)"
+msgstr "Produkte pro Indexierungsstapel (25–500)"
 
-msgid "Mostra Pagine informative nei risultati"
-msgstr "Seiten in Ergebnissen anzeigen"
+#. translators: %d: recommended batch size
+#: includes/class-filswc-admin.php:1646
+#, php-format
+msgid "Apply recommended value (%d)"
+msgstr "Empfohlenen Wert anwenden (%d)"
 
-msgid "Tendina Principale (Lista Risultati)"
-msgstr "Haupt-Dropdown (Ergebnisliste)"
+#: includes/class-filswc-admin.php:1654
+msgid "Calculated automatically from PHP memory limit, max execution time, and product count, while remaining manually editable."
+msgstr "Automatisch berechnet aus PHP-Speicherlimit, max. Ausführungszeit und Produktanzahl, bleibt aber manuell anpassbar."
 
-msgid "Configura in modo indipendente elementi visibili, sezioni in alto e aspetto della miniatura nella lista risultati a sinistra."
-msgstr "Konfigurieren Sie sichtbare Elemente, obere Bereiche und Miniaturbilder der linken Ergebnisliste unabhängig."
+#: includes/class-filswc-admin.php:1662
+msgid "Server Resources & Batch Calibration"
+msgstr "Server-Ressourcen & Batch-Kalibrierung"
 
-msgid "Adattamento miniatura nella lista"
-msgstr "Miniaturbild-Anpassung in Liste"
+#: includes/class-filswc-admin.php:1665
+msgid "PHP memory limit"
+msgstr "PHP-Speicherlimit"
 
-msgid "Immagine intera senza tagli (contain)"
-msgstr "Vollständiges Bild ohne Zuschnitt (contain)"
+#: includes/class-filswc-admin.php:1669
+msgid "Max execution time"
+msgstr "Maximale Ausführungszeit"
 
-msgid "Dimensione miniatura lista (px)"
-msgstr "Größe Listen-Miniaturbild (px)"
+#: includes/class-filswc-admin.php:1673
+msgid "PHP version"
+msgstr "PHP-Version"
 
-msgid "Predefinito: 48 px (intervallo 28–96 px)."
-msgstr "Standard: 48 px (Bereich 28–96 px)."
+#: includes/class-filswc-admin.php:1677
+msgid "Recommended safe batch"
+msgstr "Empfohlener sicherer Stapel"
 
-msgid "Pannello Dettagli Laterale (Hover Desktop)"
-msgstr "Seitliches Detail-Panel (Desktop-Hover)"
+#. translators: %d: number of products
+#: includes/class-filswc-admin.php:1684
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] "%d Produkt"
+msgstr[1] "%d Produkte"
 
-msgid "Il Pannello Dettagli è completamente indipendente dalla tendina principale: si adatta automaticamente in altezza al proprio contenuto e non taglia le immagini verticali/orizzontali quando usi \"contain\"."
-msgstr "Das Detail-Panel ist völlig unabhängig vom Haupt-Dropdown: Seine Höhe passt sich dem Inhalt an und schneidet bei \"contain\" keine Bilder ab."
+#: includes/class-filswc-admin.php:1695
+msgid "Index Table Status & Batch Indexing"
+msgstr "Indextabellen-Status & Stapel-Indexierung"
 
-msgid "Elementi mostrati nel Pannello Dettagli"
-msgstr "Elemente im Detail-Panel"
+#: includes/class-filswc-admin.php:1699
+msgid "Published Products"
+msgstr "Veröffentlichte Produkte"
 
-msgid "Immagine prodotto"
-msgstr "Produktbild"
+#: includes/class-filswc-admin.php:1703
+msgid "Indexed Products"
+msgstr "Indexierte Produkte"
 
-msgid "Categorie"
-msgstr "Kategorien"
+#: includes/class-filswc-admin.php:1707
+msgid "Table Size"
+msgstr "Tabellengröße"
 
-msgid "Tag"
-msgstr "Schlagwörter"
+#: includes/class-filswc-admin.php:1711
+msgid "Last updated"
+msgstr "Zuletzt aktualisiert"
 
-msgid "Adattamento immagine Pannello Dettagli"
-msgstr "Bildanpassung Detail-Panel"
+#: includes/class-filswc-admin.php:1719
+msgid "Truncate the index completely before starting (recommended after changing fields or exclusions)"
+msgstr "Index vor dem Start vollständig leeren (empfohlen nach Änderungen an Feldern oder Ausschlüssen)"
 
-msgid "Con \"contain\" l’immagine mantiene le proporzioni reali senza tagli laterali o superiori."
-msgstr "Mit \"contain\" behält das Bild sein echtes Seitenverhältnis ohne Beschnitt."
+#: includes/class-filswc-admin.php:1725
+msgid "Index / Update catalog"
+msgstr "Katalog indexieren / aktualisieren"
 
-msgid "Altezza massima immagine Pannello Dettagli (px)"
-msgstr "Maximale Bildhöhe Detail-Panel (px)"
+#: includes/class-filswc-admin.php:1731
+msgid "Cancel"
+msgstr "Abbrechen"
 
-msgid "Predefinito: 220 px (intervallo 100–400 px)."
-msgstr "Standard: 220 px (Bereich 100–400 px)."
+#: includes/class-filswc-admin.php:1734
+msgid "Remove orphan rows"
+msgstr "Verwaiste Einträge entfernen"
 
-msgid "Ricerca vocale (microfono)"
-msgstr "Sprachsuche (Mikrofon)"
+#: includes/class-filswc-admin.php:1743
+msgid "Ready to index."
+msgstr "Bereit zur Indexierung."
 
-msgid "Mostra icona microfono per dettatura vocale (nascosta automaticamente se il browser non la supporta)"
-msgstr "Mikrofonsymbol für Spracheingabe anzeigen (automatisch ausgeblendet, falls vom Browser nicht unterstützt)"
+#: includes/class-filswc-admin.php:1754
+msgid "Search Analytics & Critical Queries"
+msgstr "Suchstatistiken & kritische Anfragen"
 
-msgid "CSS Personalizzato"
-msgstr "Benutzerdefiniertes CSS"
+#: includes/class-filswc-admin.php:1757
+msgid "Export CSV"
+msgstr "CSV exportieren"
 
-msgid "Inserisci regole CSS personalizzate (es. .filswc-row { padding: 12px; }). Viene caricato solo sulle pagine che mostrano la barra di ricerca."
-msgstr "Geben Sie eigene CSS-Regeln ein (z. B. .filswc-row { padding: 12px; }). Wird nur auf Seiten mit Suchleiste geladen."
+#: includes/class-filswc-admin.php:1760
+msgid "Reset analytics"
+msgstr "Statistiken zurücksetzen"
 
-msgid "Ricerca vocale"
-msgstr "Sprachsuche"
+#: includes/class-filswc-admin.php:1768
+msgid "Enable search analytics tracking in the dedicated wp_filswc_analytics table"
+msgstr "Suchstatistik-Tracking in der eigenen Tabelle wp_filswc_analytics aktivieren"
 
-msgid "Ricerche a 0 risultati"
+#: includes/class-filswc-admin.php:1774
+msgid "Dropdown searches"
+msgstr "Dropdown-Suchen"
+
+#: includes/class-filswc-admin.php:1778
+msgid "Results page searches"
+msgstr "Suchen auf der Ergebnisseite"
+
+#: includes/class-filswc-admin.php:1782
+msgid "% Searches with results"
+msgstr "% Suchen mit Ergebnissen"
+
+#: includes/class-filswc-admin.php:1786
+msgid "Zero-result searches"
 msgstr "Suchen mit 0 Ergebnissen"
 
-msgid "Aggiungi sinonimi (Scheda 1)"
+#: includes/class-filswc-admin.php:1794
+msgid "Critical zero-result searches"
+msgstr "Kritische Suchen ohne Ergebnisse"
+
+#: includes/class-filswc-admin.php:1796
+msgid "Add synonyms (Tab 1)"
 msgstr "Synonyme hinzufügen (Tab 1)"
 
-msgid "Filtra tabelle ricerche"
+#: includes/class-filswc-admin.php:1799
+msgid "Terms searched by users that returned zero products. Useful for adding synonyms in Tab 1."
+msgstr "Von Nutzern gesuchte Begriffe ohne Produkt-Treffer. Nützlich zum Hinzufügen von Synonymen in Tab 1."
+
+#: includes/class-filswc-admin.php:1801
+msgid "No critical searches recorded yet."
+msgstr "Noch keine kritischen Suchen erfasst."
+
+#: includes/class-filswc-admin.php:1806
+#: includes/class-filswc-admin.php:1843
+#: includes/class-filswc-admin.php:1877
+msgid "Search query"
+msgstr "Suchanfrage"
+
+#: includes/class-filswc-admin.php:1807
+msgid "Repetitions (0 results)"
+msgstr "Wiederholungen (0 Treffer)"
+
+#: includes/class-filswc-admin.php:1808
+msgid "Last search"
+msgstr "Letzte Suche"
+
+#: includes/class-filswc-admin.php:1824
+msgid "Filter search tables"
 msgstr "Suchtabellen filtern"
 
-msgid "Filtra tabelle:"
+#: includes/class-filswc-admin.php:1825
+msgid "Filter tables:"
 msgstr "Tabellen filtern:"
 
-msgid "0 risultati"
+#: includes/class-filswc-admin.php:1836
+msgid "Top searches (Dropdown)"
+msgstr "Häufigste Suchen (Dropdown)"
+
+#: includes/class-filswc-admin.php:1838
+#: includes/class-filswc-admin.php:1872
+msgid "No data available."
+msgstr "Keine Daten verfügbar."
+
+#: includes/class-filswc-admin.php:1844
+#: includes/class-filswc-admin.php:1878
+msgid "Searches"
+msgstr "Suchen"
+
+#: includes/class-filswc-admin.php:1845
+#: includes/class-filswc-admin.php:1879
+msgid "Results"
+msgstr "Ergebnisse"
+
+#: includes/class-filswc-admin.php:1856
+#: includes/class-filswc-admin.php:1890
+msgid "0 results"
 msgstr "0 Ergebnisse"
 
-msgid "ARTICOLI"
+#: includes/class-filswc-admin.php:1870
+msgid "Top searches (Form Submit)"
+msgstr "Häufigste Suchen (Absenden)"
+
+#: includes/class-filswc-admin.php:1907
+msgid "Save all settings"
+msgstr "Alle Einstellungen speichern"
+
+#: includes/class-filswc-admin.php:1910
+msgid "Reset to defaults"
+msgstr "Standardwerte wiederherstellen"
+
+#: includes/class-filswc-analytics.php:285
+msgid "Analytics table unavailable."
+msgstr "Statistiktabelle nicht verfügbar."
+
+#: includes/class-filswc-i18n.php:48
+msgid "Automatic (WordPress site language)"
+msgstr "Automatisch (WordPress-Seitensprache)"
+
+#: includes/class-filswc-indexer.php:368
+msgid "Full description"
+msgstr "Vollständige Beschreibung"
+
+#: includes/class-filswc-indexer.php:396
+msgid "All attributes (pa_*)"
+msgstr "Alle Attribute (pa_*)"
+
+#: includes/class-filswc-indexer.php:423
+msgid "All selected custom fields"
+msgstr "Alle ausgewählten benutzerdefinierten Felder"
+
+#: includes/class-filswc-indexer.php:1838
+msgid "Unlimited (-1)"
+msgstr "Unbegrenzt (-1)"
+
+#: includes/class-filswc-indexer.php:1841
+msgid "Unlimited (0 s)"
+msgstr "Unbegrenzt (0 s)"
+
+#: includes/class-filswc-shortcode.php:72
+msgid "Search products catalog..."
+msgstr "Produktkatalog durchsuchen..."
+
+#: includes/class-filswc-shortcode.php:161
+msgid "No products found."
+msgstr "Keine Produkte gefunden."
+
+#: includes/class-filswc-shortcode.php:162
+msgid "View all results"
+msgstr "Alle Ergebnisse anzeigen"
+
+#: includes/class-filswc-shortcode.php:163
+msgid "Temporary search error. Please try again."
+msgstr "Temporärer Suchfehler. Bitte erneut versuchen."
+
+#: includes/class-filswc-shortcode.php:164
+msgid "Go to dedicated category"
+msgstr "Zur dedizierten Kategorie wechseln"
+
+#: includes/class-filswc-shortcode.php:165
+msgid "Open link"
+msgstr "Link öffnen"
+
+#: includes/class-filswc-shortcode.php:168
+msgid "SKU:"
+msgstr "SKU:"
+
+#: includes/class-filswc-shortcode.php:169
+msgid "Categories:"
+msgstr "Kategorien:"
+
+#: includes/class-filswc-shortcode.php:170
+msgid "Tags:"
+msgstr "Tags:"
+
+#: includes/class-filswc-shortcode.php:171
+msgid "CATEGORIES"
+msgstr "KATEGORIEN"
+
+#: includes/class-filswc-shortcode.php:172
+msgid "TAGS"
+msgstr "TAGS"
+
+#: includes/class-filswc-shortcode.php:173
+msgid "PRODUCTS"
+msgstr "PRODUKTE"
+
+#: includes/class-filswc-shortcode.php:174
+msgid "POSTS"
 msgstr "BEITRÄGE"
 
-msgid "PAGINE"
+#: includes/class-filswc-shortcode.php:175
+msgid "PAGES"
 msgstr "SEITEN"
 
-msgid "In ascolto..."
+#: includes/class-filswc-shortcode.php:176
+msgid "Recent searches"
+msgstr "Letzte Suchen"
+
+#: includes/class-filswc-shortcode.php:177
+msgid "Clear"
+msgstr "Löschen"
+
+#: includes/class-filswc-shortcode.php:178
+#: includes/class-filswc-shortcode.php:266
+msgid "Close"
+msgstr "Schließen"
+
+#: includes/class-filswc-shortcode.php:180
+msgid "Listening..."
 msgstr "Hört zu..."
 
-msgid "Elementi Pannello Dettagli"
-msgstr "Detail-Panel-Elemente"
+#: includes/class-filswc-shortcode.php:181
+msgid "View"
+msgstr "Ansehen"
 
-msgid "Consigliato: 120–150 ms (0 ms = ricerca istantanea). Valori inferiori a 100 ms aumentano le richieste al server sui cataloghi grandi."
-msgstr "Empfohlen: 120–150 ms (0 ms = Sofortsuche). Werte unter 100 ms erhöhen die Serveranfragen bei großen Katalogen."
+#: includes/class-filswc-shortcode.php:234
+msgid "Search"
+msgstr "Suchen"
 
-msgid "Peso Descrizione estesa"
-msgstr "Gewicht Langbeschreibung"
+#: includes/class-filswc-shortcode.php:263
+msgid "Search products"
+msgstr "Produkte suchen"
 
-msgid "Peso Campi Meta / Attributi"
-msgstr "Gewicht Meta-Felder / Attribute"
+#: includes/class-filswc-shortcode.php:284
+msgid "Clear search"
+msgstr "Suche leeren"
+
+#: includes/class-filswc-shortcode.php:316
+msgid "Search results"
+msgstr "Suchergebnisse"
